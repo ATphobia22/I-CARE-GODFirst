@@ -33,16 +33,20 @@ the path.
 | `backend/app/db.py` | Engine/session; SQLite by default, `DATABASE_URL` override |
 | `backend/app/models.py` | 8 tables: beacons, directories, towns, counties, grants, businesses, cases, proposals |
 | `backend/app/schemas.py` | Pydantic response models incl. `ThinnestOut` |
-| `backend/app/routers/` | `health` (`/health`, `/ready`), `beacons`, `directories`, `reference` (towns/counties/grants/businesses/cases/proposals/thinnest/sources), `live` (river/weather/help), `admin` (cache refresh) |
+| `backend/app/routers/` | `health` (`/health`, `/ready`), `beacons`, `directories`, `reference`, `live`, `admin`, and `usa` (live Census geography, Grants.gov search, state-package API) |
 | `backend/app/services/live.py` | USGS + NWS clients, TTL cache, per-source failure isolation, upstream counters |
+| `backend/app/services/state_packages.py` | Strict state-package loader; validates state FIPS, county GEOIDs, record counts, and official source URLs |
+| `scripts/refresh_state_packages.py` | Daily Census TIGERweb state-county refresh worker; commits only validated changes to published state packages |
 | `backend/alembic/` | Migration `0001_initial` (all 8 tables) |
 | `scripts/seed.py` | Idempotent upsert from `data/seed/*.json` |
 | `scripts/validate-seed.py` | Seed validator (exit 0 = PASS) |
 | `data/seed/` | 9 JSON files + `MANIFEST.json` (counts, validation record) |
+| `data/states/` | State-by-state reference packages; currently Indiana (92 county GEOIDs, Census vintage, official state/federal source catalog) |
 | `frontend/` | Exact family-version `index.html` + `js/config.js`, `js/directories.js`, `js/live.js` |
 | `tests/` | API (mocked live), seed data, frontend smoke, gauge labels |
 | `Dockerfile`, `docker-compose.yml` | Multi-stage image, named volume `icare-data` |
 | `.github/workflows/ci.yml` | ruff, mypy, validate-seed, pytest, secret scan, docker build |
+| `.github/workflows/usa-source-refresh.yml` | Daily Census state-package refresh, source health checks, validation, and commit of changed official county data |
 
 ## Data model
 
