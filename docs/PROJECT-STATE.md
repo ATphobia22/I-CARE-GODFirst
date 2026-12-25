@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-25  
 **Repository:** https://github.com/ATphobia22/I-CARE-GODFirst  
-**Latest recorded main SHA:** `57c03dabfd75f0e673388e3dd98ba7bd4560345b`
+**Latest recorded main SHA:** `a409d403c0d3ad26df676bff064ce53128650d97`
 
 ## Read first on every restart
 
@@ -36,7 +36,7 @@
 - National county records: 743.
 - Existing regional seed: 61 Love · Grace · Mercy service beacons; 12 historical business assessments; 216 directory rows.
 - The 12 business scorecards are stored in `data/seed/businesses.json`; the source snapshot is November 2026 and does not include per-business source URLs. Current operating status and independent verification are not established by that file.
-- API already exposes `/api/businesses`, `/api/beacons`, `/api/directories`, `/api/grants`, `/api/usa/sources`, and live Grants.gov discovery.
+- API already exposes `/api/businesses`, `/api/beacons`, `/api/directories`, `/api/grants`, `/api/usa/sources`, `/api/impact/framework`, `/api/lighthouse/assessments`, and live Grants.gov discovery.
 
 ## Lighthouse map delivery
 
