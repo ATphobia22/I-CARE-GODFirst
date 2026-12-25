@@ -82,7 +82,7 @@ The ledger includes initial official federal funding references and official sta
 
 ## Registry integrity checkpoint
 
-- Latest deduplication audit: 153 source records, zero duplicate source IDs, zero duplicate canonical URLs, 50 unique state rows with no missing state grant-source registrations, 19 unique geocoded business-location candidates with valid coordinate ranges, 46 unique funding opportunity IDs, and 54 audit events before the latest integrity event was appended.
+- Latest deduplication audit: 153 source records, zero duplicate source IDs, zero duplicate canonical URLs, 50 unique state rows with no missing state grant-source registrations, 19 unique geocoded business-location candidates with valid coordinate ranges, 46 unique funding opportunity IDs, and 59 audit events before the latest successful validator CI event was appended.
 - The registry's stable `source_id`, `candidate_id`, and `opportunity_id` values are the deduplication keys. Always check the ledger before creating a new record. Run `python scripts/validate_source_ledger.py` before committing registry changes; CI runs the same validator automatically.
 
 ## 50-state research tracking
