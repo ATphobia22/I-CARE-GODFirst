@@ -34,6 +34,7 @@
 - `Business` now persists the state code, assessment vintage, and verification status. Migration: `backend/alembic/versions/0002_business_lighthouse_provenance.py`.
 - The seed loader parses the two-letter state from the existing `location` value and stores the November 2026 snapshot vintage. The API does not promote these historic assessments to independently verified current business records.
 
+- Public endpoint `GET /api/usa/research/ledger` exposes the canonical source registry, 50-state progress matrix, business-location discovery candidates, funding opportunity snapshots, and audit events. It is read-only and validates that the ledger contains exactly 50 state rows.
 ## Source ledger
 
 Canonical source records and research queue are in `data/registry/source-ledger.json`. Search engines are discovery channels, not separate source identities. Deduplicate by canonical publisher URL; append aliases to an existing record. Preserve materially distinct program pages and API endpoints as separate records linked by `related_source_ids`.
