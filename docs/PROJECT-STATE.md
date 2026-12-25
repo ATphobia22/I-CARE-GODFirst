@@ -67,7 +67,7 @@ The ledger includes initial official federal funding references and official sta
 ## 50-state research tracking
 
 - `data/registry/source-ledger.json` now contains a 50-state coverage matrix with separate progress for state packages, Lighthouse Test business research, Love · Grace · Mercy provider research, and state grant source research.
-- 17 states currently have at least one registered state funding source: IN, IL, KY, OH, MI, MN, IA, WI, CA, MA, NV, PA, WV, MO, NY, NC, and TN. The source ledger contains 39 source records overall and five dated funding opportunity snapshots. This is a starting inventory, not a complete grant catalog. The other 33 states remain queued; their absence is not a finding that no grants exist.
+- 20 states currently have at least one registered state funding source: IN, IL, KY, OH, MI, MN, IA, WI, CA, MA, NV, PA, WV, MO, NY, NC, TN, AL, AK, and GA. The source ledger contains 48 source records overall and eight dated funding opportunity snapshots. This is a starting inventory, not a complete grant catalog. The other 30 states remain queued; their absence is not a finding that no grants exist.
 - National discovery directories registered: United Way 211 locator, Feeding America member food-bank finder, ACF/OCS Community Action association directory, National CAP Find-a-CAP, NPS SHPO directory, and NCSHPO directory. These locate networks or agencies; they do not independently verify each provider.
 - Michigan's Michigan Lighthouse Assistance Program is a physical historic-lighthouse preservation grant, not an iCARE business Lighthouse Test grant. Keep that program and all maritime-heritage data in a separate domain.
 
@@ -83,6 +83,12 @@ The canonical entries are in `data/registry/source-ledger.json`; these are leads
 - **Tennessee Rural Healthcare Access Modernization Program** — source page describes the program but does not establish that an application window is open.
 
 **Michigan SPARC 2027** — up to $4 million for Michigan-based nonprofits expanding youth career development; the official LEO page lists a January 7, 2027, 3:00 p.m. EST deadline through EGrAMS.
+
+**Southeast Crescent Regional Commission FY2027 SEID** — $17.5 million regional grant program across eligible areas of Alabama, Georgia, Mississippi, North Carolina, South Carolina, and Virginia. Pre-applications are due January 29, 2027; full applications are due April 2, 2027, with invitation and state-specific timeline controls.
+
+**Georgia 2027 CHIP** — $10 million program; applications due January 31, 2027. Eligible applicants include qualifying local governments, public authorities, and nonprofits under the program rules.
+
+**Georgia 2027 Supportive Housing NOFO** — application window closes February 17, 2027 at 5:00 p.m. Eastern; confirm full NOFO eligibility and funding amount.
 
 All deadlines and status must be refreshed from the official opportunity page before an applicant acts.
 
