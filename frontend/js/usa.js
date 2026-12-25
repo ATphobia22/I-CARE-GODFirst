@@ -89,8 +89,15 @@
     }
     countyStatus.textContent = `Loading ${state.name} county geography…`;
     setEmpty(countyList, "Loading official county records…");
-    try {
-      const packageData = await getJson(`/api/usa/state/${encodeURIComponent(state.abbreviation || state.postal || state.name === "Indiana" ? "IN" : "")}/package`);
+    let packageData = null;
+    if (state.state_fips === "18") {
+      try {
+        packageData = await getJson("/api/usa/state/IN/package");
+      } catch {
+        packageData = null;
+      }
+    }
+    if (packageData) {
       counties = packageData.counties.map((county) => ({
         geoid: String(county.geoid),
         county_fips: String(county.county_fips),
@@ -99,21 +106,21 @@
       countyStatus.textContent = `${state.name}: ${counties.length} counties · ${packageData.state.vintage} snapshot as of ${packageData.as_of}`;
       renderCounties();
       await loadSources(packageData.sources);
-    } catch (packageError) {
-      try {
-        const live = await getJson(`/api/usa/counties?state_fips=${encodeURIComponent(state.state_fips)}`);
-        counties = live.items.map((county) => ({
-          geoid: String(county.geoid),
-          county_fips: String(county.county_fips),
-          name: String(county.name)
-        }));
-        countyStatus.textContent = `${state.name}: ${counties.length} live Census county records · retrieved ${live.as_of}. No state snapshot package is published yet.`;
-        renderCounties();
-        await loadSources();
-      } catch (liveError) {
-        countyStatus.textContent = `County data unavailable: ${liveError.message || packageError.message}`;
-        setEmpty(countyList, "The official Census service could not be reached. Try again later.");
-      }
+      return;
+    }
+    try {
+      const live = await getJson(`/api/usa/counties?state_fips=${encodeURIComponent(state.state_fips)}`);
+      counties = live.items.map((county) => ({
+        geoid: String(county.geoid),
+        county_fips: String(county.county_fips),
+        name: String(county.name)
+      }));
+      countyStatus.textContent = `${state.name}: ${counties.length} live Census county records · retrieved ${live.as_of}. No state snapshot package is published yet.`;
+      renderCounties();
+      await loadSources();
+    } catch (liveError) {
+      countyStatus.textContent = `County data unavailable: ${liveError.message}`;
+      setEmpty(countyList, "The official Census service could not be reached. Try again later.");
     }
   }
 
