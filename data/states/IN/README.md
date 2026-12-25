@@ -22,12 +22,9 @@
 
 ## Refresh procedure
 
-1. Re-fetch the current Census TIGERweb county dataset.
-2. Confirm state FIPS `18`, exactly 92 unique county GEOIDs, and county FIPS consistency.
-3. Compare all GEOIDs and names with the current official source.
-4. Update `state.json` vintage and `as_of`, then regenerate `counties.json`.
-5. Run `python -m pytest tests/ -q`, `ruff check .`, `mypy backend`, and `python scripts/validate-seed.py`.
-6. Preserve the prior source vintage in Git history; do not overwrite provenance with a guessed update date.
+The shared daily GitHub Actions workflow runs `python scripts/refresh_state_packages.py --write` against every published state package. The worker fetches the package's official Census TIGERweb county page over HTTPS, parses its published vintage and data date, verifies the 92-county count and all GEOID/FIPS relationships, and writes only when the official source changes. Changed files are committed to `main` by the workflow. A failed source check, invalid record count, duplicate GEOID, non-Census host, or older source date fails the run rather than silently publishing questionable data.
+
+For controlled local verification, run `python scripts/refresh_state_packages.py --root data/states` (check only) or `python scripts/refresh_state_packages.py --root data/states --write` (write validated changes). Preserve the prior source vintage in Git history; do not overwrite provenance with a guessed update date.
 
 ## Official source notes
 
