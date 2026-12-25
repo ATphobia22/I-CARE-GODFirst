@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import re
 import sys
@@ -68,8 +67,12 @@ def _identity_key(row: dict[str, Any]) -> str:
     return "|".join(parts)
 
 
+def _stable_slug(value: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", _normalized(value)).strip("-") or "unknown"
+
+
 def _entity_id(identity_key: str) -> str:
-    return hashlib.sha256(identity_key.encode("utf-8")).hexdigest()[:24]
+    return f"entity-{_stable_slug(identity_key)}"
 
 
 def _directory_pillars(row: dict[str, Any]) -> list[str]:
@@ -116,7 +119,7 @@ def _source_record(
         )
     )
     return {
-        "source_record_id": hashlib.sha256(source_identity.encode("utf-8")).hexdigest()[:24],
+        "source_record_id": f"source-{_stable_slug(source_identity)}",
         "record_type": record_type,
         "source_name": source_name,
         "source_url": source_url,
