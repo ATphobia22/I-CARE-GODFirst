@@ -1,4 +1,4 @@
-""""Tests for official national data adapters; upstream network is isolated."""
+"""Tests for official national data adapters; upstream network is isolated."""
 from fastapi.testclient import TestClient
 
 from backend.app.main import app
