@@ -1111,8 +1111,16 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT research workflow",
       "action": "added_AZ_LA_VT_grant_sources_and_open_opportunities",
-      "commit": "9ebbdacf881fdcbd6208acb86c180978093afddd",
+      "commit": "9a3e88edd8e14720b99554ddc21a24683a4b935a",
       "summary": "Added official Arizona State Grants Office and Governor's Office of Youth, Faith and Family sources; Louisiana Office of Community Development Make a Difference CDBG and Local Government Assistance Program sources; and Vermont FPR LWCF, Public Service AmpliFund, and ACCD funding directory sources. Added four dated leads: Arizona AmeriCorps state-package deadline Jan 6, 2027; Louisiana FY2027 Make a Difference CDBG deadline Jan 20, 2027; Louisiana LGAP window through Feb 26, 2027; Vermont 2027 LWCF deadline Jan 31, 2027 with 50% match."
+    },
+    {
+      "event_id": "audit.2026-12-25.027",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "updated_restart_checkpoint_for_23_state_funding_source_coverage",
+      "commit": "a4d3e152dcfa58bc0e974b271594da01e359f370",
+      "summary": "Updated the durable handoff to 55 canonical source records, 23 states with state-specific grant sources, and 12 dated opportunity snapshots. Added Arizona, Louisiana, and Vermont opportunity dates and eligibility constraints. 27 states remain in the state-specific research queue."
     }
   ],
   "entity_discoveries": [
