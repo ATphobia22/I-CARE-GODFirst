@@ -778,6 +778,14 @@
       "action": "added_lighthouse_map_location_contract_test",
       "commit": "c416ec5cdbadd9a944f0dcd7bf039d2a703167e1",
       "summary": "Extended the research-ledger API test to require all 12 location candidates to have stable assessment_name, latitude, longitude, and Mapbox feature ID, and to reject session-scoped provider references from the durable response."
+    },
+    {
+      "event_id": "audit.2026-12-25.017",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "exposed_positive_impact_framework_through_read_only_api",
+      "commit": "67c4beb0a9a78c6778165b09b76ae4573fcbe169",
+      "summary": "Added GET /api/impact/framework, loading the canonical version-controlled docs/positive-impact-framework.json. The route validates framework identity, schema version, and exact five-dimension taxonomy and returns a 503 integrity error rather than serving a malformed policy. Added API contract test and registered router in FastAPI."
     }
   ],
   "entity_discoveries": [
