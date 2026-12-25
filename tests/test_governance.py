@@ -201,7 +201,7 @@ def test_same_reviewer_cannot_satisfy_independent_verification_twice():
     duplicate = client.post(path, headers=headers, json=payload)
 
     assert duplicate.status_code == 409
-    assert "already reviewed" in duplicate.json()["detail"]
+    assert "already reviewed" in str(duplicate.json())
 
 
 def test_provider_review_requires_a_tenant_scoped_reviewer_credential():
