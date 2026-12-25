@@ -41,7 +41,7 @@ def test_normalize_article_creates_unscored_review_candidate():
     assert item["publisher_domain"] == "news.example.org"
     assert item["region"] == "Midwest"
     assert item["search_theme"] == "positive_opportunity"
-    assert item["candidate_state_codes"] == ["IL", "IN"]
+    assert item["query_state_codes"] == ["IL", "IN"]
     assert item["editorial_status"] == "pending_editorial_review"
     assert item["impact_dimensions"] is None
     assert item["planning_horizons"] is None
