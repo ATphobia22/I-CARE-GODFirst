@@ -1,4 +1,5 @@
 """Daily GDELT news discovery for human-reviewed iCARE Crisis Watch."""
+from __future__ import annotations
 
 import argparse
 import hashlib
