@@ -20,7 +20,7 @@ permissions:
 
 concurrency:
   group: icare-usa-source-check
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   validate:
@@ -50,19 +50,60 @@ jobs:
           else
             echo "No state package updates required."
           fi
-      - name: Check official source availability
+      - name: Check live Census and Grants.gov APIs
         run: |
           python - <<'PY'
           import json
+          import urllib.parse
           import urllib.request
-          checks = {
-              "census_tigerweb": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer?f=pjson",
-              "grants_gov": "https://www.grants.gov/api/api-guide",
+
+          headers = {"User-Agent": "i-CARE-USA-source-monitor/1.0"}
+          census_params = urllib.parse.urlencode({
+              "where": "STATE = '18'",
+              "outFields": "GEOID,STATE,COUNTY,NAME",
+              "returnGeometry": "false",
+              "f": "json",
+          })
+          census_url = (
+              "https://tigerweb.geo.census.gov/arcgis/rest/services/"
+              "TIGERweb/State_County/MapServer/1/query?" + census_params
+          )
+          census_request = urllib.request.Request(census_url, headers=headers)
+          with urllib.request.urlopen(census_request, timeout=30) as response:
+              census = json.load(response)
+          features = census.get("features", [])
+          if census.get("error") or len(features) != 92:
+              raise SystemExit(f"Census TIGERweb: expected 92 Indiana counties, received {len(features)}")
+          for feature in features:
+              attributes = feature.get("attributes", {})
+              if not str(attributes.get("GEOID", "")).startswith("18"):
+                  raise SystemExit("Census TIGERweb returned a county outside Indiana FIPS 18")
+          print(json.dumps({"source": "Census TIGERweb", "status": "ok", "indiana_counties": len(features)}))
+
+          grants_body = {
+              "rows": 1,
+              "startRecordNum": 0,
+              "keyword": "community",
+              "oppStatuses": "posted|forecasted",
+              "eligibilities": "",
+              "agencies": "",
+              "fundingCategories": "",
+              "fundingInstruments": "",
+              "aln": "",
           }
-          for name, url in checks.items():
-              request = urllib.request.Request(url, headers={"User-Agent": "i-CARE-USA-source-monitor/1.0"})
-              with urllib.request.urlopen(request, timeout=25) as response:
-                  if response.status != 200:
-                      raise SystemExit(f"{name}: HTTP {response.status}")
-                  print(json.dumps({"source": name, "status": response.status}))
+          grants_request = urllib.request.Request(
+              "https://api.grants.gov/v1/api/search2",
+              data=json.dumps(grants_body).encode("utf-8"),
+              headers={**headers, "Content-Type": "application/json", "Accept": "application/json"},
+              method="POST",
+          )
+          with urllib.request.urlopen(grants_request, timeout=30) as response:
+              grants = json.load(response)
+          if grants.get("errorcode") not in (0, "0") or not isinstance(grants.get("data"), dict):
+              raise SystemExit("Grants.gov search2 returned an invalid response")
+          print(json.dumps({
+              "source": "Grants.gov search2",
+              "status": "ok",
+              "matching_opportunities": int(grants["data"].get("hitCount") or 0),
+          }))
           PY
