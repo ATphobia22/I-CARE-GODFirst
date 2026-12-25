@@ -139,6 +139,18 @@ Nebraska FY2028 Byrne SCIP and Byrne JAG applications close December 30, 2026 at
 
 **South Dakota Deadwood Fund** — historic-property restoration/rehabilitation grants of $1,000–$25,000 due February 1, 2027 with 1:1 match. This is heritage preservation, not iCARE's business Lighthouse Test funding.
 
+**New Hampshire 2027 CDBG Microenterprise** — deadline February 5, 2027 at 4:00 p.m. Eastern; eligible municipal/county applicants may use nonprofit subrecipients; entitlement communities are excluded.
+
+**Texas FY2028 Public Safety / Criminal Justice grant programs** — application window December 14, 2026 through February 12, 2027; individual program applicant classes differ.
+
+**Texas HHS CFO RTS Initiative 2** — procurement HHS0017518 deadline January 8, 2027; confirm the full solicitation's instrument and applicant scope.
+
+**Wyoming Healthy Wyoming Community Grants** — deadline January 29, 2027 at 5:00 p.m. Mountain; $2,591,204 total program funding.
+
+**Wyoming Education Trust Fund** — school district applications January 5 through March 5, 2027; up to $50,000 per district.
+
+**Utah FY2027 Economic Assistance Grant** — $4.5 million allocation, awards up to $200,000 for qualifying Utah for-profit and nonprofit businesses; current application window not confirmed.
+
 All deadlines and status must be refreshed from the official opportunity page before an applicant acts.
 
 ## Active research queues
