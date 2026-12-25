@@ -8,7 +8,11 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from scripts.ingest_crisis_watch import STATE_NAMES, canonicalize_url
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from scripts.ingest_crisis_watch import STATE_NAMES, canonicalize_url  # noqa: E402
 
 
 def _read_json(path: Path) -> dict[str, Any]:
@@ -129,7 +133,7 @@ def main() -> int:
     parser.add_argument(
         "--root",
         type=Path,
-        default=Path(__file__).resolve().parents[1] / "data" / "crisis-watch",
+        default=ROOT / "data" / "crisis-watch",
     )
     args = parser.parse_args()
     errors = validate_crisis_watch(args.root)
