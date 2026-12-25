@@ -2406,8 +2406,16 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT research workflow",
       "action": "added_OK_SD_state_funding_sources_and_opportunities",
-      "commit": "7a1c14f9fbd84d8a9e0a2b9d24e39d5d5c43f3f4",
+      "commit": "64a1f22fe5654da4db3b48b30d9eae24a44952e1",
       "summary": "Registered Oklahoma DEQ community funding, TSET funding, and OCAST innovation sources; South Dakota Open SD, Arts Council, opioid settlement, DOT economic development grants, and rural health transformation sources. Added Oklahoma DEQ FY2028 grants, TSET school healthy incentive and conference sponsorships, South Dakota FY2028 Arts Council opportunities, FY2027 Opioid Settlement opportunities, and Deadwood Fund historic preservation grant. Heritage grant is explicitly excluded from iCARE Lighthouse Test funding."
+    },
+    {
+      "event_id": "audit.2026-12-25.043",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "updated_restart_checkpoint_for_46_state_grant_source_coverage",
+      "commit": "723e128815fd4a2386ca5901721d4167497b453d",
+      "summary": "Updated the durable checkpoint to 129 canonical source records, 46 states with state-specific funding sources, and 37 dated opportunity snapshots. Oklahoma and South Dakota are now registered; New Hampshire, Texas, Utah, and Wyoming remain queued."
     }
   ],
   "entity_discoveries": [
