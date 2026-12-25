@@ -74,3 +74,4 @@ def test_state_directory_is_exactly_50_states_and_excludes_dc(monkeypatch):
     assert response.status_code == 200
     assert response.json()["total"] == 50
     assert all(item["state_fips"] != "11" for item in response.json()["items"])
+    usa._cache.pop("states", None)
