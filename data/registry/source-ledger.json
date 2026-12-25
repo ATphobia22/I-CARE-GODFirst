@@ -1410,8 +1410,16 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT research workflow",
       "action": "added_ME_RI_CT_DE_state_grant_sources",
-      "commit": "1c7857543e11185feee23a55b0f4a2c0e5c92855",
+      "commit": "a28b88a18ff5f6bd40a681a27ef7c97a767b26b7",
       "summary": "Added Maine Community Funding Finder, Rhode Island Grants Management Office and eCivis GMS, Connecticut DECD and DEEP grant directories, and Delaware Grant-in-Aid, DEMA grants, Site Readiness Fund, and EDGE sources. Added Delaware FY2028 senior-center Grant-in-Aid application window and rolling Site Readiness Fund opportunity. New state-specific source coverage includes ME, RI, CT, and DE."
+    },
+    {
+      "event_id": "audit.2026-12-25.032",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "updated_restart_checkpoint_for_30_state_grant_source_coverage",
+      "commit": "97ce55a87e93eff7fd69dc4ce6181478316d20d0",
+      "summary": "Updated the durable checkpoint to 72 canonical source records, 30 states with state-specific funding sources, and 15 dated opportunity snapshots. Maine, Rhode Island, Connecticut, and Delaware are now registered; 20 states remain in the state-specific research queue."
     }
   ],
   "entity_discoveries": [
