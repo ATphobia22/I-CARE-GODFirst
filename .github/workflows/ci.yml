@@ -69,6 +69,9 @@ jobs:
       - name: Crisis Watch inbox validation
         run: python scripts/validate_crisis_watch.py
 
+      - name: Love Grace Mercy registry integrity validation
+        run: python scripts/build_lgm_registry.py --check
+
 
       - name: Tests (pytest)
         run: python -m pytest tests/ -q
