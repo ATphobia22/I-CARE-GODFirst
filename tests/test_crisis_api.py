@@ -80,24 +80,42 @@ def review_payload() -> dict:
             "spiritual": {"impact_level": "unknown", "evidence": evidence},
         },
         "planning_horizons": {
-            "immediate_24_72h": "Identify who needs immediate support and which verified local resources can respond.",
-            "long_term": "Track access to stable work, health support, and community services over the next year.",
-            "generational_echo": "Consider whether children experience greater safety, trust, belonging, and opportunity.",
+            "immediate_24_72h": (
+                "Identify who needs immediate support and which verified local "
+                "resources can respond."
+            ),
+            "long_term": (
+                "Track access to stable work, health support, and community "
+                "services over the next year."
+            ),
+            "generational_echo": (
+                "Consider whether children experience greater safety, trust, "
+                "belonging, and opportunity."
+            ),
         },
         "positive_counterweights": [
             {
-                "description": "Verified local volunteer response and a new community recovery center.",
+                "description": (
+                    "Verified local volunteer response and a new community "
+                    "recovery center."
+                ),
                 "source_url": "https://news.example.org/community-recovery",
             }
         ],
         "positive_counterweight_scan_completed": True,
         "forgiveness_principle_acknowledged": True,
-        "accountability_context": "Describe responsibility and repair without reducing a person to one mistake.",
+        "accountability_context": (
+            "Describe responsibility and repair without reducing a person "
+            "to one mistake."
+        ),
         "evidence_urls": [
             "https://news.example.org/community-recovery",
             "https://example.org/official-notice",
         ],
-        "rationale": "The article was checked against primary evidence and reviewed across all five dimensions and three horizons.",
+        "rationale": (
+            "The article was checked against primary evidence and reviewed "
+            "across all five dimensions and three horizons."
+        ),
     }
 
 
