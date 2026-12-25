@@ -2282,6 +2282,114 @@
       "last_checked_utc": "2026-12-25",
       "verification_status": "primary_source_confirmed",
       "related_source_ids": []
+    },
+    {
+      "source_id": "national.business.bcorp-directory",
+      "title": "B Lab Certified B Corporation Directory",
+      "publisher": "B Lab Global",
+      "jurisdiction": "US",
+      "source_class": "national_business_impact_discovery_directory",
+      "canonical_url": "https://bcorporation.net/directory",
+      "access_method": "Searchable global directory by keyword and location",
+      "coverage": "Certified B Corporations operating in the United States and internationally; potential business candidates with verified B Lab certification status.",
+      "limitations": "Certification is a discovery signal for social/environmental performance and accountability, not an iCARE Lighthouse score or proof of positive impact in a particular local community. Certification criteria and recertification dates should be checked.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_directory_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "national.business.worker-coop-directory",
+      "title": "U.S. Federation of Worker Cooperatives — Worker Co-op and Democratic Workplace Directory",
+      "publisher": "U.S. Federation of Worker Cooperatives / Democracy at Work Institute",
+      "jurisdiction": "US",
+      "source_class": "national_worker_owned_business_discovery_directory",
+      "canonical_url": "https://www.usworker.coop/directory/",
+      "access_method": "Searchable national directory; separate current member directory",
+      "coverage": "Worker cooperatives, democratic workplaces, and support organizations across the United States.",
+      "limitations": "The directory may contain omissions or errors; submit corrections to the directory publisher. Worker ownership is a candidate discovery signal, not proof of iCARE dimension scores.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_directory_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "national.business.usda-local-food-directory",
+      "title": "USDA AMS Local Food Directories",
+      "publisher": "USDA Agricultural Marketing Service",
+      "jurisdiction": "US",
+      "source_class": "national_local_food_business_discovery_directory",
+      "canonical_url": "https://www.ams.usda.gov/services/local-regional/food-directories-listings",
+      "access_method": "Searchable directories, downloadable CSV data, and API endpoints requiring an access key",
+      "coverage": "Agritourism businesses, CSAs, farmers markets, food hubs, and on-farm markets; includes location, products, payment methods, and SNAP participation fields where listed.",
+      "limitations": "Listings are voluntarily maintained and the new directory platform is still adding businesses. Not all local food businesses are listed; directory presence does not verify current operations or iCARE Lighthouse status. API access requires a key; CSV download is available.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_government_directory_confirmed",
+      "related_source_ids": [
+        "national.211.locator",
+        "national.feeding-america.food-bank-locator"
+      ]
+    },
+    {
+      "source_id": "national.community.main-street-america",
+      "title": "Main Street America — Main Street Communities Directory",
+      "publisher": "Main Street America / National Main Street Center",
+      "jurisdiction": "US",
+      "source_class": "national_community_commercial-district_discovery_directory",
+      "canonical_url": "https://mainstreet.org/our-network/main-street-communities",
+      "access_method": "Public map and searchable directory of Affiliate, Accredited, and partner communities/programs",
+      "coverage": "More than 1,600 communities and local partner organizations supporting downtown and neighborhood commercial districts, small-business ecosystems, place-based economic development, and community preservation.",
+      "limitations": "The directory primarily lists community organizations and programs, not every business within a district. Inclusion indicates network participation, not an iCARE Lighthouse score or independent verification of individual businesses.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_directory_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "national.financial.cdfi-certified-directory",
+      "title": "U.S. Treasury CDFI Fund — Certified CDFI List",
+      "publisher": "U.S. Department of the Treasury, Community Development Financial Institutions Fund",
+      "jurisdiction": "US",
+      "source_class": "national_mission_driven_financial_institution_directory",
+      "canonical_url": "https://www.cdfifund.gov/cdficert",
+      "access_method": "Official list of currently certified CDFIs and searchable awards database",
+      "coverage": "Certified mission-driven financial institutions in all 50 states, DC, Guam, and Puerto Rico, including community development banks, credit unions, loan funds, and venture funds.",
+      "limitations": "CDFI certification verifies institutional status, not the quality of an individual product or local service. CDFIs are financial resources, not automatically businesses to score under the iCARE Lighthouse Test.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_government_directory_confirmed",
+      "related_source_ids": [
+        "national.financial.cdfi-cims-map",
+        "national.financial.ofn-cdfi-locator"
+      ]
+    },
+    {
+      "source_id": "national.financial.cdfi-cims-map",
+      "title": "U.S. Treasury CDFI Fund CIMS Mapping Tool",
+      "publisher": "U.S. Department of the Treasury, Community Development Financial Institutions Fund",
+      "jurisdiction": "US",
+      "source_class": "national_financial_inclusion_geospatial_tool",
+      "canonical_url": "https://www.cdfifund.gov/cims/",
+      "access_method": "Interactive map by address, census tract, and geography",
+      "coverage": "CDFI Fund program eligibility areas, certified CDFI footprint and Opportunity Zone/other program eligibility layers.",
+      "limitations": "Eligibility mapping is program-specific and does not itself establish that a CDFI will serve a given applicant or project. Verify service area with the institution.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_government_tool_confirmed",
+      "related_source_ids": [
+        "national.financial.cdfi-certified-directory"
+      ]
+    },
+    {
+      "source_id": "national.financial.ofn-cdfi-locator",
+      "title": "Opportunity Finance Network CDFI Locator",
+      "publisher": "Opportunity Finance Network",
+      "jurisdiction": "US",
+      "source_class": "national_cdfi_service_area_locator",
+      "canonical_url": "https://www.ofn.org/cdfi--locator/",
+      "access_method": "Free searchable locator by organization, type, area served, and lending focus",
+      "coverage": "Opportunity Finance Network member CDFIs serving rural, urban, and Native communities across the United States.",
+      "limitations": "OFN member directory does not include all certified CDFIs; service area and product availability must be confirmed with each institution.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "nonprofit_directory_confirmed",
+      "related_source_ids": [
+        "national.financial.cdfi-certified-directory"
+      ]
     }
   ],
   "research_queue": [
@@ -2738,6 +2846,14 @@
       "action": "ran_source_location_state_and_opportunity_deduplication_audit",
       "commit": "d4dcaf9cdb674a1b62dc76401c155305462f56b2",
       "summary": "Integrity audit results: 146 source records; zero duplicate source IDs; zero duplicate canonical URLs; exactly 50 unique state rows and zero states without registered grant sources; 19 unique geocoded business-location candidates; zero duplicate candidate IDs; zero invalid coordinate ranges; 12 historical scorecards and seven pending candidates; 46 unique funding opportunity IDs. Audit events are append-only and the ledger remains the canonical restart/deduplication artifact."
+    },
+    {
+      "event_id": "audit.2026-12-25.052",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_national_business_and_mission_driven_finance_discovery_directories",
+      "commit": "d764db07fc1e8afbd2273daca912aac9a67abb96",
+      "summary": "Added national candidate-discovery sources: B Lab Certified B Corp Directory; U.S. Federation of Worker Cooperatives; USDA AMS Local Food Directories (CSV/API with API key); Main Street America communities directory; U.S. Treasury CDFI certified list and CIMS map; and OFN CDFI locator. Each is explicitly labeled as a discovery signal, not proof of iCARE Lighthouse score or local impact."
     }
   ],
   "entity_discoveries": [
