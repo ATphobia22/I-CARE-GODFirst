@@ -438,6 +438,123 @@
       "last_checked_utc": "2026-12-25",
       "verification_status": "official_source_confirmed",
       "related_source_ids": []
+    },
+    {
+      "source_id": "state.MO.dnr-funding-portal",
+      "title": "Missouri Department of Natural Resources Funding Opportunities Portal",
+      "publisher": "Missouri Department of Natural Resources",
+      "jurisdiction": "MO",
+      "source_class": "state_agency_grant_and_loan_portal",
+      "canonical_url": "https://dnr.mo.gov/financial-assistance-opportunities/funding-portal",
+      "access_method": "Agency funding opportunity pages and application portal",
+      "coverage": "Missouri DNR financial assistance opportunities; electronic applications, status tracking, reports, and reimbursements.",
+      "limitations": "Agency-specific, not a statewide portal; some programs may be grants or loans and each program page controls eligibility.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.MO.servmo.americorps",
+      "title": "Missouri AmeriCorps State & National Funding Opportunity",
+      "publisher": "Missouri ServMO",
+      "jurisdiction": "MO",
+      "source_class": "state_administered_federal_grant_opportunity",
+      "canonical_url": "https://serv.mo.gov/grant-opportunities/",
+      "access_method": "Public NOFO and supplemental guidance",
+      "coverage": "FY2027–28 Missouri AmeriCorps State & National competitive funding.",
+      "limitations": "The published notice showed an October 9, 2026 notice-of-intent deadline and November 6, 2026 application deadline; both had passed by December 25, 2026. Retain as historical source, not open funding.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_closed_cycle",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.NY.sfs.grant-opportunity-portal",
+      "title": "New York Statewide Financial System Public Portal — Grant Opportunities",
+      "publisher": "New York Statewide Financial System / State of New York",
+      "jurisdiction": "NY",
+      "source_class": "statewide_grant_opportunity_portal",
+      "canonical_url": "https://esupplier.sfs.ny.gov/psc/fscm/SUPPLIER/ERP/c/NY_SUPPUB_FL.NY_ESUP_PUB_WEL_FL.GBL",
+      "access_method": "Public portal; opportunity search and email notifications are available without login; application and grant management functions require vendor account/prequalification as applicable.",
+      "coverage": "New York State agency grant opportunities, including anticipated and available opportunities.",
+      "limitations": "New York transitioned most grant management from Grants Gateway to SFS in January 2024; a limited number of legacy opportunities may remain in Grants Gateway. Verify current program destination.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.NC.grant-opportunities",
+      "title": "North Carolina Grant Opportunities",
+      "publisher": "State of North Carolina",
+      "jurisdiction": "NC",
+      "source_class": "statewide_grant_opportunity_directory",
+      "canonical_url": "https://www.nc.gov/your-government/all-nc-state-services/grant-opportunities",
+      "access_method": "Public searchable state service directory",
+      "coverage": "State grant programs listed by category, program, agency, and description.",
+      "limitations": "A directory of programs; each administering agency's page controls live status, eligibility, and application steps.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.NC.renew-nc.commercial-district",
+      "title": "Renew NC Commercial District Revitalization Program — Round 2",
+      "publisher": "North Carolina Department of Commerce / Renew NC",
+      "jurisdiction": "NC",
+      "source_class": "state_disaster_recovery_grant_opportunity",
+      "canonical_url": "https://www.commercerecovery.nc.gov/renew-nc-programs/commercial-district-revitalization-program",
+      "access_method": "Official program page, NOFO, and Renew NC grant portal",
+      "coverage": "Commercial district revitalization funding for eligible North Carolina applicants and projects.",
+      "limitations": "The published Round 2 application period runs December 22, 2026 through April 20, 2027. Applicant eligibility, award rules, and readiness requirements are controlled by the current NOFO.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_open_application_window",
+      "related_source_ids": [
+        "state.NC.grant-opportunities"
+      ]
+    },
+    {
+      "source_id": "state.TN.grant-funding-information",
+      "title": "Tennessee Grant Funding Information",
+      "publisher": "Tennessee Department of General Services / Central Procurement Office",
+      "jurisdiction": "TN",
+      "source_class": "state_agency_grant_directory",
+      "canonical_url": "https://www.tn.gov/generalservices/procurement/central-procurement-office--cpo-/library-/grant-funding-information.html",
+      "access_method": "Public list of state agency competitive grant funding opportunities",
+      "coverage": "Grant funding opportunities offered by Tennessee state agencies across multiple departments.",
+      "limitations": "The state says the page is updated periodically and directs applicants to agency staff; it is not a live guarantee that each opportunity is open.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.TN.rural-funding-toolbox",
+      "title": "Tennessee Rural Toolbox — Search for Grants",
+      "publisher": "Tennessee Department of Economic and Community Development / State of Tennessee",
+      "jurisdiction": "TN",
+      "source_class": "state_rural_funding_directory",
+      "canonical_url": "https://www.tn.gov/rural",
+      "access_method": "Public rural funding opportunities database and program resources",
+      "coverage": "State funding opportunities and partnerships relevant to rural communities, including workforce, education, infrastructure, and economic development.",
+      "limitations": "Program eligibility and current availability must be verified on each administering agency's page.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.TN.ramp.healthcare-modernization",
+      "title": "Rural Healthcare Access Modernization Program",
+      "publisher": "Tennessee Department of Health",
+      "jurisdiction": "TN",
+      "source_class": "state_health_infrastructure_grant_program",
+      "canonical_url": "https://www.tn.gov/content/tn/health/ramp.html",
+      "access_method": "Official program page and application information",
+      "coverage": "Tennessee rural health capital projects for hospitals and primary care practices; program page describes a $104.4 million program and eligible governmental, nonprofit, and for-profit entities serving rural populations in the state's 95 counties.",
+      "limitations": "The page directs interested organizations to monitor for posted application documentation and dates; do not mark applications open without a current notice.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_program_reference_application_status_unconfirmed",
+      "related_source_ids": [
+        "state.TN.grant-funding-information",
+        "state.TN.rural-funding-toolbox"
+      ]
     }
   ],
   "research_queue": [
@@ -573,6 +690,14 @@
       "action": "completed_50_state_status_matrix_and_registered_13_state_funding_sources",
       "commit": "55ee713a2263282235114058a593767aa34f9dab",
       "summary": "Created a 50-state tracking matrix. Registered state grant source records for 13 states (IN, IL, KY, OH, MI, MN, IA, WI, CA, MA, NV, PA, WV) and national community discovery directories. 37 states remain unresearched; no inference is made that funding or providers are absent. Physical lighthouse preservation programs are explicitly excluded from the iCARE Lighthouse Test funding domain."
+    },
+    {
+      "event_id": "audit.2026-12-25.013",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "expanded_state_grant_source_registry_for_MO_NY_NC_TN",
+      "commit": "86d077030e88a29e3579c5c9090ce44c91a59e62",
+      "summary": "Registered official state grant/funding sources for Missouri, New York, North Carolina, and Tennessee. New York's SFS Public Portal is identified as the current statewide grant search after the Grants Gateway transition; Missouri DNR is agency-specific; NC has a state grant directory and an open Renew NC Round 2 application window through 2027-04-20; Tennessee has a periodically updated state-agency grant page and a rural funding toolbox. Missouri's 2027-28 AmeriCorps notice is retained as a closed historical cycle."
     }
   ],
   "entity_discoveries": [
@@ -987,9 +1112,12 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
-      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+      "state_grant_research_status": "official_state_sources_registered",
+      "grant_source_ids": [
+        "state.MO.dnr-funding-portal",
+        "state.MO.servmo.americorps"
+      ],
+      "next_action": "Expand agency-specific sources, classify current notices, and verify applicant/project eligibility; avoid duplicate canonical URLs."
     },
     {
       "state_code": "MT",
@@ -1066,9 +1194,11 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
-      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+      "state_grant_research_status": "official_state_sources_registered",
+      "grant_source_ids": [
+        "state.NY.sfs.grant-opportunity-portal"
+      ],
+      "next_action": "Expand agency-specific sources, classify current notices, and verify applicant/project eligibility; avoid duplicate canonical URLs."
     },
     {
       "state_code": "NC",
@@ -1077,9 +1207,12 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
-      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+      "state_grant_research_status": "official_state_sources_registered",
+      "grant_source_ids": [
+        "state.NC.grant-opportunities",
+        "state.NC.renew-nc.commercial-district"
+      ],
+      "next_action": "Expand agency-specific sources, classify current notices, and verify applicant/project eligibility; avoid duplicate canonical URLs."
     },
     {
       "state_code": "ND",
@@ -1180,9 +1313,13 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
-      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+      "state_grant_research_status": "official_state_sources_registered",
+      "grant_source_ids": [
+        "state.TN.grant-funding-information",
+        "state.TN.rural-funding-toolbox",
+        "state.TN.ramp.healthcare-modernization"
+      ],
+      "next_action": "Expand agency-specific sources, classify current notices, and verify applicant/project eligibility; avoid duplicate canonical URLs."
     },
     {
       "state_code": "TX",
