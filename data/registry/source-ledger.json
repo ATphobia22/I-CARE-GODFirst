@@ -850,6 +850,130 @@
       "last_checked_utc": "2026-12-25",
       "verification_status": "official_source_confirmed_no_active_programs_at_check",
       "related_source_ids": []
+    },
+    {
+      "source_id": "state.NJ.treasury.grants-management",
+      "title": "New Jersey State Grants Opportunities",
+      "publisher": "New Jersey Department of the Treasury, Grants Management Office",
+      "jurisdiction": "NJ",
+      "source_class": "state_grant_opportunity_directory",
+      "canonical_url": "https://www.nj.gov/treasury/grants-management/opportunities/state/",
+      "access_method": "Public directory linking to agency grant opportunities",
+      "coverage": "State department and agency financial assistance, including legislatively mandated grants and federal subaward opportunities.",
+      "limitations": "The Grants Management Office does not award grants and explicitly states the list is not comprehensive; individual agencies set criteria, award, and monitor programs.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_non_comprehensive",
+      "related_source_ids": [
+        "state.NJ.dca.sage"
+      ]
+    },
+    {
+      "source_id": "state.NJ.dca.sage",
+      "title": "New Jersey Department of Community Affairs SAGE Grant Management System",
+      "publisher": "New Jersey Department of Community Affairs",
+      "jurisdiction": "NJ",
+      "source_class": "state_agency_grant_management_portal",
+      "canonical_url": "https://nj.gov/dca/dhcr/grants/",
+      "access_method": "System for Administering Grants Electronically (SAGE)",
+      "coverage": "DCA grant opportunity identification, application submission, review, approval, monitoring, and grantee management.",
+      "limitations": "Agency-specific portal; not a complete New Jersey state grant finder.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.NJ.treasury.grants-management"
+      ]
+    },
+    {
+      "source_id": "state.WA.fund-directory",
+      "title": "Washington Fund Directory",
+      "publisher": "Office of the Washington State Treasurer",
+      "jurisdiction": "WA",
+      "source_class": "statewide_funding_directory",
+      "canonical_url": "https://tre.wa.gov/financing-and-debt/other-programs/washington-fund-directory",
+      "access_method": "Public searchable directory of state funding programs",
+      "coverage": "More than 140 Washington state programs across education, emergency management, environment, water, energy, housing, infrastructure, economic development, recreation, culture, social services, and transportation.",
+      "limitations": "Directory identifies possible funding sources; program administering agency controls grant/loan terms, eligibility, deadlines, and application.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.WA.fundhub"
+      ]
+    },
+    {
+      "source_id": "state.WA.fundhub",
+      "title": "FundHubWA — Washington Funding Opportunities",
+      "publisher": "Washington State Department of Commerce",
+      "jurisdiction": "WA",
+      "source_class": "state_federal_funding_opportunity_portal",
+      "canonical_url": "https://fundhub.wa.gov/funding-opportunities/",
+      "access_method": "Public filterable funding opportunity portal; no account required for browsing",
+      "coverage": "Curated state and federal grants, loans, rebates, and other opportunities, particularly climate, clean energy, resilience, infrastructure, and community funding; supports filters by applicant type and sector.",
+      "limitations": "FundHubWA is a discovery portal, not the grantor; applicants apply through the agency providing each opportunity. The portal's catalog is scoped to listed program areas, not every funding source.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.WA.fund-directory"
+      ]
+    },
+    {
+      "source_id": "state.OR.business-oregon.programs",
+      "title": "Business Oregon Programs Directory",
+      "publisher": "Oregon Business Development Department (Business Oregon)",
+      "jurisdiction": "OR",
+      "source_class": "state_agency_grant_loan_and_incentive_directory",
+      "canonical_url": "https://www.oregon.gov/biz/programs/Pages/default.aspx",
+      "access_method": "Public program directory by name and topic",
+      "coverage": "Approximately 90 state grant, loan, tax incentive, and other programs supporting businesses, communities, and Oregon's economy.",
+      "limitations": "Program instruments vary; do not classify all listed programs as grants. Each program page controls eligibility and availability.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.OR.business-oregon.sbsf"
+      ]
+    },
+    {
+      "source_id": "state.OR.business-oregon.sbsf",
+      "title": "Oregon Small Business Sustainability Fund",
+      "publisher": "Oregon Business Development Department (Business Oregon)",
+      "jurisdiction": "OR",
+      "source_class": "state_small_business_grant_and_financing_program",
+      "canonical_url": "https://www.oregon.gov/biz/programs/pages/sbsf.aspx",
+      "access_method": "Official program page and program partners",
+      "coverage": "Grants up to $75,000 leveraged with private financing and business consulting to stabilize and grow eligible small businesses; priorities include rural and underrepresented businesses.",
+      "limitations": "The program has public-benefit and eligible-use criteria; current application availability must be confirmed with program partners. Grant funding is leveraged with private financing.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_program_reference_application_status_unconfirmed",
+      "related_source_ids": [
+        "state.OR.business-oregon.programs"
+      ]
+    },
+    {
+      "source_id": "state.OR.hecc.grants",
+      "title": "Oregon Higher Education Coordinating Commission Grant and Contract Opportunities",
+      "publisher": "Oregon Higher Education Coordinating Commission",
+      "jurisdiction": "OR",
+      "source_class": "state_agency_grant_opportunity_directory",
+      "canonical_url": "https://www.oregon.gov/highered/about/pages/grants-contracts.aspx",
+      "access_method": "Official current grant and contract RFA/RFP listings",
+      "coverage": "HECC and OregonServes grants and contracts, including education, workforce, and AmeriCorps-related programs.",
+      "limitations": "Agency-specific; each RFA has separate applicant, project, and deadline requirements. Some published 2026 deadlines have passed.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.OR.odot.public-transportation-funding",
+      "title": "Oregon Public Transportation Funding Opportunities",
+      "publisher": "Oregon Department of Transportation, Rail and Public Transit Division",
+      "jurisdiction": "OR",
+      "source_class": "state_transportation_grant_opportunity_directory",
+      "canonical_url": "https://www.oregon.gov/ODOT/RPTD/Pages/Funding-Opportunities.aspx",
+      "access_method": "Official grant program notices, timelines, and application instructions",
+      "coverage": "Oregon public transportation funding programs, including the Statewide Transportation Improvement Fund (STIF) Formula Fund.",
+      "limitations": "Program-specific public transportation applicant and plan requirements apply; current STIF deadline is January 14, 2027 as published on the page.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
     }
   ],
   "research_queue": [
@@ -1130,6 +1254,14 @@
       "commit": "fc0c0e14fddced25d525eaade06f4ef89d6104c5",
       "workflow_run_id": 51856168015,
       "summary": "CI run 51856168015 completed successfully on the code revision that introduced the state/federal funding register. Results: Ruff passed; mypy passed; seed validation passed; 78 pytest tests passed; Alembic migration smoke test passed; business seed idempotence and IN/IL/KY state/vintage assertions passed; USA portal JavaScript syntax passed; secret scan passed; Docker build (no push) passed. Later changes after this tested revision are source-ledger and documentation updates; a final run for the newest data snapshot is queued."
+    },
+    {
+      "event_id": "audit.2026-12-25.029",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_NJ_WA_OR_grant_sources_and_Oregon_STIF_lead",
+      "commit": "d0d8eae7fc4344e521e3470d61c619fff20a3fb7",
+      "summary": "Registered New Jersey Treasury state grant opportunities and DCA SAGE; Washington Fund Directory and FundHubWA; Oregon Business Oregon program directory/SBSF, HECC grants, and ODOT public transportation funding. Added Oregon STIF Formula Fund opportunity with published January 14, 2027 deadline. New state-specific grant-source coverage includes NJ, WA, and OR."
     }
   ],
   "entity_discoveries": [
@@ -1706,8 +1838,11 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.NJ.treasury.grants-management",
+        "state.NJ.dca.sage"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -1793,8 +1928,13 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.OR.business-oregon.programs",
+        "state.OR.business-oregon.sbsf",
+        "state.OR.hecc.grants",
+        "state.OR.odot.public-transportation-funding"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -1919,8 +2059,11 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.WA.fund-directory",
+        "state.WA.fundhub"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -2214,6 +2357,22 @@
       ],
       "project_fit": "Development of public outdoor recreation spaces, parks, open spaces, and recreation facilities in Vermont.",
       "limitations": "The program's published request range is recommended, not a guarantee of award. A 50% match is required; confirm project eligibility and application steps with Vermont FPR.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.OR.2027.STIF-formula-fund",
+      "source_id": "state.OR.odot.public-transportation-funding",
+      "title": "Oregon Statewide Transportation Improvement Fund (STIF) Formula Fund",
+      "funding_agency": "Oregon Department of Transportation, Rail and Public Transit Division",
+      "official_opportunity_url": "https://www.oregon.gov/ODOT/RPTD/Pages/Funding-Opportunities.aspx",
+      "instrument_type": "state_public_transportation_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "application_open_date": "2026-08-19",
+      "closing_date": "2027-01-14",
+      "eligible_applicant_types": "See current STIF rules and program guidance; confirm qualified public transportation providers and subrecipient arrangements.",
+      "project_fit": "Expand, improve, and maintain public transportation services in Oregon.",
+      "limitations": "The published timeline lists an optional initial application deadline of October 29, 2026 and final application submission deadline of January 14, 2027. Review STIF plan requirements and program guidance.",
       "last_checked_utc": "2026-12-25"
     }
   ],
