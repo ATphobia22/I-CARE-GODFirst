@@ -754,6 +754,14 @@
       "action": "geocoded_12_historical_lighthouse_business_candidates",
       "commit": "c25aa005b2d68955c063a28acaf40aa7c12c8871",
       "summary": "Resolved all 12 historical Lighthouse Test business candidate locations using Mapbox Search Box POI/address geocoding. Saved coordinates, Mapbox feature IDs, and precision class to the durable entity_discoveries ledger. Four results were rooftop address matches; remaining results are POI points. This is secondary geocoding only and does not establish current operating status or independent business verification. No Lighthouse scores were modified."
+    },
+    {
+      "event_id": "audit.2026-12-25.016",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "established_GodFirst_positive_community_impact_operating_framework",
+      "commit": "cf1a22839bd7216f96037593f4ecc6a13ed5ab35",
+      "summary": "Created docs/positive-impact-framework.json as canonical schema 1.0.0. It formalizes the Christian Love·Grace·Mercy mission; Fortune 500-style operating model; five dimensions; separate Lighthouse score and net verdict; non-shaming public-offer assessment; resource taxonomy; verification lifecycle; distinction between listing/referral/service connection/confirmed need met; Crisis Watch three horizons and positive-counterweight scan; privacy and non-coercion safeguards; map layers; grant pipeline; and scripture theme references. Integrated the standard into README, Lighthouse/Crisis Watch domain guide, and project restart save state."
     }
   ],
   "entity_discoveries": [
@@ -1627,5 +1635,24 @@
       "limitations": "Competitive scoring includes applicant capacity, community need, development approach, leveraged resources, and long-term outcomes. Check the official Round 2 NOFO and portal for applicant and project eligibility.",
       "last_checked_utc": "2026-12-25"
     }
-  ]
+  ],
+  "canonical_framework": {
+    "framework_id": "icare-godfirst-positive-community-impact",
+    "schema_version": "1.0.0",
+    "path": "docs/positive-impact-framework.json",
+    "canonical_for": [
+      "mission",
+      "enterprise_operating_model",
+      "five_dimensions",
+      "lighthouse_test",
+      "love_grace_mercy_registry",
+      "needs_met_lifecycle",
+      "crisis_watch",
+      "positive_impact_measurement",
+      "map_layers",
+      "grant_and_resource_pipeline",
+      "governance"
+    ],
+    "last_updated": "2026-12-25"
+  }
 }
