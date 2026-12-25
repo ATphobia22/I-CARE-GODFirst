@@ -376,3 +376,26 @@ def test_metrics_and_error_envelope():
         assert r.json()["service"] == "icare-api"
     else:
         assert "icare" in r.text.lower()
+
+def test_positive_impact_framework_is_served_from_canonical_policy():
+    response = client.get("/api/impact/framework")
+    assert response.status_code == 200
+    body = response.json()
+    assert body["framework_id"] == "icare-godfirst-positive-community-impact"
+    assert body["version"] == "1.0.0"
+    assert body["guiding_principles"][0]["id"] == "love"
+    assert {dimension["id"] for dimension in body["five_dimensions"]} == {
+        "financial",
+        "psychological_emotional",
+        "physical",
+        "vocational",
+        "spiritual",
+    }
+    assert body["love_grace_mercy_registry"]["measurement_rule"].find(
+        "map pin"
+    ) >= 0
+    assert body["governance"]["religious_identity"].find(
+        "must not require religious participation"
+    ) >= 0
+
+
