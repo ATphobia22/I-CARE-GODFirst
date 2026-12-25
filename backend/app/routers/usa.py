@@ -182,10 +182,16 @@ def state_package(state_code: str) -> dict[str, Any]:
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
     except FileNotFoundError as exc:
-        raise HTTPException(status_code=404, detail="state reference package is not published") from exc
+        raise HTTPException(
+            status_code=404,
+            detail="state reference package is not published",
+        ) from exc
     return {
         **package,
         "as_of": package["state"]["as_of"],
         "data_status": "official_reference_snapshot",
-        "coverage_notice": "County boundaries do not establish facility presence, service availability, or a service gap.",
+        "coverage_notice": (
+            "County boundaries do not establish facility presence, service availability, "
+            "or a service gap."
+        ),
     }
