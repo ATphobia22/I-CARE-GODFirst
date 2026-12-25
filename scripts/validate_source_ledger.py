@@ -231,7 +231,12 @@ def validate_ledger(ledger: dict[str, Any]) -> list[str]:
                 f"opportunity {opportunity_id} references unknown opportunity source_id "
                 f"{source_id}"
             )
-        for url_field in ("official_opportunity_url", "alternate_listing_url", "nofa_url", "application_url"):
+        for url_field in (
+            "official_opportunity_url",
+            "alternate_listing_url",
+            "nofa_url",
+            "application_url",
+        ):
             url_value = opportunity.get(url_field)
             if url_value is not None and (
                 not isinstance(url_value, str) or _normalized_url(url_value) is None
@@ -268,7 +273,10 @@ def validate_ledger(ledger: dict[str, Any]) -> list[str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Validate the iCARE source ledger, state coverage, candidate map, and audit trail."
+        description=(
+            "Validate the iCARE source ledger, state coverage, candidate map, "
+            "and audit trail."
+        )
     )
     parser.add_argument(
         "--ledger",
