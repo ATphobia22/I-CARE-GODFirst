@@ -1792,6 +1792,104 @@
       "related_source_ids": [
         "state.ND.commerce.grant-programs"
       ]
+    },
+    {
+      "source_id": "state.CO.dola.grants-portal",
+      "title": "Colorado Department of Local Affairs Division of Local Government Grants Portal",
+      "publisher": "Colorado Department of Local Affairs",
+      "jurisdiction": "CO",
+      "source_class": "state_local_government_grant_application_portal",
+      "canonical_url": "https://dola.colorado.gov/grants_portal/",
+      "access_method": "Official online grant application, contracting, and reporting portal",
+      "coverage": "Colorado local government grant applications and post-award reporting administered through the Division of Local Government.",
+      "limitations": "Intended for local governments and authorized officials; account creation is required. Not a general portal for all Colorado nonprofits or private businesses.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.CO.dola.formulaic-programs"
+      ]
+    },
+    {
+      "source_id": "state.CO.dola.formulaic-programs",
+      "title": "Colorado DOLA Formulaic Programs Portal",
+      "publisher": "Colorado Department of Local Affairs",
+      "jurisdiction": "CO",
+      "source_class": "state_local_government_formula_grant_portal",
+      "canonical_url": "https://dola.colorado.gov/dlg_fp/",
+      "access_method": "Official formula program application portal",
+      "coverage": "Colorado DOLA formulaic local-government funding programs and account management.",
+      "limitations": "Local government applicants only; each formula program has its own eligibility, deadlines, and requirements.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.CO.dola.grants-portal"
+      ]
+    },
+    {
+      "source_id": "state.FL.commerce.incentives-grants",
+      "title": "FloridaCommerce Incentives and Grants",
+      "publisher": "Florida Department of Commerce",
+      "jurisdiction": "FL",
+      "source_class": "statewide_economic_and_community_grant_directory",
+      "canonical_url": "https://www.floridajobs.org/business-growth/incentives---grants",
+      "access_method": "Official state program directory and application links",
+      "coverage": "Florida business, community, workforce, rural development, public infrastructure, and economic development grant/incentive programs.",
+      "limitations": "Programs include grants, loans, incentives, and training; each agency program controls applicant eligibility, deadlines, and application requirements.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.FL.commerce.cdbg-small-cities",
+        "state.FL.commerce.csbg"
+      ]
+    },
+    {
+      "source_id": "state.FL.commerce.cdbg-small-cities",
+      "title": "Florida Small Cities Community Development Block Grant Program",
+      "publisher": "Florida Department of Commerce",
+      "jurisdiction": "FL",
+      "source_class": "state_administered_federal_cdbg_grant",
+      "canonical_url": "https://www.floridajobs.org/community-development/small-cities-and-rural-communities",
+      "access_method": "Official NOFA and electronic application portal access by request",
+      "coverage": "HUD CDBG state program for eligible non-entitlement local governments; Neighborhood Revitalization, Housing Rehabilitation, Commercial Revitalization, and Economic Development.",
+      "limitations": "FFY2026 application window opened December 14, 2026 and closes January 22, 2027. Only non-entitlement units of local government may apply; specific subgrant and open-subgrant conditions apply by program area.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.FL.commerce.incentives-grants"
+      ]
+    },
+    {
+      "source_id": "state.FL.commerce.csbg",
+      "title": "Florida Community Services Block Grant Program",
+      "publisher": "Florida Department of Commerce",
+      "jurisdiction": "FL",
+      "source_class": "state_administered_federal_community_action_funding",
+      "canonical_url": "https://www.floridajobs.org/community-development/community-services-block-grant-program",
+      "access_method": "Official program directory and county-based local agency provider finder",
+      "coverage": "Federal CSBG formula funding to designated local governments and nonprofit Community Action Agencies for poverty reduction, food, housing, transportation, health, employment, and self-sufficiency services.",
+      "limitations": "FloridaCommerce distributes grants to local agency providers and does not provide direct assistance to individuals. Residents apply through the provider serving their county; provider eligibility and availability vary.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "national.211.locator",
+        "national.acf.community-action-associations"
+      ]
+    },
+    {
+      "source_id": "state.FL.dos.grants-portal",
+      "title": "Florida Department of State Grants Portal",
+      "publisher": "Florida Department of State",
+      "jurisdiction": "FL",
+      "source_class": "state_agency_grant_application_portal",
+      "canonical_url": "https://dosgrants.com/",
+      "access_method": "Official Department of State grant application and management portal",
+      "coverage": "Florida Department of State grant programs, including historical preservation and cultural resource grants.",
+      "limitations": "Agency-specific; program pages and solicitations control eligible applicants, deadlines, and matching requirements.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.FL.commerce.incentives-grants"
+      ]
     }
   ],
   "research_queue": [
@@ -2160,6 +2258,14 @@
       "action": "added_ND_NM_state_grant_sources_and_opportunities",
       "commit": "0646eeb9f8e6ecfc05e4788647c43abdcef088d6",
       "summary": "Registered North Dakota WebGrants, Department of Commerce program directory, Industrial Commission Renewable Energy Program, Regional Workforce Impact, and Rural Catalyst sources; New Mexico DHSEM, Indian Affairs, LWCF, Strategic Water Supply, and Community Connect sources. Added ND Renewable Energy Round 59 (April 1, 2027), NM 2026 LWCF (January 5, 2027, 50% match), and NM FY27 Tribal Community Garden rolling-until-funds-expended opportunity."
+    },
+    {
+      "event_id": "audit.2026-12-25.040",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_CO_FL_state_grant_sources_and_Florida_CDBG_opportunity",
+      "commit": "db743982b141c9fcc70a1087bfcff4afed3a2e45",
+      "summary": "Registered Colorado DOLA local-government Grants Portal and Formulaic Programs portal; FloridaCommerce incentives/grants, Small Cities CDBG, CSBG community action provider network, and Florida Department of State grants portal. Added Florida FFY2026 Small Cities CDBG open cycle (December 14, 2026–January 22, 2027) for eligible non-entitlement local governments."
     }
   ],
   "entity_discoveries": [
@@ -2436,8 +2542,11 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.CO.dola.grants-portal",
+        "state.CO.dola.formulaic-programs"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -2477,8 +2586,13 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.FL.commerce.incentives-grants",
+        "state.FL.commerce.cdbg-small-cities",
+        "state.FL.commerce.csbg",
+        "state.FL.dos.grants-portal"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -3652,6 +3766,27 @@
       ],
       "project_fit": "Community-led gardens, food and gardening education, hands-on experience, seed saving, and long-term community capacity building.",
       "limitations": "The program page states the application period remains open until funds are expended; confirm availability and current application documents with IAD.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.FL.FFY2026.small-cities-CDBG",
+      "source_id": "state.FL.commerce.cdbg-small-cities",
+      "title": "Florida FFY2026 Small Cities Community Development Block Grant",
+      "funding_agency": "Florida Department of Commerce",
+      "official_opportunity_url": "https://www.floridajobs.org/community-development/small-cities-and-rural-communities",
+      "nofa_url": "https://www.floridajobs.org/docs/community-development-files/small-cities-and-rural-communities/floridacommerce-cdbg-fall26-nofa.pdf",
+      "instrument_type": "federal_pass_through_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "opening_date": "2026-12-14",
+      "closing_date": "2027-01-22",
+      "closing_time_local": "17:00",
+      "time_zone": "America/New_York",
+      "eligible_applicant_types": [
+        "non-entitlement units of local government"
+      ],
+      "project_fit": "Neighborhood revitalization, housing rehabilitation, commercial revitalization, and economic development in eligible Florida small cities and rural communities.",
+      "limitations": "Some program areas require the local government to have an open CDBG subgrant in the same area. Application portal access and detailed instructions are provided by FloridaCommerce; verify program-specific rules in the current NOFA.",
       "last_checked_utc": "2026-12-25"
     }
   ],
