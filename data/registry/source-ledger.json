@@ -770,7 +770,8 @@
       "mapbox_id": "dXJuOm1ieHBvaTpmZjk3YzVhMy1kMTQ3LTQ0ZDQtYmE4Ni1iOTI4NGNhZmYxYTE",
       "geocode_precision": "poi",
       "geocoding_source_id": "discovery.mapbox.searchbox",
-      "geocoded_on": "2026-12-25"
+      "geocoded_on": "2026-12-25",
+      "assessment_name": "McKim's IGA"
     },
     {
       "candidate_id": "business.buds-hardware.mount-vernon-in",
@@ -785,7 +786,8 @@
       "mapbox_id": "dXJuOm1ieHBvaTowNTJmNDk1Yi1mY2JiLTQ5NjEtYmFjZS1iOWQxYTcxNzNhNzk",
       "geocode_precision": "poi",
       "geocoding_source_id": "discovery.mapbox.searchbox",
-      "geocoded_on": "2026-12-25"
+      "geocoded_on": "2026-12-25",
+      "assessment_name": "Bud's Hardware Store"
     },
     {
       "candidate_id": "business.posey-lanes.mount-vernon-in",
@@ -800,7 +802,8 @@
       "mapbox_id": "dXJuOm1ieGFkcjoxMmNlYzNmNS05OGFiLTQwNjAtYTliYy1lNWU1YjYzNTU4MjI",
       "geocode_precision": "rooftop_address",
       "geocoding_source_id": "discovery.mapbox.searchbox",
-      "geocoded_on": "2026-12-25"
+      "geocoded_on": "2026-12-25",
+      "assessment_name": "Posey Lanes"
     },
     {
       "candidate_id": "business.roadhouse-liquor.mount-vernon-in",
@@ -815,7 +818,8 @@
       "mapbox_id": "dXJuOm1ieHBvaTozZjJiNzk1Zi1kNDllLTRiODYtYTc1YS1kNjdiMjZlMzJjYmY",
       "geocode_precision": "poi",
       "geocoding_source_id": "discovery.mapbox.searchbox",
-      "geocoded_on": "2026-12-25"
+      "geocoded_on": "2026-12-25",
+      "assessment_name": "Roadhouse Liquor"
     },
     {
       "candidate_id": "business.one-love-distribution.mount-vernon-in",
@@ -830,7 +834,8 @@
       "mapbox_id": "dXJuOm1ieHBvaToyYTNjNjdhMy1jOTMyLTQ1MzctODZlZi02NmZhZjFjNDEwNWM",
       "geocode_precision": "poi",
       "geocoding_source_id": "discovery.mapbox.searchbox",
-      "geocoded_on": "2026-12-25"
+      "geocoded_on": "2026-12-25",
+      "assessment_name": "One Love Distribution"
     },
     {
       "candidate_id": "business.ruler-foods.princeton-in",
@@ -845,7 +850,8 @@
       "mapbox_id": "dXJuOm1ieHBvaTpiYjIwNTNlNy1kZTU3LTQwMTgtYTY0Yi01MGZmMzJkMzZjNzU",
       "geocode_precision": "poi",
       "geocoding_source_id": "discovery.mapbox.searchbox",
-      "geocoded_on": "2026-12-25"
+      "geocoded_on": "2026-12-25",
+      "assessment_name": "Ruler Foods"
     },
     {
       "candidate_id": "business.carmis-main-street-cafe.carmi-il",
@@ -860,7 +866,8 @@
       "mapbox_id": "dXJuOm1ieGFkcjplNjkwZTVkYy1lMWI2LTQxNGItYjAyMy1lNmYzN2UzMmI5ZTU",
       "geocode_precision": "rooftop_address",
       "geocoding_source_id": "discovery.mapbox.searchbox",
-      "geocoded_on": "2026-12-25"
+      "geocoded_on": "2026-12-25",
+      "assessment_name": "Carmi's Main Street Cafe"
     },
     {
       "candidate_id": "business.jl-hirsch.poseyville-in",
@@ -875,7 +882,8 @@
       "mapbox_id": "dXJuOm1ieHBvaTo5YjE2MzRlYS0zNDQyLTRkZWQtODkzMC0zYWE0OTI4MWM4OGI",
       "geocode_precision": "poi",
       "geocoding_source_id": "discovery.mapbox.searchbox",
-      "geocoded_on": "2026-12-25"
+      "geocoded_on": "2026-12-25",
+      "assessment_name": "J.L. Hirsch Company"
     },
     {
       "candidate_id": "business.ballys-evansville.evansville-in",
@@ -890,7 +898,8 @@
       "mapbox_id": "dXJuOm1ieHBvaTo1YTBhZWI3Zi01M2RiLTQzMWQtOWZjZi02NzU5NmJkYmY0NTc",
       "geocode_precision": "poi",
       "geocoding_source_id": "discovery.mapbox.searchbox",
-      "geocoded_on": "2026-12-25"
+      "geocoded_on": "2026-12-25",
+      "assessment_name": "Bally's Evansville Casino & Hotel"
     },
     {
       "candidate_id": "business.advance-america.evansville-in",
@@ -905,7 +914,8 @@
       "mapbox_id": "dXJuOm1ieGFkcjoyZTgyZmU0NC04OGQyLTRkNzItYjQ5ZS0xZTVlODEwNWViMWQ",
       "geocode_precision": "rooftop_address",
       "geocoding_source_id": "discovery.mapbox.searchbox",
-      "geocoded_on": "2026-12-25"
+      "geocoded_on": "2026-12-25",
+      "assessment_name": "Advance America"
     },
     {
       "candidate_id": "business.beverage-barn.henderson-ky",
@@ -920,7 +930,8 @@
       "mapbox_id": "dXJuOm1ieHBvaTpjYjc5MWNkNS01ODM3LTRlYWEtYmNkNy0wYWQ4NzUzMTU5N2U",
       "geocode_precision": "poi",
       "geocoding_source_id": "discovery.mapbox.searchbox",
-      "geocoded_on": "2026-12-25"
+      "geocoded_on": "2026-12-25",
+      "assessment_name": "Beverage Barn"
     },
     {
       "candidate_id": "business.tnt-vape-shop.henderson-ky",
@@ -935,7 +946,8 @@
       "mapbox_id": "dXJuOm1ieGFkcjphYTM1NDJiZi1hOWZlLTRhZGEtODJmZi1hYWU2YzhiNzU3MDA",
       "geocode_precision": "rooftop_address",
       "geocoding_source_id": "discovery.mapbox.searchbox",
-      "geocoded_on": "2026-12-25"
+      "geocoded_on": "2026-12-25",
+      "assessment_name": "TNT Vape Shop"
     }
   ],
   "state_coverage": [
