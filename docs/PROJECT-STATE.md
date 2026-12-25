@@ -115,6 +115,16 @@ The canonical entries are in `data/registry/source-ledger.json`; these are leads
 
 **Maryland Road to Careers FY2027** — $8 million released from a $24 million initiative; awards up to $500,000. Notice of Intent to Apply due January 27, 2027; full application deadline is not yet stated on the official page.
 
+**Mississippi FY2028 Highway Safety Grants** — application deadline January 29, 2027; separate law-enforcement and specialized funding tracks have distinct eligibility.
+
+**Mississippi State and Local Cybersecurity Grant Program** — application release January 4, 2027; Mississippi state deadline February 20, 2027.
+
+**Montana DNRC Irrigation Development Grant** — application deadline January 15, 2027; confirm program-specific applicant eligibility and match.
+
+**Montana Opportunities in Rural Economies Planning Grant** — up to $50,000 matching grant; application window closes December 31, 2026.
+
+**South Carolina Opioid Recovery Fund GPS** — current cycle open December 14, 2026 through January 29, 2027; verify applicant and project requirements in the SCORF guidelines.
+
 All deadlines and status must be refreshed from the official opportunity page before an applicant acts.
 
 ## Active research queues
