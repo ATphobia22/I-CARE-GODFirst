@@ -1810,8 +1810,16 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT research workflow",
       "action": "added_MS_MT_SC_VA_state_grant_sources_and_current_opportunities",
-      "commit": "8569027cf2680ce024958f44cc17c64cb93c277c",
+      "commit": "20cdf7f5fa84703d0228f123db4baf2a2a11df46",
       "summary": "Registered Mississippi MAGIC e-Grants, Highway Safety and SLCGP sources; Montana WebGrants, DNRC, and ORE Planning sources; South Carolina RIA, Energy Office Mini-Grant, and SCORF; and Virginia DSS and Governor's Grants discovery resources. Added five dated opportunities: Mississippi FY28 highway safety (Jan 29), Mississippi SLCGP (Jan 4 release, Feb 20 deadline), Montana DNRC Irrigation Development (Jan 15), Montana ORE Planning (Dec 31), and South Carolina SCORF GPS (Jan 29). The South Carolina Energy Office FY27 mini-grant is retained as a closed-cycle source (Dec 18 deadline passed)."
+    },
+    {
+      "event_id": "audit.2026-12-25.036",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "updated_restart_checkpoint_for_37_state_grant_source_coverage",
+      "commit": "ef089d7b0baa60bd026cbe77fff87037eae55de5",
+      "summary": "Updated durable checkpoint to 95 canonical source records, 37 states with state-specific grant/funding sources, and 24 dated opportunity snapshots. Mississippi, Montana, South Carolina, and Virginia were added; 13 states remain queued."
     }
   ],
   "entity_discoveries": [
