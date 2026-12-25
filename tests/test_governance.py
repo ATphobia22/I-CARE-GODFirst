@@ -9,7 +9,6 @@ os.environ["DATABASE_URL"] = "sqlite:///" + os.path.join(
 os.environ["ADMIN_TOKEN"] = "governance-test-token"
 os.environ["CORS_ORIGINS"] = "http://localhost:8000"
 
-import pytest
 from fastapi.testclient import TestClient
 
 from backend.app.db import Base, SessionLocal, engine
@@ -100,7 +99,7 @@ def test_public_facility_requires_explicit_opt_in():
     )
 
     assert response.status_code == 422
-    assert "explicit opt-in" in response.json()["detail"]
+    assert "explicit opt-in" in str(response.json()["detail"])
 
 
 def test_new_provider_submission_is_pending_and_not_public_until_independently_verified():
@@ -218,13 +217,18 @@ def test_coverage_gap_requires_two_distinct_approved_survey_reviews():
             "county_geoid": "18129",
             "topic": "Emergency shelter access",
             "scope": "Posey County residents and publicly available emergency shelter options",
-            "methodology": "Documented review of provider directories, county emergency management, and direct provider contacts.",
+            "methodology": (
+                "Documented review of provider directories, county emergency "
+                "management, and direct provider contacts."
+            ),
             "search_radius_miles": 25,
             "source_urls": [
                 "https://www.in.gov/",
                 "https://www.poseycountyin.gov/",
             ],
-            "limitations": "Seasonal capacity and confidential placements may not be publicly listed.",
+            "limitations": (
+                "Seasonal capacity and confidential placements may not be publicly listed."
+            ),
             "survey_period_start": "2026-12-01",
             "survey_period_end": "2026-12-20",
         },
