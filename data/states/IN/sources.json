@@ -62,5 +62,19 @@
     "purpose": "Official state transparency portal information for federal funding expenditure data, including agency, program, category, and account views.",
     "source_type": "state_primary",
     "refresh": "Portal publishes its own reporting periods and dataset downloads; not a forward-looking grant-opportunity feed."
+  },
+  {
+    "name": "Indiana Counties Directory — County Information Map",
+    "url": "https://www.in.gov/counties/",
+    "purpose": "Official Indiana county information map and directory linking county-specific government, health department, township, city, school, and community resources.",
+    "source_type": "state_primary",
+    "refresh": "State-maintained directory; confirm individual destination websites and their update dates."
+  },
+  {
+    "name": "Indiana Supreme Court — Directory of Courts and Clerks",
+    "url": "https://secure.in.gov/courts/files/court-directory.pdf",
+    "purpose": "Official county-by-county courts and clerk directory for justice-system and county government reference.",
+    "source_type": "state_primary",
+    "refresh": "Check the current PDF publication date before using court contacts."
   }
 ]
