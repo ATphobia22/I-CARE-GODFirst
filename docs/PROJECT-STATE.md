@@ -75,6 +75,11 @@ Canonical source records and research queue are in `data/registry/source-ledger.
 
 The ledger includes initial official federal funding references and official state grant/preservation resources for the eight currently published states. It is not yet a complete 50-state grant catalog.
 
+## Registry integrity checkpoint
+
+- Deduplication audit: 146 source records, zero duplicate source IDs, zero duplicate canonical URLs, 50 unique state rows with no missing state grant-source registrations, 19 unique geocoded business-location candidates with valid coordinate ranges, 46 unique funding opportunity IDs, and 51 audit events before the integrity event was appended.
+- The registry's stable `source_id`, `candidate_id`, and `opportunity_id` values are the deduplication keys. Always check the ledger before creating a new record.
+
 ## 50-state research tracking
 
 - `data/registry/source-ledger.json` now contains a 50-state coverage matrix with separate progress for state packages, Lighthouse Test business research, Love · Grace · Mercy provider research, and state grant source research.
