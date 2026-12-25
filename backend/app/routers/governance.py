@@ -9,6 +9,7 @@ from datetime import date, datetime, timezone
 from typing import Literal
 
 from fastapi import APIRouter, Depends, Header, HTTPException, Query
+from sqlalchemy import text
 from pydantic import AnyHttpUrl, BaseModel, ConfigDict, Field, model_validator
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
@@ -24,6 +25,7 @@ from ..models import (
     Tenant,
     TenantCredential,
 )
+from ..services.geography import haversine_km
 
 router = APIRouter(tags=["governance"])
 STATE_FIPS_BY_CODE = {
@@ -359,6 +361,25 @@ def submit_provider(
     )
     db.add(row)
     db.flush()
+    if (
+        row.latitude is not None
+        and row.longitude is not None
+        and db.get_bind().dialect.name == "postgresql"
+    ):
+        db.execute(
+            text(
+                "INSERT INTO provider_geographies (submission_id, location) "
+                "VALUES (:submission_id, "
+                "ST_SetSRID(ST_MakePoint(:longitude, :latitude), 4326)::geography) "
+                "ON CONFLICT (submission_id) DO UPDATE "
+                "SET location = EXCLUDED.location, updated_at = now()"
+            ),
+            {
+                "submission_id": row.id,
+                "longitude": row.longitude,
+                "latitude": row.latitude,
+            },
+        )
     _audit(
         db,
         tenant_id,
@@ -484,22 +505,86 @@ def review_provider_submission(
 @router.get("/api/providers/verified")
 def list_public_verified_providers(
     state_code: str | None = Query(default=None, pattern=r"^[A-Z]{2}$"),
+    latitude: float | None = Query(default=None, ge=-90, le=90),
+    longitude: float | None = Query(default=None, ge=-180, le=180),
+    radius_km: float = Query(default=25, ge=0.1, le=500),
     limit: int = Query(default=100, ge=1, le=500),
     offset: int = Query(default=0, ge=0),
     db: Session = Depends(get_db),
 ) -> dict[str, object]:
+    if (latitude is None) != (longitude is None):
+        raise HTTPException(
+            status_code=422,
+            detail="latitude and longitude must be supplied together",
+        )
     query = db.query(ProviderSubmission).filter(
         ProviderSubmission.status == "verified",
         ProviderSubmission.opt_in_public_listing.is_(True),
     )
     if state_code:
         query = query.filter(ProviderSubmission.state_code == state_code)
-    total = query.count()
-    rows = query.order_by(ProviderSubmission.name).limit(limit).offset(offset).all()
+
+    distances: dict[str, float] = {}
+    if latitude is not None and longitude is not None:
+        if db.get_bind().dialect.name == "postgresql":
+            spatial_rows = db.execute(
+                text(
+                    "SELECT submission_id, "
+                    "ST_Distance(location, "
+                    "ST_SetSRID(ST_MakePoint(:longitude, :latitude), 4326)::geography) "
+                    "/ 1000.0 AS distance_km "
+                    "FROM provider_geographies "
+                    "WHERE ST_DWithin(location, "
+                    "ST_SetSRID(ST_MakePoint(:longitude, :latitude), 4326)::geography, "
+                    ":radius_meters) "
+                    "ORDER BY distance_km"
+                ),
+                {
+                    "longitude": longitude,
+                    "latitude": latitude,
+                    "radius_meters": radius_km * 1000,
+                },
+            ).all()
+            distances = {str(row[0]): float(row[1]) for row in spatial_rows}
+            if not distances:
+                return {"items": [], "total": 0, "limit": limit, "offset": offset}
+            query = query.filter(ProviderSubmission.id.in_(list(distances)))
+            rows = query.all()
+            rows.sort(key=lambda row: distances[row.id])
+        else:
+            rows = query.all()
+            nearby: list[tuple[float, ProviderSubmission]] = []
+            for row in rows:
+                if row.latitude is None or row.longitude is None:
+                    continue
+                distance = haversine_km(
+                    latitude,
+                    longitude,
+                    row.latitude,
+                    row.longitude,
+                )
+                if distance <= radius_km:
+                    nearby.append((distance, row))
+            nearby.sort(key=lambda item: item[0])
+            distances = {row.id: distance for distance, row in nearby}
+            rows = [row for _, row in nearby]
+        total = len(rows)
+        page_rows = rows[offset : offset + limit]
+    else:
+        total = query.count()
+        page_rows = (
+            query.order_by(ProviderSubmission.name)
+            .limit(limit)
+            .offset(offset)
+            .all()
+        )
+
     items = []
-    for row in rows:
+    for row in page_rows:
         item = _provider_payload(row, 2)
         item.pop("tenant_id", None)
+        if row.id in distances:
+            item["distance_km"] = round(distances[row.id], 3)
         items.append(item)
     return {"items": items, "total": total, "limit": limit, "offset": offset}
 
