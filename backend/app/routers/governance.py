@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import hashlib
 import json
-import re
 import secrets
 from datetime import date, datetime, timezone
 from typing import Literal
@@ -176,7 +175,10 @@ def _reviewer_context(
 
 def _require_role(context: ReviewerContext, roles: set[str]) -> None:
     if context.role not in roles:
-        raise HTTPException(status_code=403, detail="credential role is not permitted for this action")
+        raise HTTPException(
+            status_code=403,
+            detail="credential role is not permitted for this action",
+        )
 
 
 def _public_tenant(db: Session) -> Tenant:
@@ -426,7 +428,10 @@ def review_provider_submission(
         db.flush()
     except IntegrityError as exc:
         db.rollback()
-        raise HTTPException(status_code=409, detail="reviewer has already reviewed this submission") from exc
+        raise HTTPException(
+            status_code=409,
+            detail="reviewer has already reviewed this submission",
+        ) from exc
 
     approvals = db.query(ProviderReview).filter(
         ProviderReview.submission_id == row.id,
@@ -578,7 +583,10 @@ def review_coverage_survey(
         db.flush()
     except IntegrityError as exc:
         db.rollback()
-        raise HTTPException(status_code=409, detail="reviewer has already reviewed this survey") from exc
+        raise HTTPException(
+            status_code=409,
+            detail="reviewer has already reviewed this survey",
+        ) from exc
 
     approvals = db.query(CoverageSurveyReview).filter(
         CoverageSurveyReview.survey_id == row.id,
@@ -626,7 +634,12 @@ def list_approved_coverage_gaps(
     if state_code:
         query = query.filter(CoverageSurvey.state_code == state_code)
     total = query.count()
-    rows = query.order_by(CoverageSurvey.state_code, CoverageSurvey.county_geoid).limit(limit).offset(offset).all()
+    rows = (
+        query.order_by(CoverageSurvey.state_code, CoverageSurvey.county_geoid)
+        .limit(limit)
+        .offset(offset)
+        .all()
+    )
     items = []
     for row in rows:
         count = db.query(CoverageSurveyReview).filter(
