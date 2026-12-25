@@ -14,6 +14,7 @@ from ..db import get_db
 from ..models import Beacon, Business, Case, County, Directory, Grant, Proposal, Town
 from ..schemas import (
     BusinessOut,
+    LighthouseAssessmentOut,
     CaseOut,
     CountyOut,
     GrantOut,
@@ -103,6 +104,92 @@ def list_businesses(
     db: Session = Depends(get_db),
 ):
     return _page(db.query(Business).order_by(Business.name), limit, offset, _business_out)
+
+
+
+@router.get("/lighthouse/assessments")
+def list_lighthouse_assessments(
+    q: str | None = Query(default=None, min_length=1, max_length=120),
+    state: str | None = Query(default=None, min_length=2, max_length=2, pattern=r"^[A-Za-z]{2}$"),
+    verdict: str | None = Query(default=None, min_length=1, max_length=32),
+    limit: int = Query(default=50, ge=1, le=MAX_LIMIT),
+    offset: int = Query(default=0, ge=0),
+    db: Session = Depends(get_db),
+):
+    """Return historical Lighthouse Test scorecards with their editorial scope explicit.
+
+    Scores are preserved as supplied by the family snapshot. This endpoint does
+    not independently verify current business operation or owner conduct.
+    """
+    query = db.query(Business)
+    if q:
+        like = f"%{q}%"
+        query = query.filter(
+            Business.name.ilike(like)
+            | Business.town.ilike(like)
+            | Business.offers.ilike(like)
+        )
+    if state:
+        query = query.filter(Business.state == state.upper())
+    if verdict:
+        query = query.filter(Business.verdict.ilike(verdict))
+    total = query.count()
+    rows = query.order_by(Business.state, Business.town, Business.name).limit(limit).offset(offset).all()
+    dimension_names = (
+        "financial",
+        "psychological",
+        "physical",
+        "vocational",
+        "spiritual",
+    )
+    items: list[LighthouseAssessmentOut] = []
+    for row in rows:
+        raw_dimensions = _json_field(row.dims_json)
+        raw_dimensions = raw_dimensions if isinstance(raw_dimensions, dict) else {}
+        dimensions: dict[str, float | None] = {}
+        for name in dimension_names:
+            value = raw_dimensions.get(name)
+            dimensions[name] = (
+                float(value)
+                if isinstance(value, (int, float))
+                and not isinstance(value, bool)
+                and 0 <= value <= 100
+                else None
+            )
+        raw_lighthouse_score = raw_dimensions.get("lighthouse_score")
+        lighthouse_score = (
+            float(raw_lighthouse_score)
+            if isinstance(raw_lighthouse_score, (int, float))
+            and not isinstance(raw_lighthouse_score, bool)
+            and 0 <= raw_lighthouse_score <= 100
+            else None
+        )
+        complete = all(value is not None for value in dimensions.values()) and lighthouse_score is not None
+        items.append(
+            LighthouseAssessmentOut(
+                id=row.id,
+                name=row.name,
+                kind=row.kind,
+                town=row.town,
+                state=row.state,
+                public_offer=row.offers,
+                dimensions=dimensions,
+                lighthouse_score=lighthouse_score,
+                net_score=row.avg,
+                net_verdict=row.verdict,
+                assessment_as_of=row.assessment_as_of,
+                assessment_status=(
+                    "historical_snapshot_unverified" if complete else "incomplete_legacy_record"
+                ),
+                verification_status=row.verification_status,
+            )
+        )
+    return {
+        "items": [item.model_dump() for item in items],
+        "total": total,
+        "limit": limit,
+        "offset": offset,
+    }
 
 
 @router.get("/cases")
