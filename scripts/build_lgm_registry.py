@@ -384,7 +384,9 @@ def main() -> int:
         except json.JSONDecodeError as exc:
             print(f"Love Grace Mercy registry JSON is invalid: {exc}", file=sys.stderr)
             return 1
-        if _canonical_registry_for_comparison(current_registry) != _canonical_registry_for_comparison(registry):
+        if _canonical_registry_for_comparison(
+            current_registry
+        ) != _canonical_registry_for_comparison(registry):
             print(
                 "Love Grace Mercy registry content is stale; rebuild it with "
                 "scripts/build_lgm_registry.py.",
