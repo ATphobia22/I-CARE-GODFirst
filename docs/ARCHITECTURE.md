@@ -41,7 +41,7 @@ the path.
 | `scripts/seed.py` | Idempotent upsert from `data/seed/*.json` |
 | `scripts/validate-seed.py` | Seed validator (exit 0 = PASS) |
 | `data/seed/` | 9 JSON files + `MANIFEST.json` (counts, validation record) |
-| `data/states/` | State-by-state reference packages; currently Indiana (92), Illinois (102), Kentucky (120), Ohio (88), and Michigan (83) county GEOIDs with Census vintage and official state/federal source catalogs |
+| `data/states/` | State-by-state reference packages; currently Indiana (92), Illinois (102), Kentucky (120), Ohio (88), Michigan (83), and Wisconsin (72) county GEOIDs with Census vintage and official state/federal source catalogs |
 | `frontend/` | Family-version `index.html` plus the same-origin `usa.html` public data portal and `js/usa.js`; existing directories/live modules remain in place |
 | `tests/` | API (mocked live), seed data, frontend smoke, gauge labels |
 | `Dockerfile`, `docker-compose.yml` | Multi-stage image, named volume `icare-data` |
