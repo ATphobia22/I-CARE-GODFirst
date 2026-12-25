@@ -1,0 +1,57 @@
+name: iCARE Crisis Watch daily regional news scan
+
+on:
+  schedule:
+    - cron: "20 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: icare-crisis-watch-main
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install runtime and validation dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Ingest regional hard-story and positive-opportunity leads
+        run: python scripts/ingest_crisis_watch.py --max-records 30
+
+      - name: Validate article provenance and editorial safeguards
+        run: python scripts/validate_crisis_watch.py
+
+      - name: Commit the daily evidence inbox
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/crisis-watch
+          if git diff --cached --quiet; then
+            echo "No Crisis Watch changes to commit."
+            exit 0
+          fi
+          git commit -m "data: daily Crisis Watch regional news ingestion"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
