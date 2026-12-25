@@ -10,9 +10,13 @@ on:
       - "backend/app/routers/usa.py"
       - "backend/app/main.py"
       - "tests/test_usa.py"
+      - "tests/test_state_packages.py"
+      - "tests/test_refresh_state_packages.py"
+      - "scripts/refresh_state_packages.py"
+      - "data/states/**"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: icare-usa-source-check
@@ -33,6 +37,19 @@ jobs:
       - run: mypy backend
       - run: python scripts/validate-seed.py
       - run: python -m pytest tests/ -q
+      - name: Refresh published state county packages
+        run: python scripts/refresh_state_packages.py --write
+      - name: Commit changed official state data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/states
+          if ! git diff --cached --quiet; then
+            git commit -m "data: refresh official state county packages"
+            git push
+          else
+            echo "No state package updates required."
+          fi
       - name: Check official source availability
         run: |
           python - <<'PY'
