@@ -94,7 +94,8 @@ class Business(Base):
     town: Mapped[str | None] = mapped_column(String(128))
     state: Mapped[str | None] = mapped_column(String(8))
     offers: Mapped[str | None] = mapped_column(Text)
-    dims_json: Mapped[str | None] = mapped_column(Text)  # JSON-encoded five-dimension scorecard plus lighthouse_score
+    # JSON-encoded five-dimension scorecard plus separate lighthouse_score.
+    dims_json: Mapped[str | None] = mapped_column(Text)
     lighthouse: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
     avg: Mapped[float | None] = mapped_column(Float)
     verdict: Mapped[str | None] = mapped_column(String(255))
