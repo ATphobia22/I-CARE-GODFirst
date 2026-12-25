@@ -86,8 +86,15 @@ def test_research_ledger_endpoint_exposes_durable_state_and_source_registry():
     assert len(body["state_coverage"]) == 50
     assert len(body["source_records"]) >= 30
     assert len(body["funding_opportunities"]) >= 4
-    assert body["entity_discoveries"]
+    assert len(body["entity_discoveries"]) == 12
     assert all("provider_ref" not in item for item in body["entity_discoveries"])
+    assert all(
+        item.get("assessment_name")
+        and isinstance(item.get("latitude"), (int, float))
+        and isinstance(item.get("longitude"), (int, float))
+        and item.get("mapbox_id")
+        for item in body["entity_discoveries"]
+    )
     assert body["audit_events"]
 
 
