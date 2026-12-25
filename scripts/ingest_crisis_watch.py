@@ -39,7 +39,10 @@ STATE_NAMES = {
 REGIONS = {
     "Northeast": ["CT", "ME", "MA", "NH", "RI", "VT", "NJ", "NY", "PA"],
     "Midwest": ["IL", "IN", "IA", "KS", "MI", "MN", "MO", "NE", "ND", "OH", "SD", "WI"],
-    "South": ["DE", "MD", "VA", "WV", "KY", "TN", "NC", "SC", "GA", "FL", "AL", "MS", "AR", "LA", "OK", "TX"],
+    "South": [
+        "DE", "MD", "VA", "WV", "KY", "TN", "NC", "SC",
+        "GA", "FL", "AL", "MS", "AR", "LA", "OK", "TX",
+    ],
     "West": ["AK", "AZ", "CA", "CO", "HI", "ID", "MT", "NV", "NM", "OR", "UT", "WA", "WY"],
 }
 THEMES = {
@@ -274,7 +277,11 @@ def build_query(region: str, state_codes: list[str], theme: str) -> str:
     return f"sourcecountry:US ({state_terms}) ({topic_terms})"
 
 
-def fetch_articles(query: str, max_records: int = 30, timeout: float = 35.0) -> list[dict[str, Any]]:
+def fetch_articles(
+    query: str,
+    max_records: int = 30,
+    timeout: float = 35.0,
+) -> list[dict[str, Any]]:
     """Fetch one GDELT DOC article-list page with bounded retry on transient errors."""
     params = {
         "query": query,
