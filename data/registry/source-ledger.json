@@ -304,6 +304,14 @@
       "action": "corrected_lighthouse_domain_definition",
       "commit": "520a14f5e0e55c5b01846d000f0253c3c170d2db",
       "summary": "Lighthouse Test means an iCARE editorial assessment of a business public offer across five dimensions plus separate Lighthouse score and net verdict. Physical navigational lighthouse data is a separate heritage/transportation dataset and is not a community lighthouse."
+    },
+    {
+      "event_id": "audit.2026-12-25.003",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "committed_domain_contract_and_restart_checkpoint",
+      "commit": "cb30eb00db79d1510a3c04ac76d553f269bb7eee",
+      "summary": "Added docs/ICARE-LIGHTHOUSE-AND-CRISIS-WATCH.md and docs/PROJECT-STATE.md on main. Established canonical source IDs, deduplication rules, federal and eight-state funding source records, and five national research queues in data/registry/source-ledger.json. No business score or verification status was changed."
     }
   ]
 }
