@@ -67,7 +67,7 @@ The ledger includes initial official federal funding references and official sta
 ## 50-state research tracking
 
 - `data/registry/source-ledger.json` now contains a 50-state coverage matrix with separate progress for state packages, Lighthouse Test business research, Love · Grace · Mercy provider research, and state grant source research.
-- 17 states currently have at least one registered state funding source: IN, IL, KY, OH, MI, MN, IA, WI, CA, MA, NV, PA, WV, MO, NY, NC, and TN. The source ledger contains 36 source records overall. This is a starting inventory, not a complete grant catalog. The other 33 states remain queued; their absence is not a finding that no grants exist.
+- 17 states currently have at least one registered state funding source: IN, IL, KY, OH, MI, MN, IA, WI, CA, MA, NV, PA, WV, MO, NY, NC, and TN. The source ledger contains 39 source records overall and five dated funding opportunity snapshots. This is a starting inventory, not a complete grant catalog. The other 33 states remain queued; their absence is not a finding that no grants exist.
 - National discovery directories registered: United Way 211 locator, Feeding America member food-bank finder, ACF/OCS Community Action association directory, National CAP Find-a-CAP, NPS SHPO directory, and NCSHPO directory. These locate networks or agencies; they do not independently verify each provider.
 - Michigan's Michigan Lighthouse Assistance Program is a physical historic-lighthouse preservation grant, not an iCARE business Lighthouse Test grant. Keep that program and all maritime-heritage data in a separate domain.
 
@@ -81,6 +81,8 @@ The canonical entries are in `data/registry/source-ledger.json`; these are leads
 - **North Carolina Renew NC Commercial District Revitalization Round 2** — published application window December 22, 2026 through April 20, 2027; confirm eligibility in the current NOFO.
 - **Missouri FY2027–28 AmeriCorps State & National** — the published November 6, 2026 application deadline has passed; retained as a closed-cycle source, not an open opportunity.
 - **Tennessee Rural Healthcare Access Modernization Program** — source page describes the program but does not establish that an application window is open.
+
+**Michigan SPARC 2027** — up to $4 million for Michigan-based nonprofits expanding youth career development; the official LEO page lists a January 7, 2027, 3:00 p.m. EST deadline through EGrAMS.
 
 All deadlines and status must be refreshed from the official opportunity page before an applicant acts.
 
