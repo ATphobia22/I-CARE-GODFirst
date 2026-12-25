@@ -16,7 +16,6 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
-
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OUTPUT_DIR = ROOT / "data" / "crisis-watch"
 GDELT_API_URL = "https://api.gdeltproject.org/api/v2/doc/doc"
