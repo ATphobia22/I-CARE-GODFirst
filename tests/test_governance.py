@@ -3,6 +3,8 @@
 import os
 import tempfile
 
+import pytest
+
 os.environ["DATABASE_URL"] = "sqlite:///" + os.path.join(
     tempfile.mkdtemp(), "governance-test.db"
 )
