@@ -368,6 +368,22 @@
       "action": "registered_lighthouse_business_location_candidates_and_seed_sources",
       "commit": "24d3ce314cd9e39ab9e6290edcfea09bd8690d7c",
       "summary": "Registered 12 address-level location discoveries corresponding to the 12 historical Lighthouse Test scorecards. Each is marked discovered_secondary_listing, not independently verified; scorecards remain linked to the original seed snapshot rather than duplicated. Added source records for the 12-business scorecard snapshot and 61 Love·Grace·Mercy service-beacon snapshot."
+    },
+    {
+      "event_id": "audit.2026-12-25.007",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "implemented_typed_lighthouse_assessment_read_api_and_business_provenance",
+      "commit": "001b6e2c07e581f447b15b6a5b5cb1772d3d8821",
+      "summary": "Added GET /api/lighthouse/assessments with state, verdict, text search, pagination, five explicit dimensions, separate Lighthouse score, net score/verdict, editorial public-offer scope, and incomplete/historical status. Added Business state, assessment_as_of, verification_status, Alembic migration 0002, seed parsing of state from source location, API tests, and runbook documentation. Historical scorecards remain explicitly unverified as current businesses."
+    },
+    {
+      "event_id": "audit.2026-12-25.008",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "ci_failure_and_lint_correction",
+      "commit": "001b6e2c07e581f447b15b6a5b5cb1772d3d8821",
+      "summary": "CI run 51854663902 failed at Ruff before mypy/tests due to four formatting findings: one model comment line length, one import order, and two router line lengths. Corrected all four findings in commits 4c6302facf8f4ec899010701f25e981c472c902c and 001b6e2c07e581f447b15b6a5b5cb1772d3d8821. Follow-up CI run 51854742162 is queued; its result is not yet known."
     }
   ],
   "entity_discoveries": [
