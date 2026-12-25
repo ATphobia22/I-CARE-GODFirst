@@ -38,6 +38,7 @@ def test_illinois_package_documents_source_access_boundaries():
         in sources["211 Illinois — Directory Management and API Access"]["purpose"]
     )
     assert "Illinois Department of Public Health — IQuery" in sources
+    assert "Illinois Department of Public Health — Illinois Disease Surveillance System" in sources
 
 
 def test_illinois_package_api_returns_vintage_and_source_catalog():
