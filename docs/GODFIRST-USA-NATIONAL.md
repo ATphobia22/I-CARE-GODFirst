@@ -8,6 +8,7 @@ adapters for official national geography and federal grant discovery.
 
 The FastAPI-served public reference portal is available at `/usa.html` when the backend is deployed. It loads state/county geography, published state packages, the national source registry, and Grants.gov search from same-origin API routes. It uses safe text rendering for upstream content and does not claim facility verification or government affiliation. GitHub Pages alone cannot execute this backend; the API and portal must be hosted together or the frontend must be configured for an approved API origin.
 
+- `GET /api/usa/research/ledger`: public, version-controlled research ledger with 50-state progress, canonical source IDs, discovered business locations, dated funding opportunities, and audit events. This is the restart/deduplication source of truth; it does not certify provider verification or grant eligibility.
 ## New endpoints
 
 - `GET /api/usa/sources`: source registry and evidence policy.
