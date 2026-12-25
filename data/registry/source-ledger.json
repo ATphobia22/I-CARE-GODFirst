@@ -2618,6 +2618,14 @@
       "action": "added_NH_TX_UT_WY_sources_and_current_opportunities",
       "commit": "973316d9badc61693d4a39fe624aebc735ab1eb0",
       "summary": "Registered New Hampshire CDFA and WebGrants, Texas Comptroller ESBD grant management, Governor's eGrants and HHS Grants Portal, Utah GOPB Funding Portal, GOED Grants, UtahGrants, and Wyoming Grants Management Office/WYGAP plus Health and Education grant sources. Added NH CDBG microenterprise, planning, community loan and tax-credit opportunities; Texas FY2028 Public Safety and HHS rural health opportunities; Utah FY2027 EAG as status-unconfirmed; Wyoming Healthy Wyoming Community Grants and Education Trust Fund grants."
+    },
+    {
+      "event_id": "audit.2026-12-25.045",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "completed_initial_official_grant_source_registration_for_all_50_states",
+      "commit": "ca18f99a49107e9ff365f96f02df0317b2f4d51d",
+      "summary": "All 50 state rows now have at least one registered official state funding/discovery source. The source ledger contains 141 canonical source records and 46 dated funding opportunity snapshots. This is not a claim that every state program or every open opportunity has been discovered; each state source retains scope/coverage limitations. The 8 published county packages and 12 historical Lighthouse Test scorecards remain separate from the national state grant-source coverage."
     }
   ],
   "entity_discoveries": [
