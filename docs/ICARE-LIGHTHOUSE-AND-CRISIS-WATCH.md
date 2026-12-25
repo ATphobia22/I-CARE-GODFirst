@@ -71,6 +71,8 @@ The iCARE map should distinguish:
 
 Only render a pin when coordinates are sourced or geocoded through an auditable process and the location has an adequate confidence status. If the source supplies only a town or county, show an area-level record or a locality label rather than a false point coordinate. Distance rings (5/10/15 miles) are discovery aids, not proof of service coverage or eligibility.
 
+The national source ledger also tracks state-specific discovery progress independently across all 50 states. National 211, food-bank, and Community Action directories are discovery infrastructure, not proof of local provider availability. A state portal may be comprehensive, agency-specific, or only a directory; its limitations are stored with its source record.
+
 ## Funding model
 
 Keep distinct funding instruments and lifecycle stages:
