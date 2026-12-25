@@ -129,6 +129,16 @@ Nebraska FY2028 Byrne SCIP and Byrne JAG applications close December 30, 2026 at
 
 **Florida FFY2026 Small Cities CDBG** — application window December 14, 2026 through January 22, 2027 at 5:00 p.m. Eastern; eligible applicants are non-entitlement units of local government, with program-area-specific open-subgrant conditions.
 
+**Oklahoma DEQ FY2028 community funding** — application window through February 28, 2027; reimbursement grants typically $1,000–$50,000 for eligible public and partner entities.
+
+**Oklahoma TSET Healthy Incentive Grants — school districts** — January 5 through February 4, 2027 at 4:00 p.m. Central; award caps vary by enrollment and school eligibility.
+
+**South Dakota Arts Council FY2028** — applications open January 1, 2027 and close March 1, 2027 for eligible South Dakota artists and nonprofits.
+
+**South Dakota FY2027 Opioid Settlement** — $12 million statewide share across prevention, treatment, and recovery categories; RFP-specific deadlines are not consolidated in the public PDF.
+
+**South Dakota Deadwood Fund** — historic-property restoration/rehabilitation grants of $1,000–$25,000 due February 1, 2027 with 1:1 match. This is heritage preservation, not iCARE's business Lighthouse Test funding.
+
 All deadlines and status must be refreshed from the official opportunity page before an applicant acts.
 
 ## Active research queues
