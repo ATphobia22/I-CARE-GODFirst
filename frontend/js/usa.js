@@ -160,23 +160,148 @@
 
   async function loadSources(stateSources = []) {
     try {
-      const payload = await getJson("/api/usa/sources");
-      const combined = [...payload.sources, ...stateSources];
+      const [payload, ledger] = await Promise.all([
+        getJson("/api/usa/sources"),
+        getJson("/api/usa/research/ledger")
+      ]);
+      const state = selectedState();
+      const stateCode = state ? stateAbbrByFips[state.state_fips] : "";
+      const registrySources = (ledger.source_records || []).filter((source) => {
+        const jurisdictions = String(source.jurisdiction || "")
+          .split(/[;,]/)
+          .map((value) => value.trim().toUpperCase());
+        return jurisdictions.includes("US") || (stateCode && jurisdictions.includes(stateCode));
+      });
+      const combined = [...(payload.sources || []), ...stateSources, ...registrySources];
+      const seen = new Set();
       sourceList.replaceChildren();
       for (const source of combined) {
+        const url = source.url || source.canonical_url;
+        const key = url ? String(url).toLocaleLowerCase() : String(source.source_id || source.name || source.title);
+        if (seen.has(key)) continue;
+        seen.add(key);
         const card = element("div", "item");
-        const title = element("strong", "", source.name);
-        card.append(title);
-        card.append(element("span", "meta", source.purpose || "Official source reference"));
-        if (source.refresh) card.append(element("p", "meta", `Refresh: ${source.refresh}`));
-        const linkRow = element("p", "meta");
-        addExternalLink(linkRow, source.url, source.url);
-        card.append(linkRow);
+        const title = source.name || source.title || "Unnamed source";
+        card.append(element("strong", "", title));
+        card.append(element(
+          "span",
+          "meta",
+          source.purpose || source.coverage || source.source_class || "Official source reference"
+        ));
+        const sourceMeta = [
+          source.jurisdiction && `Jurisdiction: ${source.jurisdiction}`,
+          source.verification_status && `Status: ${source.verification_status}`,
+          source.refresh && `Refresh: ${source.refresh}`
+        ].filter(Boolean);
+        if (sourceMeta.length) card.append(element("p", "meta", sourceMeta.join(" · ")));
+        if (source.domain_separation) {
+          card.append(element(
+            "p",
+            "notice",
+            "Separate domain: physical maritime heritage only; not an iCARE business Lighthouse Test funding source."
+          ));
+        }
+        if (source.limitations) card.append(element("p", "meta", source.limitations));
+        if (url) {
+          const linkRow = element("p", "meta");
+          addExternalLink(linkRow, "Open official source", url);
+          card.append(linkRow);
+        }
         sourceList.append(card);
       }
-      if (!combined.length) setEmpty(sourceList, "No source entries are available.");
+      if (!sourceList.children.length) setEmpty(sourceList, "No source entries are available for this jurisdiction.");
     } catch (error) {
       setEmpty(sourceList, `Source registry unavailable: ${error.message}`);
+    }
+  }
+
+  function formatFundingAmount(value) {
+    const amount = Number(value);
+    if (!Number.isFinite(amount) || amount < 0) return "";
+    return new Intl.NumberFormat("en-US", {
+      style: "currency",
+      currency: "USD",
+      maximumFractionDigits: 0
+    }).format(amount);
+  }
+
+  function fundingStatusLabel(status) {
+    const labels = {
+      open_application_window: "Open application window",
+      open_preapplication: "Pre-application open",
+      open_year_round_application_intake: "Year-round intake",
+      rolling_letter_of_interest: "Rolling letter of interest",
+      official_source_confirmed_closed_cycle: "Closed cycle",
+      closed: "Closed",
+      application_status_unconfirmed: "Application status unconfirmed"
+    };
+    return labels[status] || String(status || "Status unconfirmed").replaceAll("_", " ");
+  }
+
+  async function loadTrackedFunding() {
+    const target = byId("tracked-funding-list");
+    const status = byId("tracked-funding-status");
+    if (!target || !status) return;
+    try {
+      const ledger = await getJson("/api/usa/research/ledger");
+      const opportunities = Array.isArray(ledger.funding_opportunities)
+        ? ledger.funding_opportunities
+        : [];
+      target.replaceChildren();
+      for (const opportunity of opportunities) {
+        const card = element("div", "item funding-card");
+        card.append(element("strong", "", opportunity.title || "Untitled funding opportunity"));
+        card.append(element("span", "funding-meta", opportunity.funding_agency || "Funding agency not recorded"));
+        const amount = opportunity.total_funding_available_usd ??
+          opportunity.estimated_total_program_funding_usd;
+        const awardRange = [
+          opportunity.award_min_usd && formatFundingAmount(opportunity.award_min_usd),
+          opportunity.award_max_usd && formatFundingAmount(opportunity.award_max_usd)
+        ].filter(Boolean);
+        const amountText = amount !== undefined
+          ? formatFundingAmount(amount)
+          : awardRange.length ? `Awards: ${awardRange.join("–")}` : "";
+        const dates = [
+          opportunity.preapplication_deadline && `Pre-application: ${opportunity.preapplication_deadline}`,
+          opportunity.closing_date && `Close: ${opportunity.closing_date}`,
+          opportunity.full_application_deadline && `Full application: ${opportunity.full_application_deadline}`,
+          opportunity.closing_time_local && `Time: ${opportunity.closing_time_local} ${opportunity.time_zone || ""}`
+        ].filter(Boolean);
+        const metadata = [
+          fundingStatusLabel(opportunity.opportunity_status),
+          opportunity.instrument_type && `Instrument: ${String(opportunity.instrument_type).replaceAll("_", " ")}`,
+          amountText,
+          ...dates,
+          opportunity.status_as_of && `Checked: ${opportunity.status_as_of}`
+        ].filter(Boolean);
+        card.append(element("span", "funding-meta", metadata.join(" · ")));
+        const applicants = Array.isArray(opportunity.eligible_applicant_types)
+          ? opportunity.eligible_applicant_types.join(", ")
+          : opportunity.eligible_applicant_types;
+        if (applicants) card.append(element("p", "funding-meta", `Eligible applicants: ${applicants}`));
+        if (opportunity.eligible_states) {
+          card.append(element("p", "funding-meta", `States: ${opportunity.eligible_states.join(", ")}`));
+        }
+        if (opportunity.project_fit) card.append(element("p", "funding-meta", opportunity.project_fit));
+        if (opportunity.limitations) card.append(element("p", "notice", opportunity.limitations));
+        const links = element("div", "funding-links");
+        const urls = [
+          ["Official opportunity", opportunity.official_opportunity_url],
+          ["Notice of funding availability", opportunity.nofa_url],
+          ["Alternate official listing", opportunity.alternate_listing_url]
+        ];
+        for (const [label, url] of urls) {
+          if (url) addExternalLink(links, label, url);
+        }
+        if (links.children.length) card.append(links);
+        target.append(card);
+      }
+      status.textContent =
+        `${opportunities.length} dated funding snapshots · ledger updated ${(ledger.audit_events || []).length ? "with an audit trail" : "without audit events"}.`;
+      if (!opportunities.length) setEmpty(target, "No dated funding opportunities are registered.");
+    } catch (error) {
+      status.textContent = `Funding register unavailable: ${error.message}`;
+      setEmpty(target, "Could not load the official funding opportunity snapshots.");
     }
   }
 
@@ -497,6 +622,7 @@
       byId("api-status").textContent = `API unavailable · ${error.message}`;
     }
     await loadSources();
+    await loadTrackedFunding();
     await loadLighthouseMap();
     try {
       await loadStates();
