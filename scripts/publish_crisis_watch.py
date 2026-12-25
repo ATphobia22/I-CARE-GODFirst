@@ -1,4 +1,5 @@
 """Publish the latest regional Crisis Watch run into the configured iCARE API."""
+from __future__ import annotations
 
 import argparse
 import json
