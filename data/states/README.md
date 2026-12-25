@@ -12,8 +12,9 @@ The national API and portal cover all 50 U.S. states through live U.S. Census Bu
 | Ohio | OH | 39 | 88 | Current/BAS27, 2026-11-30 | 11 |
 | Michigan | MI | 26 | 83 | Current/BAS27, 2026-11-30 | 13 |
 | Wisconsin | WI | 55 | 72 | Current/BAS27, 2026-11-30 | 13 |
+| Minnesota | MN | 27 | 87 | Current/BAS27, 2026-11-30 | 12 |
 
-The 44 remaining states are not yet published as curated state packages. Their live Census state and county geography remains available through the national API.
+The 43 remaining states are not yet published as curated state packages. Their live Census state and county geography remains available through the national API.
 
 ## Branch and merge policy
 
