@@ -13,6 +13,7 @@ import httpx
 from fastapi import APIRouter, Header, HTTPException, Query
 
 from ..config import settings
+from ..services.state_packages import STATE_DATA_ROOT, load_state_package
 
 router = APIRouter(prefix="/api/usa", tags=["i-CARE USA"])
 
@@ -170,3 +171,21 @@ def refresh_national_cache(x_admin_token: str | None = Header(default=None)) -> 
     count = len(_cache)
     _cache.clear()
     return {"status": "refreshed", "invalidated_entries": count, "as_of": _now()}
+
+
+
+@router.get("/state/{state_code}/package")
+def state_package(state_code: str) -> dict[str, Any]:
+    """Return a validated, vintage-labelled state reference package."""
+    try:
+        package = load_state_package(STATE_DATA_ROOT, state_code.upper())
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=404, detail="state reference package is not published") from exc
+    return {
+        **package,
+        "as_of": package["state"]["as_of"],
+        "data_status": "official_reference_snapshot",
+        "coverage_notice": "County boundaries do not establish facility presence, service availability, or a service gap.",
+    }
