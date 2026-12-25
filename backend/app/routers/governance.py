@@ -7,7 +7,6 @@ import json
 import secrets
 from datetime import date, datetime, timezone
 from typing import Literal
-from uuid import uuid4
 
 from fastapi import APIRouter, Depends, Header, HTTPException, Query
 from pydantic import AnyHttpUrl, BaseModel, ConfigDict, Field, model_validator
