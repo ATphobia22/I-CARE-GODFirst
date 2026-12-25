@@ -47,6 +47,19 @@ The ledger includes initial official federal funding references and official sta
 - National discovery directories registered: United Way 211 locator, Feeding America member food-bank finder, ACF/OCS Community Action association directory, National CAP Find-a-CAP, NPS SHPO directory, and NCSHPO directory. These locate networks or agencies; they do not independently verify each provider.
 - Michigan's Michigan Lighthouse Assistance Program is a physical historic-lighthouse preservation grant, not an iCARE business Lighthouse Test grant. Keep that program and all maritime-heritage data in a separate domain.
 
+## Funding opportunity snapshots (checked 2026-12-25)
+
+The canonical entries are in `data/registry/source-ledger.json`; these are leads, not eligibility determinations:
+
+- **FEMA FY2026 Flood Mitigation Assistance** — opportunity `DHS-26-MT-029-000-98`, closes February 26, 2027; cost share required; local governments apply through their state or territory. See the official notice before building a subapplication.
+- **USDA Community Facilities Direct Loan & Grant** — year-round intake for eligible rural essential community facilities; eligible applicants include public bodies, community-based nonprofits, and federally recognized Tribes. Grants are limited and availability-dependent; private commercial/business undertakings are excluded.
+- **EPA WIFIA** — rolling letters of interest for eligible drinking-water, wastewater, and stormwater infrastructure. It is loan/credit assistance, not a grant.
+- **North Carolina Renew NC Commercial District Revitalization Round 2** — published application window December 22, 2026 through April 20, 2027; confirm eligibility in the current NOFO.
+- **Missouri FY2027–28 AmeriCorps State & National** — the published November 6, 2026 application deadline has passed; retained as a closed-cycle source, not an open opportunity.
+- **Tennessee Rural Healthcare Access Modernization Program** — source page describes the program but does not establish that an application window is open.
+
+All deadlines and status must be refreshed from the official opportunity page before an applicant acts.
+
 ## Active research queues
 
 - All 50 states: Lighthouse Test candidates — `queue.us.all-states.lighthouse-test-businesses`.
