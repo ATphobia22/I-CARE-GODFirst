@@ -160,20 +160,24 @@ def test_crisis_story_requires_two_distinct_editor_reviews_before_publication():
     assert public.status_code == 200
     assert public.json()["total"] == 1
     published = public.json()["items"][0]
-    assert set(published["impact_dimensions"]) == {
-        "financial",
-        "psychological_emotional",
-        "physical",
-        "vocational",
-        "spiritual",
-    }
-    assert set(published["planning_horizons"]) == {
-        "immediate_24_72h",
-        "long_term",
-        "generational_echo",
-    }
-    assert published["positive_counterweight_scan_completed"] is True
-    assert published["forgiveness_principle_acknowledged"] is True
+    assert published["review_count"] == 2
+    assert len(published["editorial_reviews"]) == 2
+    for review in published["editorial_reviews"]:
+        assert set(review["impact_dimensions"]) == {
+            "financial",
+            "psychological_emotional",
+            "physical",
+            "vocational",
+            "spiritual",
+        }
+        assert set(review["planning_horizons"]) == {
+            "immediate_24_72h",
+            "long_term",
+            "generational_echo",
+        }
+        assert review["positive_counterweight_scan_completed"] is True
+        assert review["forgiveness_principle_acknowledged"] is True
+        assert "numeric_scores" not in review
     assert "numeric_scores" not in published
 
 
