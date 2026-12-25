@@ -981,8 +981,16 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT research workflow",
       "action": "expanded_AL_AK_GA_and_SCRC_regional_funding_registry",
-      "commit": "a409d403c0d3ad26df676bff064ce53128650d97",
+      "commit": "aa3134efcf409cc3b64561b7d26dbb8594f86645",
       "summary": "Added Alabama ADECA funding opportunities and calendar, Alaska DCRA grant directory and CDBG program, Georgia DCA funding directory/CDBG/CHIP/Supportive Housing sources, and Southeast Crescent Regional Commission FY2027 SEID regional source. Registered three current opportunity snapshots: SCRC FY2027 SEID ($17.5m, pre-app Jan 29/full deadline Apr 2, 2027, six-state region), Georgia CHIP ($10m, deadline Jan 31, 2027), and Georgia Supportive Housing NOFO (deadline Feb 17, 2027). State-specific source count now includes AL, AK, and GA; SCRC regional source is separately attached to AL, GA, MS, NC, SC, VA."
+    },
+    {
+      "event_id": "audit.2026-12-25.024",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "updated_project_checkpoint_for_20_state_grant_source_coverage",
+      "commit": "56360c96089542364550f383babe3dd8d6ec242f",
+      "summary": "Updated the restart checkpoint to 48 source records, 20 states with state-specific grant/funding sources, 8 dated funding opportunity snapshots, and 30 states still queued. Added SCRC regional coverage notes and current Georgia/Alabama/Alaska source work."
     }
   ],
   "entity_discoveries": [
