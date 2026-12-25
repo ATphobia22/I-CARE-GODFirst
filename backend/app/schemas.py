@@ -101,11 +101,34 @@ class BusinessOut(BaseModel):
     kind: str | None = None
     orientation: str | None = None
     town: str | None = None
+    state: str | None = None
     offers: str | None = None
     dims_json: Any | None = None
     lighthouse: bool = False
     avg: float | None = None
     verdict: str | None = None
+    assessment_as_of: str | None = None
+    verification_status: str = "historical_snapshot_unverified"
+
+
+class LighthouseAssessmentOut(BaseModel):
+    """Editorial assessment of a public offer, not an owner or customer review."""
+
+    id: int
+    name: str
+    kind: str | None = None
+    town: str | None = None
+    state: str | None = None
+    public_offer: str | None = None
+    dimensions: dict[str, float | None]
+    lighthouse_score: float | None = None
+    net_score: float | None = None
+    net_verdict: str | None = None
+    assessment_as_of: str | None = None
+    assessment_scope: str = "public_offer_editorial_assessment"
+    assessment_status: str
+    verification_status: str
+    source_dataset: str = "data/seed/businesses.json"
 
 
 class CaseOut(BaseModel):
