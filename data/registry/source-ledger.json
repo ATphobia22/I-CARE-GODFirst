@@ -731,7 +731,6 @@
       "locality": "Mount Vernon, IN",
       "address": "1320 Main St, Mt Vernon, IN 47620",
       "discovery_source": "local business index",
-      "provider_ref": "turn902978business0",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
     },
@@ -741,7 +740,6 @@
       "locality": "Mount Vernon, IN",
       "address": "413 Main St, Mt Vernon, IN 47620",
       "discovery_source": "local business index",
-      "provider_ref": "turn902978business1",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
     },
@@ -751,7 +749,6 @@
       "locality": "Mount Vernon, IN",
       "address": "6401 Lower New Harmony Rd, Mt Vernon, IN 47620",
       "discovery_source": "local business index",
-      "provider_ref": "turn902978business2",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
     },
@@ -761,7 +758,6 @@
       "locality": "Mount Vernon, IN",
       "address": "233 W 3rd St, Mt Vernon, IN 47620",
       "discovery_source": "local business index",
-      "provider_ref": "turn902978business3",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
     },
@@ -771,7 +767,6 @@
       "locality": "Mount Vernon, IN",
       "address": "529 E 4th St, Mt Vernon, IN 47620",
       "discovery_source": "local business index",
-      "provider_ref": "turn902978business4",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
     },
@@ -781,7 +776,6 @@
       "locality": "Princeton, IN",
       "address": "1503 W Broadway St, Princeton, IN 47670",
       "discovery_source": "local business index",
-      "provider_ref": "turn902978business5",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
     },
@@ -791,7 +785,6 @@
       "locality": "Carmi, IL",
       "address": "214 E Main St, Carmi, IL 62821",
       "discovery_source": "local business index",
-      "provider_ref": "turn902978business6",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
     },
@@ -801,7 +794,6 @@
       "locality": "Poseyville, IN",
       "address": "8 W Main St, Poseyville, IN 47633",
       "discovery_source": "local business index",
-      "provider_ref": "turn902978business7",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
     },
@@ -811,7 +803,6 @@
       "locality": "Evansville, IN",
       "address": "421 NW Riverside Dr, Evansville, IN 47708",
       "discovery_source": "local business index",
-      "provider_ref": "turn902978business8",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
     },
@@ -821,7 +812,6 @@
       "locality": "Evansville, IN",
       "address": "1355 Covert Ave, Evansville, IN 47714",
       "discovery_source": "local business index",
-      "provider_ref": "turn902978business9",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
     },
@@ -831,7 +821,6 @@
       "locality": "Henderson, KY",
       "address": "810 N Green St, Henderson, KY 42420",
       "discovery_source": "local business index",
-      "provider_ref": "turn902978business10",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
     },
@@ -841,7 +830,6 @@
       "locality": "Henderson, KY",
       "address": "513 Barret Blvd, Henderson, KY 42420",
       "discovery_source": "local business index",
-      "provider_ref": "turn622322business0",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
     }
