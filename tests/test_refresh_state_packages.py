@@ -1,8 +1,6 @@
 """Tests for automatic Census county-package refresh parsing."""
 import pytest
 
-from scripts.refresh_state_packages import parse_census_counties
-
 
 HTML = """
 <html>
@@ -24,6 +22,8 @@ HTML = """
 
 
 def test_parse_census_counties_filters_state_and_preserves_geoid_strings():
+    from scripts.refresh_state_packages import parse_census_counties
+
     rows, as_of, vintage = parse_census_counties(HTML, "18", expected_count=2)
 
     assert [row["geoid"] for row in rows] == ["18001", "18003"]
@@ -33,11 +33,15 @@ def test_parse_census_counties_filters_state_and_preserves_geoid_strings():
 
 
 def test_parse_census_counties_rejects_wrong_record_count():
+    from scripts.refresh_state_packages import parse_census_counties
+
     with pytest.raises(ValueError, match="expected 3"):
         parse_census_counties(HTML, "18", expected_count=3)
 
 
 def test_parse_census_counties_rejects_invalid_state_fips():
+    from scripts.refresh_state_packages import parse_census_counties
+
     with pytest.raises(ValueError, match="two-digit"):
         parse_census_counties(HTML, "Indiana", expected_count=2)
 
