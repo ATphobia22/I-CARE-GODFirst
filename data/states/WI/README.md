@@ -19,7 +19,7 @@
 - Wisconsin has 84 local health departments and 12 tribal health departments. Some local health department jurisdictions cover only a portion of a county, so local health districts must not be treated as a one-to-one county mapping.
 - WISH provides county and local-health-department statistical data using protected databases. Only public aggregate query results may be used; respect suppression and privacy rules.
 - The Wisconsin Local Community Dataset contains more than 800 social/community indicators; its published edition is dated 2025-11-12. Do not represent it as real-time.
-- 211 Wisconsin is a statewide nonprofit referral network with six regional contact centers and 24/7/365 coverage. Its public dashboard is aggregated; no individual client records are available or included here.
+- 211 Wisconsin is a statewide nonprofit referral network with regional contact centers and 24/7/365 coverage. Its public dashboard is aggregated; no individual client records are available or included here.
 - DNR GIS data commonly use Wisconsin Transverse Mercator WTM83 (WKID 3071). Transform coordinates explicitly before combining with WGS84 layers.
 - WisDOT makes many GIS layers public, but traffic counts, WISLR, and other datasets may require a direct request and separate terms.
 - ReadyWisconsin is an emergency-preparedness and situation-update resource, not a direct live incident API.
