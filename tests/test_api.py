@@ -128,11 +128,14 @@ def seed_db():
                 kind="Grocery",
                 orientation="local",
                 town="Mt Vernon",
+                state="IN",
                 offers="food",
                 dims_json='{"a": 1}',
                 lighthouse=True,
                 avg=4.0,
                 verdict="strong",
+                assessment_as_of="2026-11",
+                verification_status="historical_snapshot_unverified",
             ),
             Case(
                 title="Test Case",
@@ -232,6 +235,32 @@ def test_reference_endpoints():
     by_dataset = {s["dataset"]: s for s in r.json()["items"]}
     assert by_dataset["directories"]["count"] == 3
     assert by_dataset["beacons"]["count"] == 2
+
+
+
+def test_lighthouse_assessments_have_explicit_editorial_scope_and_five_dimensions():
+    response = client.get("/api/lighthouse/assessments?state=IN")
+    assert response.status_code == 200
+    body = response.json()
+    assert body["total"] == 1
+    assessment = body["items"][0]
+    assert assessment["name"] == "Test Business"
+    assert assessment["state"] == "IN"
+    assert assessment["assessment_scope"] == "public_offer_editorial_assessment"
+    assert assessment["source_dataset"] == "data/seed/businesses.json"
+    assert set(assessment["dimensions"]) == {
+        "financial",
+        "psychological",
+        "physical",
+        "vocational",
+        "spiritual",
+    }
+    assert assessment["assessment_status"] == "incomplete_legacy_record"
+    assert assessment["dimensions"]["financial"] is None
+    assert assessment["lighthouse_score"] is None
+    assert assessment["net_score"] == 4.0
+    assert assessment["net_verdict"] == "strong"
+    assert client.get("/api/lighthouse/assessments?state=ZZ").json()["total"] == 0
 
 
 def test_live_river_mocked(monkeypatch):
