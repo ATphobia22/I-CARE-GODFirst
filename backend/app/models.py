@@ -306,3 +306,62 @@ class AuditEvent(Base):
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), nullable=False, default=lambda: datetime.now(timezone.utc)
     )
+
+
+
+class CrisisStory(Base):
+    """A discovered news article awaiting human Crisis Watch review."""
+
+    __tablename__ = "crisis_stories"
+
+    id: Mapped[str] = mapped_column(String(24), primary_key=True)
+    tenant_id: Mapped[str] = mapped_column(
+        String(36), ForeignKey("tenants.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    source_url: Mapped[str] = mapped_column(String(512), nullable=False, unique=True)
+    publisher_domain: Mapped[str] = mapped_column(String(255), nullable=False)
+    headline: Mapped[str] = mapped_column(String(1000), nullable=False)
+    published_at_utc: Mapped[str | None] = mapped_column(String(32))
+    region: Mapped[str] = mapped_column(String(24), nullable=False)
+    search_theme: Mapped[str] = mapped_column(String(32), nullable=False)
+    query_state_codes_json: Mapped[str] = mapped_column(Text, nullable=False)
+    geographic_attribution: Mapped[str] = mapped_column(String(64), nullable=False)
+    last_seen_at_utc: Mapped[str] = mapped_column(String(32), nullable=False)
+    query_matches_json: Mapped[str] = mapped_column(Text, nullable=False)
+    editorial_status: Mapped[str] = mapped_column(
+        String(40), nullable=False, default="pending_editorial_review", index=True
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False, default=lambda: datetime.now(timezone.utc)
+    )
+    published_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+
+
+class CrisisStoryReview(Base):
+    """Append-only qualitative five-dimension and three-horizon editorial assessment."""
+
+    __tablename__ = "crisis_story_reviews"
+    __table_args__ = (
+        UniqueConstraint("story_id", "reviewer_id", name="uq_crisis_story_reviewer"),
+    )
+
+    id: Mapped[str] = mapped_column(String(36), primary_key=True, default=lambda: str(uuid4()))
+    tenant_id: Mapped[str] = mapped_column(
+        String(36), ForeignKey("tenants.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    story_id: Mapped[str] = mapped_column(
+        String(24), ForeignKey("crisis_stories.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    reviewer_id: Mapped[str] = mapped_column(String(120), nullable=False)
+    decision: Mapped[str] = mapped_column(String(32), nullable=False)
+    impact_dimensions_json: Mapped[str] = mapped_column(Text, nullable=False)
+    planning_horizons_json: Mapped[str] = mapped_column(Text, nullable=False)
+    positive_counterweights_json: Mapped[str] = mapped_column(Text, nullable=False)
+    positive_counterweight_scan_completed: Mapped[bool] = mapped_column(Boolean, nullable=False)
+    forgiveness_principle_acknowledged: Mapped[bool] = mapped_column(Boolean, nullable=False)
+    accountability_context: Mapped[str] = mapped_column(Text, nullable=False)
+    evidence_urls_json: Mapped[str] = mapped_column(Text, nullable=False)
+    rationale: Mapped[str] = mapped_column(Text, nullable=False)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False, default=lambda: datetime.now(timezone.utc)
+    )
