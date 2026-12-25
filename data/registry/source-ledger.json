@@ -1890,6 +1890,132 @@
       "related_source_ids": [
         "state.FL.commerce.incentives-grants"
       ]
+    },
+    {
+      "source_id": "state.OK.deq.community-funding",
+      "title": "Oklahoma DEQ Funding Opportunities for Communities",
+      "publisher": "Oklahoma Department of Environmental Quality",
+      "jurisdiction": "OK",
+      "source_class": "state_environmental_community_grant_program",
+      "canonical_url": "https://oklahoma.gov/deq/divisions/land-protection/sust-materials-management/funding-opportunities/funding-opportunities-for-communities.html",
+      "access_method": "Official online grant applications and program guidelines",
+      "coverage": "Solid-waste, recycling, food-waste management, environmental officer, and community equipment grants for eligible Oklahoma public entities and partners.",
+      "limitations": "FY2028 application window is November 1, 2026 through February 28, 2027. Grants are reimbursement-based, typically $1,000–$50,000, subject to funds; several equipment categories are ineligible.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.OK.tset.funding",
+        "state.OK.ocast.funding"
+      ]
+    },
+    {
+      "source_id": "state.OK.tset.funding",
+      "title": "Oklahoma Tobacco Settlement Endowment Trust Funding Opportunities",
+      "publisher": "Oklahoma Tobacco Settlement Endowment Trust",
+      "jurisdiction": "OK",
+      "source_class": "state_public_health_and_community_grant_directory",
+      "canonical_url": "https://oklahoma.gov/tset/funding.html",
+      "access_method": "Official grant opportunity pages, application portal, and email alerts",
+      "coverage": "Oklahoma grants for healthy communities, nutrition and food access, physical activity, school wellness, tobacco prevention, and health-related capacity building.",
+      "limitations": "Funding releases are anticipated by quarter and may change. Each opportunity has its own eligibility and deadlines; some cycles are first-come while funds last.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.OK.ocast.funding",
+      "title": "Oklahoma Center for the Advancement of Science and Technology Funding Opportunities",
+      "publisher": "Oklahoma Center for the Advancement of Science and Technology",
+      "jurisdiction": "OK",
+      "source_class": "state_technology_and_innovation_funding_directory",
+      "canonical_url": "https://oklahoma.gov/ocast/funding-opportunities.html",
+      "access_method": "Official program directory and application resources",
+      "coverage": "State-funded technology commercialization, research, innovation, small-business capital, SBIR/STTR assistance, and technical support.",
+      "limitations": "Programs include grants, loans, investment, and non-financial support. Industry Innovation Program awards up to $500,000; each program controls eligibility and application timing.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.SD.open-sd",
+      "title": "Open SD — South Dakota Contracts and Grants Search",
+      "publisher": "South Dakota Bureau of Finance and Management",
+      "jurisdiction": "SD",
+      "source_class": "statewide_contract_and_grant_transparency_portal",
+      "canonical_url": "https://open.sd.gov/",
+      "access_method": "Public Contracts/Grants search, RFP/Bid search, and contract/grant award data",
+      "coverage": "South Dakota state contract and grant search, award notifications, financial transparency, and procurement notices.",
+      "limitations": "This is a transparency and solicitation search portal, not a consolidated eligibility catalog. Some funding opportunities have separate administering agency portals.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.SD.arts-council",
+        "state.SD.dss.opioid-settlement"
+      ]
+    },
+    {
+      "source_id": "state.SD.arts-council",
+      "title": "South Dakota Arts Council Funding Opportunities",
+      "publisher": "South Dakota Arts Council",
+      "jurisdiction": "SD",
+      "source_class": "state_arts_and_culture_grant_directory",
+      "canonical_url": "https://www.sd.gov/sdac",
+      "access_method": "Official applicant-type funding portal and application materials",
+      "coverage": "South Dakota artist and organization grants for FY2028 arts activities, including project, career development, collaboration, fellowship, and organizational opportunities.",
+      "limitations": "FY2028 applications open January 1, 2027 and close March 1, 2027; grant types have different eligible applicant categories and award amounts.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.SD.open-sd"
+      ]
+    },
+    {
+      "source_id": "state.SD.dss.opioid-settlement",
+      "title": "South Dakota FY2027 Opioid Settlement Funding Opportunities",
+      "publisher": "South Dakota Department of Social Services / SD Opioid Advisory Committee",
+      "jurisdiction": "SD",
+      "source_class": "state_opioid_settlement_grant_program",
+      "canonical_url": "https://dss.sd.gov/docs/behavioralhealth/grantinfo/FY27_Opioid_Settlement_Funding_Opportunities.pdf",
+      "access_method": "Official strategic plan, RFP and online application process",
+      "coverage": "$12 million FY2027 statewide share for prevention, treatment, recovery, justice-impacted individuals, recovery housing, community social supports, and local community needs.",
+      "limitations": "Different funding categories have different eligible applicants and opening dates; the PDF does not show a universal closing date. Confirm the relevant RFP and application portal before applying.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_deadline_not_stated",
+      "related_source_ids": [
+        "state.SD.open-sd"
+      ]
+    },
+    {
+      "source_id": "state.SD.dot.transportation-economic-development",
+      "title": "South Dakota Transportation Economic Development Grants",
+      "publisher": "South Dakota Department of Transportation",
+      "jurisdiction": "SD",
+      "source_class": "state_transportation_and_rural_economic_development_grant",
+      "canonical_url": "https://dot.sd.gov/doing-business/local-governments/transportation-economic-development-grants",
+      "access_method": "Official program information, application forms, and award history",
+      "coverage": "Rural community road infrastructure improvements serving schools, main business areas, hospitals, grain elevators, and other economic destinations; Industrial Park and Community Access/Agri-business grants.",
+      "limitations": "The 2027 cycle application deadline was October 15, 2026 and has passed. The program has separate award caps and eligibility for industrial park and community access/agribusiness tracks.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_cycle_closed",
+      "related_source_ids": [
+        "state.SD.open-sd"
+      ]
+    },
+    {
+      "source_id": "state.SD.doh.rural-health-transformation",
+      "title": "South Dakota Rural Health Transformation Program Resources",
+      "publisher": "South Dakota Department of Health",
+      "jurisdiction": "SD",
+      "source_class": "state_rural_health_funding_discovery",
+      "canonical_url": "https://doh.sd.gov/healthcare-professionals/rural-health/rural-health-transformation/rht-resources-faqs/",
+      "access_method": "Official program resource page and Open SD grant notice references",
+      "coverage": "Future grant opportunities for rural health equipment, facility improvements, and related transformation projects.",
+      "limitations": "The department states future grant money for equipment/facility improvements is unknown and will be announced through future RFP/RFA notices. This is a monitoring source, not a current open opportunity.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_future_opportunities_unknown",
+      "related_source_ids": [
+        "state.SD.open-sd"
+      ]
     }
   ],
   "research_queue": [
@@ -2274,6 +2400,14 @@
       "action": "updated_restart_checkpoint_for_44_state_grant_source_coverage",
       "commit": "2bac99967dc750ce48a16a13db1e2d68ea399be3",
       "summary": "Updated durable checkpoint to 121 canonical source records, 44 states with state-specific funding sources, and 31 dated opportunity snapshots. Colorado and Florida are now registered; six states remain queued."
+    },
+    {
+      "event_id": "audit.2026-12-25.042",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_OK_SD_state_funding_sources_and_opportunities",
+      "commit": "7a1c14f9fbd84d8a9e0a2b9d24e39d5d5c43f3f4",
+      "summary": "Registered Oklahoma DEQ community funding, TSET funding, and OCAST innovation sources; South Dakota Open SD, Arts Council, opioid settlement, DOT economic development grants, and rural health transformation sources. Added Oklahoma DEQ FY2028 grants, TSET school healthy incentive and conference sponsorships, South Dakota FY2028 Arts Council opportunities, FY2027 Opioid Settlement opportunities, and Deadwood Fund historic preservation grant. Heritage grant is explicitly excluded from iCARE Lighthouse Test funding."
     }
   ],
   "entity_discoveries": [
@@ -2995,8 +3129,12 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.OK.deq.community-funding",
+        "state.OK.tset.funding",
+        "state.OK.ocast.funding"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -3067,8 +3205,14 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.SD.open-sd",
+        "state.SD.arts-council",
+        "state.SD.dss.opioid-settlement",
+        "state.SD.dot.transportation-economic-development",
+        "state.SD.doh.rural-health-transformation"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -3796,6 +3940,132 @@
       "project_fit": "Neighborhood revitalization, housing rehabilitation, commercial revitalization, and economic development in eligible Florida small cities and rural communities.",
       "limitations": "Some program areas require the local government to have an open CDBG subgrant in the same area. Application portal access and detailed instructions are provided by FloridaCommerce; verify program-specific rules in the current NOFA.",
       "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.OK.DEQ.FY2028.community-funding",
+      "source_id": "state.OK.deq.community-funding",
+      "title": "Oklahoma DEQ FY2028 Funding Opportunities for Communities",
+      "funding_agency": "Oklahoma Department of Environmental Quality",
+      "official_opportunity_url": "https://oklahoma.gov/deq/divisions/land-protection/sust-materials-management/funding-opportunities/funding-opportunities-for-communities.html",
+      "instrument_type": "state_reimbursement_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "opening_date": "2026-11-01",
+      "closing_date": "2027-02-28",
+      "award_min_usd": 1000,
+      "award_max_usd": 50000,
+      "eligible_applicant_types": [
+        "units of government",
+        "tribal entities",
+        "political subdivisions",
+        "state system higher education components",
+        "recognized local/regional municipal organizations",
+        "qualifying nonprofits with sole-source service justification"
+      ],
+      "project_fit": "Solid waste, recycling, food waste diversion, environmental officer, community cleanup and equipment projects.",
+      "limitations": "Reimbursement-based, subject to funds. DEQ does not reimburse for buildings, vehicles, drones, laptops, or certain law-enforcement equipment. Agreements must be executed before project spending.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.OK.TSET.FY27.school-district-healthy-incentive",
+      "source_id": "state.OK.tset.funding",
+      "title": "Oklahoma TSET FY2027 Healthy Incentive Grants — School Districts and Eligible School Sites",
+      "funding_agency": "Oklahoma Tobacco Settlement Endowment Trust",
+      "official_opportunity_url": "https://oklahoma.gov/tset/funding-opportunities/healthy-incentive-grants--school-districts.html",
+      "instrument_type": "state_public_health_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "upcoming_application_window",
+      "opening_date": "2027-01-05",
+      "closing_date": "2027-02-04",
+      "closing_time_local": "16:00",
+      "time_zone": "America/Chicago",
+      "award_max_usd": 80000,
+      "eligible_applicant_types": [
+        "Oklahoma public school districts",
+        "individual school sites whose district received a TSET Healthy Incentive Grant in FY2026"
+      ],
+      "project_fit": "School policies and projects supporting tobacco-free environments, nutrition, physical activity, and employee wellness.",
+      "limitations": "District awards are up to $50,000 for districts with 2,000 or fewer students and $80,000 for larger districts. Eligible individual school sites may receive up to $25,000 or $40,000 by enrollment. No matching funds required.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.OK.TSET.FY27.conference-sponsorships",
+      "source_id": "state.OK.tset.funding",
+      "title": "Oklahoma TSET FY2027 Conference and Training Sponsorships",
+      "funding_agency": "Oklahoma Tobacco Settlement Endowment Trust",
+      "official_opportunity_url": "https://oklahoma.gov/tset/funding-opportunities/conference-and-training-sponsorships.html",
+      "instrument_type": "state_sponsorship_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "rolling_first_come_while_funds_available",
+      "award_max_usd": 2000,
+      "eligible_applicant_types": [
+        "organizations working in research",
+        "healthcare services",
+        "children's quality of life",
+        "older adult health and well-being"
+      ],
+      "project_fit": "Conference and training sponsorships supporting capacity building and TSET's public health mission.",
+      "limitations": "Up to $1,000 for a single-day event or $2,000 for a multi-day event; first-come, first-served while funds are available.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.SD.FY2028.arts-council",
+      "source_id": "state.SD.arts-council",
+      "title": "South Dakota Arts Council FY2028 Grant Opportunities",
+      "funding_agency": "South Dakota Arts Council",
+      "official_opportunity_url": "https://www.sd.gov/sdac",
+      "instrument_type": "state_arts_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "upcoming_application_window",
+      "opening_date": "2027-01-01",
+      "closing_date": "2027-03-01",
+      "eligible_applicant_types": [
+        "South Dakota nonprofit organizations",
+        "individual South Dakota artists"
+      ],
+      "project_fit": "Arts projects, career development, artist collaboration, fellowship, and cultural activities occurring July 1, 2027 through June 30, 2028.",
+      "limitations": "Different opportunities have distinct applicant categories, award amounts, and requirements. Review the FY2028 application materials before applying.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.SD.FY27.opioid-settlement",
+      "source_id": "state.SD.dss.opioid-settlement",
+      "title": "South Dakota FY2027 Opioid Settlement Funding Opportunities",
+      "funding_agency": "South Dakota Department of Social Services / SD Opioid Advisory Committee",
+      "official_opportunity_url": "https://dss.sd.gov/docs/behavioralhealth/grantinfo/FY27_Opioid_Settlement_Funding_Opportunities.pdf",
+      "instrument_type": "state_settlement_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_RFP_deadline_not_published",
+      "total_funding_available_usd": 12000000,
+      "eligible_applicant_types": "Varies by funding category: eligible county jails, DOC, courts, Medicaid-enrolled providers, licensed direct service organizations, nonprofit providers, community organizations, counties, and other specified applicants.",
+      "project_fit": "Treatment and recovery for justice-impacted people, recovery continuum, critical community supports, evidence-based prevention, and local community needs.",
+      "limitations": "RFPs opened November 2 or November 9, 2026 depending on category. The public PDF does not state one universal deadline; confirm category-specific RFP and application portal.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.SD.2027.Deadwood-Fund",
+      "source_id": "state.SD.open-sd",
+      "title": "South Dakota Deadwood Fund Historic Preservation Grant — Round 1, 2027",
+      "funding_agency": "South Dakota State Historical Society / State Historic Preservation Office",
+      "official_opportunity_url": "https://history.sd.gov/preservation/fundingopportunities.aspx",
+      "instrument_type": "state_historic_preservation_matching_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2027-02-01",
+      "award_min_usd": 1000,
+      "award_max_usd": 25000,
+      "cost_sharing_required": true,
+      "cost_share_percent": 50,
+      "eligible_applicant_types": [
+        "individuals",
+        "organizations",
+        "public agencies"
+      ],
+      "project_fit": "Restoration or rehabilitation of historic properties in South Dakota.",
+      "limitations": "Projects must begin no earlier than May 1, 2027. At least dollar-for-dollar nonfederal/nonstate match required; nonprofits may use in-kind services for half the match. This is heritage preservation, not an iCARE business Lighthouse Test assessment.",
+      "last_checked_utc": "2026-12-25",
+      "domain_separation": "heritage_preservation_only",
+      "icare_lighthouse_test_eligible": false
     }
   ],
   "canonical_framework": {
