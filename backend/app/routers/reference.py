@@ -14,10 +14,10 @@ from ..db import get_db
 from ..models import Beacon, Business, Case, County, Directory, Grant, Proposal, Town
 from ..schemas import (
     BusinessOut,
-    LighthouseAssessmentOut,
     CaseOut,
     CountyOut,
     GrantOut,
+    LighthouseAssessmentOut,
     ProposalOut,
     SourceOut,
     ThinnestOut,
@@ -134,7 +134,12 @@ def list_lighthouse_assessments(
     if verdict:
         query = query.filter(Business.verdict.ilike(verdict))
     total = query.count()
-    rows = query.order_by(Business.state, Business.town, Business.name).limit(limit).offset(offset).all()
+    rows = (
+        query.order_by(Business.state, Business.town, Business.name)
+        .limit(limit)
+        .offset(offset)
+        .all()
+    )
     dimension_names = (
         "financial",
         "psychological",
@@ -164,7 +169,10 @@ def list_lighthouse_assessments(
             and 0 <= raw_lighthouse_score <= 100
             else None
         )
-        complete = all(value is not None for value in dimensions.values()) and lighthouse_score is not None
+        complete = (
+            all(value is not None for value in dimensions.values())
+            and lighthouse_score is not None
+        )
         items.append(
             LighthouseAssessmentOut(
                 id=row.id,
