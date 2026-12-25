@@ -1,0 +1,72 @@
+[
+  {
+    "name": "U.S. Census Bureau TIGERweb — Alaska county equivalents",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_ak.html",
+    "purpose": "Official BAS27 county-equivalent names and five-digit GEOIDs for Alaska's 30 boroughs and census areas.",
+    "source_type": "federal_primary",
+    "as_of": "2026-11-30"
+  },
+  {
+    "name": "Alaska Department of Commerce, Community, and Economic Development — DCRA Grants",
+    "url": "https://www.commerce.alaska.gov/web/dcra/GrantsSection",
+    "purpose": "Official state directory for DCRA-administered state and federal grant programs, including CDBG, Community Assistance, CSBG, disaster recovery and mitigation, and other programs. Eligibility varies; DCRA does not award grants to individuals.",
+    "source_type": "state_grant_program_directory",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Alaska Community Development Block Grant Program",
+    "url": "https://www.commerce.alaska.gov/web/dcra/GrantsSection/CommunityDevelopmentBlockGrants",
+    "purpose": "State-administered CDBG for eligible community planning, housing, public facilities, public improvements, and economic development.",
+    "source_type": "state_administered_federal_grant",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Alaska 2-1-1",
+    "url": "https://alaska211.org/",
+    "purpose": "Free, confidential statewide community-resource information and referral; check local and seasonal service availability before referring.",
+    "source_type": "statewide_resource_directory",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Alaska 2-1-1 Service Search",
+    "url": "https://search.alaska211.org/",
+    "purpose": "Searchable provider and service directory for community resource discovery; directory presence is not independent verification.",
+    "source_type": "statewide_provider_directory",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Alaska Department of Health — Rural Health Transformation Program",
+    "url": "https://health.alaska.gov/en/education/rural-health-transformation-program",
+    "purpose": "Official state rural-health transformation funding and program updates; applicant cycles and award status must be checked on current notices.",
+    "source_type": "state_health_funding_program",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Grants.gov",
+    "url": "https://www.grants.gov/",
+    "purpose": "Official federal grant opportunity discovery. Search results are leads; confirm eligibility and deadlines in the official notice.",
+    "source_type": "federal_primary",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "FEMA OpenFEMA",
+    "url": "https://www.fema.gov/about/openfema",
+    "purpose": "Federal disaster declarations and public disaster program datasets; data does not establish local service availability.",
+    "source_type": "federal_data_resource",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "USDA Rural Development — Community Facilities",
+    "url": "https://www.rd.usda.gov/programs-services/community-facilities",
+    "purpose": "Federal loans and grants for eligible rural essential community facilities; geography, applicant type, and program requirements apply.",
+    "source_type": "federal_financing_program",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "988 Suicide & Crisis Lifeline",
+    "url": "https://988lifeline.org/",
+    "purpose": "24/7 crisis support by call, text, or chat; use 911 for immediate life-threatening emergencies.",
+    "source_type": "national_resource",
+    "as_of": "2026-12-25"
+  }
+]
