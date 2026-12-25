@@ -5,8 +5,10 @@ routes do not fabricate coverage, facility verification, or grant eligibility.
 """
 from __future__ import annotations
 
+import json
 import time
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Any
 
 import httpx
@@ -64,6 +66,40 @@ async def _census_query(layer: int, where: str, fields: str) -> dict[str, Any]:
         payload = response.json()
     if payload.get("error") or "features" not in payload:
         raise HTTPException(status_code=502, detail="Census TIGERweb returned an invalid response")
+    return payload
+
+
+SOURCE_LEDGER_PATH = (
+    Path(__file__).resolve().parents[3] / "data" / "registry" / "source-ledger.json"
+)
+
+
+@router.get("/research/ledger")
+def research_ledger() -> dict[str, Any]:
+    """Expose the version-controlled research ledger and audit trail.
+
+    The ledger is public reference metadata. It contains source URLs,
+    state progress, discovered candidate locations, opportunity snapshots,
+    and audit events; it does not certify providers or funding eligibility.
+    """
+    try:
+        payload = json.loads(SOURCE_LEDGER_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise HTTPException(
+            status_code=503,
+            detail="iCARE research ledger is temporarily unavailable",
+        ) from exc
+    if (
+        not isinstance(payload, dict)
+        or payload.get("registry_id") != "icare-godfirst-usa-source-ledger"
+        or not isinstance(payload.get("source_records"), list)
+        or not isinstance(payload.get("state_coverage"), list)
+        or len(payload["state_coverage"]) != 50
+    ):
+        raise HTTPException(
+            status_code=503,
+            detail="iCARE research ledger failed structural validation",
+        )
     return payload
 
 
