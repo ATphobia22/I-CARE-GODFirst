@@ -197,6 +197,7 @@ class ProviderSubmission(Base):
     source_urls_json: Mapped[str] = mapped_column(Text, nullable=False, default="[]")
     public_facility: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
     opt_in_public_listing: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    opt_in_evidence_url: Mapped[str | None] = mapped_column(String(512))
     contact_email: Mapped[str | None] = mapped_column(String(254))
     status: Mapped[str] = mapped_column(
         String(40), nullable=False, default="pending_review", index=True
