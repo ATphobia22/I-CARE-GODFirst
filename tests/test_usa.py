@@ -23,6 +23,8 @@ def test_county_endpoint_rejects_invalid_fips():
 def test_county_endpoint_rejects_non_state_fips():
     response = client.get("/api/usa/counties?state_fips=72")
     assert response.status_code == 422
+    dc_response = client.get("/api/usa/counties?state_fips=11")
+    assert dc_response.status_code == 422
 
 
 def test_funding_search_rejects_short_keywords():
