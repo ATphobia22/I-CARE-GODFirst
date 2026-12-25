@@ -83,5 +83,12 @@
     "purpose": "Official directory of Illinois government agencies, officials, public records, state finance, and resident services.",
     "source_type": "state_primary",
     "refresh": "State-maintained directory; confirm each destination agency's current contact and data date."
+  },
+  {
+    "name": "Illinois Department of Public Health — Illinois Disease Surveillance System",
+    "url": "https://dph.illinois.gov/data-statistics/public-data-assets/idss.html",
+    "purpose": "Aggregated public-health surveillance data with city/county and other geographic coverage; not an individual medical record or a facility directory.",
+    "source_type": "state_primary",
+    "refresh": "IDPH lists daily update frequency for this public-data asset; preserve the dataset's own aggregation and privacy limits."
   }
 ]
