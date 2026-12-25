@@ -30,6 +30,8 @@ def test_indiana_package_includes_authoritative_state_sources():
     assert "U.S. Census Bureau TIGERweb — Indiana counties" in source_names
     assert "IndianaMap — Geospatial Open Data Portal" in source_names
     assert "Indiana FSSA — Indiana 211" in source_names
+    assert "Indiana Management Performance Hub — Data Catalog" in source_names
+    assert "Indiana Transparency Portal — Federal Funding Expenditures" in source_names
 
 
 def test_indiana_package_api_marks_snapshot_and_coverage_limitations():
