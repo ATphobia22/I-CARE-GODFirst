@@ -1,5 +1,7 @@
 """Build and validate the legacy Love, Grace, Mercy evidence registry."""
+
 from __future__ import annotations
+
 import argparse
 import json
 import re
