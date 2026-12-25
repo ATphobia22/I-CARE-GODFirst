@@ -49,3 +49,28 @@ def test_national_routes_are_registered():
     assert "/api/usa/states" in paths
     assert "/api/usa/counties" in paths
     assert "/api/usa/funding/search" in paths
+
+
+
+def test_state_directory_is_exactly_50_states_and_excludes_dc(monkeypatch):
+    async def fake_census_query(layer, where, fields):
+        return {
+            "features": [
+                {
+                    "attributes": {
+                        "GEOID": f"{fips}000",
+                        "STATE": fips,
+                        "NAME": f"State {fips}",
+                    }
+                }
+                for fips in usa.STATE_FIPS
+            ]
+        }
+
+    usa._cache.pop("states", None)
+    monkeypatch.setattr(usa, "_census_query", fake_census_query)
+    response = client.get("/api/usa/states")
+
+    assert response.status_code == 200
+    assert response.json()["total"] == 50
+    assert all(item["state_fips"] != "11" for item in response.json()["items"])
