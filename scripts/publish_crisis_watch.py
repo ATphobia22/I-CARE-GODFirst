@@ -7,7 +7,8 @@ import sys
 from pathlib import Path
 from typing import Any
 
-import httpx
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,17 +66,25 @@ def publish_latest_run(
     if not stories:
         return {"submitted": 0, "batches": 0}
     endpoint = f"{api_base_url.rstrip('/')}/api/admin/crisis-watch/import"
-    headers = {"X-Admin-Token": admin_token, "Accept": "application/json"}
     submitted = 0
     batches = 0
-    with httpx.Client(timeout=timeout) as client:
-        for offset in range(0, len(stories), 250):
-            batch = stories[offset : offset + 250]
-            response = client.post(endpoint, headers=headers, json={"stories": batch})
-            response.raise_for_status()
-            result = response.json()
-            submitted += int(result.get("received", 0))
-            batches += 1
+    for offset in range(0, len(stories), 250):
+        batch = stories[offset : offset + 250]
+        body = json.dumps({"stories": batch}).encode("utf-8")
+        request = Request(
+            endpoint,
+            data=body,
+            headers={
+                "X-Admin-Token": admin_token,
+                "Accept": "application/json",
+                "Content-Type": "application/json",
+            },
+            method="POST",
+        )
+        with urlopen(request, timeout=timeout) as response:
+            result = json.loads(response.read().decode("utf-8"))
+        submitted += int(result.get("received", 0))
+        batches += 1
     return {"submitted": submitted, "batches": batches}
 
 
@@ -95,7 +104,7 @@ def main() -> int:
         return 2
     try:
         result = publish_latest_run(args.input_dir, api_base_url, admin_token)
-    except (OSError, ValueError, KeyError, httpx.HTTPError) as exc:
+    except (OSError, ValueError, KeyError, HTTPError, URLError, TimeoutError) as exc:
         print(f"Crisis Watch API sync failed: {exc}", file=sys.stderr)
         return 1
     print(
