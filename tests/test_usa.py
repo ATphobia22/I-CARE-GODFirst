@@ -1,4 +1,4 @@
-"""Tests for official national data adapters; upstream network is isolated."""
+""""Tests for official national data adapters; upstream network is isolated."""
 from fastapi.testclient import TestClient
 
 from backend.app.main import app
@@ -12,7 +12,7 @@ def test_national_source_registry_identifies_official_sources():
     assert response.status_code == 200
     body = response.json()
     assert any(item["name"] == "U.S. Census Bureau TIGERweb" for item in body["sources"])
-    assert "not a confirmed service gap" in body["coverage_policy"]
+    assert "No jurisdiction is a confirmed service gap" in body["coverage_policy"]
 
 
 def test_county_endpoint_rejects_invalid_fips():
@@ -45,7 +45,7 @@ def test_cache_refresh_clears_cached_items(monkeypatch):
 
 
 def test_national_routes_are_registered():
-    paths = {route.path for route in app.routes}
+    paths = set(client.get("/openapi.json").json()["paths"])
     assert "/api/usa/states" in paths
     assert "/api/usa/counties" in paths
     assert "/api/usa/funding/search" in paths
