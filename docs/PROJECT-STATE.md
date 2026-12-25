@@ -45,6 +45,12 @@
 
 ## Lighthouse map delivery
 
+- The source ledger now contains 19 geocoded business-location records representing 18 distinct businesses: 12 historical scorecards with the original iCARE five-dimension/Lighthouse/Net Verdict data, plus 7 newly discovered candidates awaiting editorial assessment.
+- The 7 candidates are unscored. No numerical scores or net verdicts were fabricated. Penny Lane Coffeehouse has two map pins but one business-level assessment. Your Brother's Bookstore has an address conflict; Mayse Farm Market has only proximate geocoding precision; two other candidates have only secondary directory discovery.
+- The map renders unscored candidates in a separate neutral style and includes a pending-assessment filter. The scorecard history remains unchanged.
+
+
+
 - The national portal now includes an interactive Business Lighthouse Test map at `frontend/usa.html`.
 - The map joins `GET /api/lighthouse/assessments` with `GET /api/usa/research/ledger`; it renders the 12 historical scorecards and their location candidates, with positive/negative verdict filters and state filtering.
 - All 12 candidates have coordinates and Mapbox feature IDs in the source ledger. Four are rooftop-address geocodes; the others are POI geocodes. This is secondary location resolution only; provider identity/current operation still needs independent verification.
