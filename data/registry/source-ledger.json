@@ -696,8 +696,16 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT research workflow",
       "action": "expanded_state_grant_source_registry_for_MO_NY_NC_TN",
-      "commit": "86d077030e88a29e3579c5c9090ce44c91a59e62",
+      "commit": "a62cd06b1f7ed9b921122746fbc940546b695eeb",
       "summary": "Registered official state grant/funding sources for Missouri, New York, North Carolina, and Tennessee. New York's SFS Public Portal is identified as the current statewide grant search after the Grants Gateway transition; Missouri DNR is agency-specific; NC has a state grant directory and an open Renew NC Round 2 application window through 2027-04-20; Tennessee has a periodically updated state-agency grant page and a rural funding toolbox. Missouri's 2027-28 AmeriCorps notice is retained as a closed historical cycle."
+    },
+    {
+      "event_id": "audit.2026-12-25.014",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "registered_additional_official_state_funding_sources",
+      "commit": "a62cd06b1f7ed9b921122746fbc940546b695eeb",
+      "summary": "Added official grant discovery records for MO, NY, NC, and TN. The source ledger now contains 36 source records and 17 state jurisdictions with at least one official funding source. This remains a partial state catalog; 33 states still need state-specific source research."
     }
   ],
   "entity_discoveries": [
