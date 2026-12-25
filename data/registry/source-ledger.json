@@ -2854,6 +2854,14 @@
       "action": "added_national_business_and_mission_driven_finance_discovery_directories",
       "commit": "d764db07fc1e8afbd2273daca912aac9a67abb96",
       "summary": "Added national candidate-discovery sources: B Lab Certified B Corp Directory; U.S. Federation of Worker Cooperatives; USDA AMS Local Food Directories (CSV/API with API key); Main Street America communities directory; U.S. Treasury CDFI certified list and CIMS map; and OFN CDFI locator. Each is explicitly labeled as a discovery signal, not proof of iCARE Lighthouse score or local impact."
+    },
+    {
+      "event_id": "audit.2026-12-25.053",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "updated_checkpoint_for_153_sources_and_national_business_discovery",
+      "commit": "4d31834d6112e787ab19ccab80bc18044195569c",
+      "summary": "Updated handoff to 153 canonical source records, including national B Corp, worker-cooperative, USDA local-food, Main Street America, and CDFI discovery directories. These sources are for candidate discovery only; no score or verdict is inferred from certification or directory membership."
     }
   ],
   "entity_discoveries": [
