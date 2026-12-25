@@ -70,7 +70,10 @@ def test_refresh_worker_writes_only_validated_official_changes(tmp_path, monkeyp
                 "vintage": "BAS26",
                 "as_of": "2026-10-31",
                 "county_count": 2,
-                "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_in.html",
+                "source_url": (
+                    "https://tigerweb.geo.census.gov/tigerwebmain/Files/"
+                    "bas27/tigerweb_bas27_county_in.html"
+                ),
             }
         ),
         encoding="utf-8",
@@ -78,8 +81,18 @@ def test_refresh_worker_writes_only_validated_official_changes(tmp_path, monkeyp
     county_file.write_text(
         json.dumps(
             [
-                {"geoid": "18001", "state_fips": "18", "county_fips": "001", "name": "Old Adams County"},
-                {"geoid": "18003", "state_fips": "18", "county_fips": "003", "name": "Old Allen County"},
+                {
+                    "geoid": "18001",
+                    "state_fips": "18",
+                    "county_fips": "001",
+                    "name": "Old Adams County",
+                },
+                {
+                    "geoid": "18003",
+                    "state_fips": "18",
+                    "county_fips": "003",
+                    "name": "Old Allen County",
+                },
             ]
         ),
         encoding="utf-8",
