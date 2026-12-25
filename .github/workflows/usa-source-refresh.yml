@@ -65,7 +65,7 @@ jobs:
           import urllib.request
 
           headers = {"User-Agent": "i-CARE-USA-source-monitor/1.0"}
-          county_counts = {"17": 102, "18": 92, "21": 120, "26": 83, "39": 88, "55": 72}
+          county_counts = {"17": 102, "18": 92, "21": 120, "26": 83, "27": 87, "39": 88, "55": 72}
           checked_counties = {}
           for state_fips, expected_count in county_counts.items():
               census_params = urllib.parse.urlencode({
