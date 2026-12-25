@@ -722,6 +722,14 @@
       "action": "registered_dated_funding_opportunities_and_handoff_notes",
       "commit": "f4bc0edc276a369582110cf348d021827736c835",
       "summary": "Added current FEMA FMA, USDA Community Facilities, EPA WIFIA, and North Carolina Renew NC Round 2 opportunity snapshots to the source ledger and restart notes. The source registry differentiates grant, loan/credit, and combined loan/grant instruments; deadlines and eligibility must be rechecked before an application."
+    },
+    {
+      "event_id": "audit.2026-12-25.017",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "added_public_read_only_research_ledger_endpoint",
+      "commit": "11ecbbb540f8badcbd83492345e0726e4557c751",
+      "summary": "Added GET /api/usa/research/ledger. The endpoint reads the version-controlled source-ledger.json, checks the registry identity and exactly 50 state coverage rows, and returns the canonical sources, progress matrix, discovered location candidates, funding opportunity snapshots, and audit events. Removed session-scoped local-business lookup references from the durable ledger so it contains stable discovery records only. Added endpoint tests and API/runbook documentation."
     }
   ],
   "entity_discoveries": [
