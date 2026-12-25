@@ -14,6 +14,9 @@ on:
       - "tests/test_refresh_state_packages.py"
       - "scripts/refresh_state_packages.py"
       - "data/states/**"
+      - "frontend/js/usa.js"
+      - "tests/test_usa_portal.py"
+      - ".github/workflows/usa-source-refresh.yml"
 
 permissions:
   contents: write
