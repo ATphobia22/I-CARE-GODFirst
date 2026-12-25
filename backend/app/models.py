@@ -183,6 +183,7 @@ class ProviderSubmission(Base):
         String(36), ForeignKey("tenants.id", ondelete="CASCADE"), nullable=False, index=True
     )
     entity_type: Mapped[str] = mapped_column(String(32), nullable=False)
+    beacon_pillar: Mapped[str | None] = mapped_column(String(16))
     name: Mapped[str] = mapped_column(String(255), nullable=False)
     category: Mapped[str | None] = mapped_column(String(128))
     state_code: Mapped[str | None] = mapped_column(String(2), index=True)
