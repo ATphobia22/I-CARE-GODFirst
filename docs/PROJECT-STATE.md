@@ -1,0 +1,74 @@
+# iCARE GodFirst USA — durable project save state
+
+**Updated:** 2026-12-25  
+**Repository:** https://github.com/ATphobia22/I-CARE-GODFirst  
+**Baseline main SHA before this update:** `520a14f5e0e55c5b01846d000f0253c3c170d2db`
+
+## Read first on every restart
+
+1. `docs/ICARE-LIGHTHOUSE-AND-CRISIS-WATCH.md`
+2. `data/registry/source-ledger.json`
+3. `docs/GODFIRST-USA-NATIONAL.md`
+4. `README.md`
+
+## Domain model decisions
+
+- An iCARE **Lighthouse** is a business/public-facing organization assessed by its public offer, not a physical navigational lighthouse.
+- The **Lighthouse Test** has five dimensions (Financial, Psychological/Emotional, Physical, Vocational, Spiritual), a separate Lighthouse score, and a net verdict.
+- **Love · Grace · Mercy** service beacons are resource listings, distinct from Lighthouse Test assessments.
+- **Crisis Watch** uses the same five impact dimensions and three horizons (24–72 hours, long term, generational echo), with a forgiveness-first rule. No source-backed numerical scoring rubric has been supplied.
+- Negative assessments are included constructively and must not become personal attacks.
+- Absence from the registry is not proof of a service gap; formal gap classification requires a completed, approved survey.
+
+## Current data baseline
+
+- 8 state packages: IN, IL, KY, OH, MI, WI, MN, IA.
+- National county records: 743.
+- Existing regional seed: 61 Love · Grace · Mercy service beacons; 12 historical business assessments; 216 directory rows.
+- The 12 business scorecards are stored in `data/seed/businesses.json`; the source snapshot is November 2026 and does not include per-business source URLs. Current operating status and independent verification are not established by that file.
+- API already exposes `/api/businesses`, `/api/beacons`, `/api/directories`, `/api/grants`, `/api/usa/sources`, and live Grants.gov discovery.
+
+## Source ledger
+
+Canonical source records and research queue are in `data/registry/source-ledger.json`. Search engines are discovery channels, not separate source identities. Deduplicate by canonical publisher URL; append aliases to an existing record. Preserve materially distinct program pages and API endpoints as separate records linked by `related_source_ids`.
+
+The ledger includes initial official federal funding references and official state grant/preservation resources for the eight currently published states. It is not yet a complete 50-state grant catalog.
+
+## Active research queues
+
+- All 50 states: Lighthouse Test candidates — `queue.us.all-states.lighthouse-test-businesses`.
+- All 50 states: Love · Grace · Mercy service beacons — `queue.us.all-states.love-grace-mercy-beacons`.
+- All 50 states: state grant sources — `queue.us.all-states.state-grants`.
+- Federal: funding programs, notices, APIs, and application systems — `queue.us.federal-grants`.
+- Regional daily news: Crisis Watch source and review workflow — `queue.us.crisis-watch`.
+
+## Engineering gaps (do not represent as done)
+
+1. Add migration-backed Lighthouse assessment, evidence, reviewer, revision, and audit-event tables.
+2. Add multi-tenant organization boundaries and role/permission enforcement.
+3. Add evidence review and independent verification workflow; public facilities must be opt-in.
+4. Add sourced geocoding and PostGIS storage; never invent point coordinates.
+5. Add map layers for service beacons, business assessments, proposals, approved survey coverage/gaps, and funding projects.
+6. Implement state-specific research ingestion and source freshness checks for all 50 states.
+7. Implement official grant program and opportunity adapters beyond Grants.gov search; preserve distinction between grants, loans, tax credits, and technical assistance.
+8. Implement Crisis Watch news ingestion, deduplication, editorial review, impact/horizon narratives, and corrections. Numerical scoring remains undefined until approved.
+9. Provision production PostgreSQL/PostGIS, TLS, secrets, hosting, backups, monitoring, and deployment target before claiming production deployment.
+
+## Repository change policy
+
+- Shared schemas, API code, docs, workflows, and national source registry: commit directly to `main`.
+- Each individual state's state-specific records/sources/resources/code: one dedicated state branch, then PR to `main`.
+- Never create shared-code feature branches unless the user changes this rule.
+- No secrets in repository. No unverified records promoted to verified.
+- No fabricated scores, coordinates, eligibility, access, or source coverage.
+
+## Audit trail
+
+Every session must append a timestamped event to `data/registry/source-ledger.json` recording:
+- event ID, actor/workflow, action, exact scope and source IDs;
+- source URLs and evidence/limitations;
+- records created/updated and duplicate decisions;
+- commit SHA, CI run IDs, tests and outcomes;
+- unresolved work and next queue items.
+
+The git commit history plus this ledger is the durable restart checkpoint. This document is a handoff aid, not a substitute for repository history or source evidence.
