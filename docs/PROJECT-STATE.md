@@ -105,6 +105,10 @@ The canonical entries are in `data/registry/source-ledger.json`; these are leads
 
 **Oregon STIF Formula Fund** — Oregon Department of Transportation public transportation grant; final application submission deadline January 14, 2027. Applicant qualification and STIF plan rules must be confirmed from ODOT guidance.
 
+**Delaware FY2028 Senior Center Grant-in-Aid** — senior-center and senior-center transportation rounds open January 4, 2027 and close March 12, 2027 at 3:00 p.m. Eastern. The general and veterans rounds closed December 4, 2026.
+
+**Delaware Site Readiness Fund** — rolling applications until funds are exhausted; may provide grants, loans, or other economic assistance to qualified businesses or local governments improving commercial/industrial sites.
+
 All deadlines and status must be refreshed from the official opportunity page before an applicant acts.
 
 ## Active research queues
