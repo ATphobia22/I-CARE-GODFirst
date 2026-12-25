@@ -1,0 +1,614 @@
+[
+  {
+    "geoid": "17001",
+    "state_fips": "17",
+    "county_fips": "001",
+    "name": "Adams County"
+  },
+  {
+    "geoid": "17003",
+    "state_fips": "17",
+    "county_fips": "003",
+    "name": "Alexander County"
+  },
+  {
+    "geoid": "17005",
+    "state_fips": "17",
+    "county_fips": "005",
+    "name": "Bond County"
+  },
+  {
+    "geoid": "17007",
+    "state_fips": "17",
+    "county_fips": "007",
+    "name": "Boone County"
+  },
+  {
+    "geoid": "17009",
+    "state_fips": "17",
+    "county_fips": "009",
+    "name": "Brown County"
+  },
+  {
+    "geoid": "17011",
+    "state_fips": "17",
+    "county_fips": "011",
+    "name": "Bureau County"
+  },
+  {
+    "geoid": "17013",
+    "state_fips": "17",
+    "county_fips": "013",
+    "name": "Calhoun County"
+  },
+  {
+    "geoid": "17015",
+    "state_fips": "17",
+    "county_fips": "015",
+    "name": "Carroll County"
+  },
+  {
+    "geoid": "17017",
+    "state_fips": "17",
+    "county_fips": "017",
+    "name": "Cass County"
+  },
+  {
+    "geoid": "17019",
+    "state_fips": "17",
+    "county_fips": "019",
+    "name": "Champaign County"
+  },
+  {
+    "geoid": "17021",
+    "state_fips": "17",
+    "county_fips": "021",
+    "name": "Christian County"
+  },
+  {
+    "geoid": "17023",
+    "state_fips": "17",
+    "county_fips": "023",
+    "name": "Clark County"
+  },
+  {
+    "geoid": "17025",
+    "state_fips": "17",
+    "county_fips": "025",
+    "name": "Clay County"
+  },
+  {
+    "geoid": "17027",
+    "state_fips": "17",
+    "county_fips": "027",
+    "name": "Clinton County"
+  },
+  {
+    "geoid": "17029",
+    "state_fips": "17",
+    "county_fips": "029",
+    "name": "Coles County"
+  },
+  {
+    "geoid": "17031",
+    "state_fips": "17",
+    "county_fips": "031",
+    "name": "Cook County"
+  },
+  {
+    "geoid": "17033",
+    "state_fips": "17",
+    "county_fips": "033",
+    "name": "Crawford County"
+  },
+  {
+    "geoid": "17035",
+    "state_fips": "17",
+    "county_fips": "035",
+    "name": "Cumberland County"
+  },
+  {
+    "geoid": "17037",
+    "state_fips": "17",
+    "county_fips": "037",
+    "name": "DeKalb County"
+  },
+  {
+    "geoid": "17039",
+    "state_fips": "17",
+    "county_fips": "039",
+    "name": "DeWitt County"
+  },
+  {
+    "geoid": "17041",
+    "state_fips": "17",
+    "county_fips": "041",
+    "name": "Douglas County"
+  },
+  {
+    "geoid": "17043",
+    "state_fips": "17",
+    "county_fips": "043",
+    "name": "DuPage County"
+  },
+  {
+    "geoid": "17045",
+    "state_fips": "17",
+    "county_fips": "045",
+    "name": "Edgar County"
+  },
+  {
+    "geoid": "17047",
+    "state_fips": "17",
+    "county_fips": "047",
+    "name": "Edwards County"
+  },
+  {
+    "geoid": "17049",
+    "state_fips": "17",
+    "county_fips": "049",
+    "name": "Effingham County"
+  },
+  {
+    "geoid": "17051",
+    "state_fips": "17",
+    "county_fips": "051",
+    "name": "Fayette County"
+  },
+  {
+    "geoid": "17053",
+    "state_fips": "17",
+    "county_fips": "053",
+    "name": "Ford County"
+  },
+  {
+    "geoid": "17055",
+    "state_fips": "17",
+    "county_fips": "055",
+    "name": "Franklin County"
+  },
+  {
+    "geoid": "17057",
+    "state_fips": "17",
+    "county_fips": "057",
+    "name": "Fulton County"
+  },
+  {
+    "geoid": "17059",
+    "state_fips": "17",
+    "county_fips": "059",
+    "name": "Gallatin County"
+  },
+  {
+    "geoid": "17061",
+    "state_fips": "17",
+    "county_fips": "061",
+    "name": "Greene County"
+  },
+  {
+    "geoid": "17063",
+    "state_fips": "17",
+    "county_fips": "063",
+    "name": "Grundy County"
+  },
+  {
+    "geoid": "17065",
+    "state_fips": "17",
+    "county_fips": "065",
+    "name": "Hamilton County"
+  },
+  {
+    "geoid": "17067",
+    "state_fips": "17",
+    "county_fips": "067",
+    "name": "Hancock County"
+  },
+  {
+    "geoid": "17069",
+    "state_fips": "17",
+    "county_fips": "069",
+    "name": "Hardin County"
+  },
+  {
+    "geoid": "17071",
+    "state_fips": "17",
+    "county_fips": "071",
+    "name": "Henderson County"
+  },
+  {
+    "geoid": "17073",
+    "state_fips": "17",
+    "county_fips": "073",
+    "name": "Henry County"
+  },
+  {
+    "geoid": "17075",
+    "state_fips": "17",
+    "county_fips": "075",
+    "name": "Iroquois County"
+  },
+  {
+    "geoid": "17077",
+    "state_fips": "17",
+    "county_fips": "077",
+    "name": "Jackson County"
+  },
+  {
+    "geoid": "17079",
+    "state_fips": "17",
+    "county_fips": "079",
+    "name": "Jasper County"
+  },
+  {
+    "geoid": "17081",
+    "state_fips": "17",
+    "county_fips": "081",
+    "name": "Jefferson County"
+  },
+  {
+    "geoid": "17083",
+    "state_fips": "17",
+    "county_fips": "083",
+    "name": "Jersey County"
+  },
+  {
+    "geoid": "17085",
+    "state_fips": "17",
+    "county_fips": "085",
+    "name": "Jo Daviess County"
+  },
+  {
+    "geoid": "17087",
+    "state_fips": "17",
+    "county_fips": "087",
+    "name": "Johnson County"
+  },
+  {
+    "geoid": "17089",
+    "state_fips": "17",
+    "county_fips": "089",
+    "name": "Kane County"
+  },
+  {
+    "geoid": "17091",
+    "state_fips": "17",
+    "county_fips": "091",
+    "name": "Kankakee County"
+  },
+  {
+    "geoid": "17093",
+    "state_fips": "17",
+    "county_fips": "093",
+    "name": "Kendall County"
+  },
+  {
+    "geoid": "17095",
+    "state_fips": "17",
+    "county_fips": "095",
+    "name": "Knox County"
+  },
+  {
+    "geoid": "17097",
+    "state_fips": "17",
+    "county_fips": "097",
+    "name": "Lake County"
+  },
+  {
+    "geoid": "17099",
+    "state_fips": "17",
+    "county_fips": "099",
+    "name": "LaSalle County"
+  },
+  {
+    "geoid": "17101",
+    "state_fips": "17",
+    "county_fips": "101",
+    "name": "Lawrence County"
+  },
+  {
+    "geoid": "17103",
+    "state_fips": "17",
+    "county_fips": "103",
+    "name": "Lee County"
+  },
+  {
+    "geoid": "17105",
+    "state_fips": "17",
+    "county_fips": "105",
+    "name": "Livingston County"
+  },
+  {
+    "geoid": "17107",
+    "state_fips": "17",
+    "county_fips": "107",
+    "name": "Logan County"
+  },
+  {
+    "geoid": "17109",
+    "state_fips": "17",
+    "county_fips": "109",
+    "name": "McDonough County"
+  },
+  {
+    "geoid": "17111",
+    "state_fips": "17",
+    "county_fips": "111",
+    "name": "McHenry County"
+  },
+  {
+    "geoid": "17113",
+    "state_fips": "17",
+    "county_fips": "113",
+    "name": "McLean County"
+  },
+  {
+    "geoid": "17115",
+    "state_fips": "17",
+    "county_fips": "115",
+    "name": "Macon County"
+  },
+  {
+    "geoid": "17117",
+    "state_fips": "17",
+    "county_fips": "117",
+    "name": "Macoupin County"
+  },
+  {
+    "geoid": "17119",
+    "state_fips": "17",
+    "county_fips": "119",
+    "name": "Madison County"
+  },
+  {
+    "geoid": "17121",
+    "state_fips": "17",
+    "county_fips": "121",
+    "name": "Marion County"
+  },
+  {
+    "geoid": "17123",
+    "state_fips": "17",
+    "county_fips": "123",
+    "name": "Marshall County"
+  },
+  {
+    "geoid": "17125",
+    "state_fips": "17",
+    "county_fips": "125",
+    "name": "Mason County"
+  },
+  {
+    "geoid": "17127",
+    "state_fips": "17",
+    "county_fips": "127",
+    "name": "Massac County"
+  },
+  {
+    "geoid": "17129",
+    "state_fips": "17",
+    "county_fips": "129",
+    "name": "Menard County"
+  },
+  {
+    "geoid": "17131",
+    "state_fips": "17",
+    "county_fips": "131",
+    "name": "Mercer County"
+  },
+  {
+    "geoid": "17133",
+    "state_fips": "17",
+    "county_fips": "133",
+    "name": "Monroe County"
+  },
+  {
+    "geoid": "17135",
+    "state_fips": "17",
+    "county_fips": "135",
+    "name": "Montgomery County"
+  },
+  {
+    "geoid": "17137",
+    "state_fips": "17",
+    "county_fips": "137",
+    "name": "Morgan County"
+  },
+  {
+    "geoid": "17139",
+    "state_fips": "17",
+    "county_fips": "139",
+    "name": "Moultrie County"
+  },
+  {
+    "geoid": "17141",
+    "state_fips": "17",
+    "county_fips": "141",
+    "name": "Ogle County"
+  },
+  {
+    "geoid": "17143",
+    "state_fips": "17",
+    "county_fips": "143",
+    "name": "Peoria County"
+  },
+  {
+    "geoid": "17145",
+    "state_fips": "17",
+    "county_fips": "145",
+    "name": "Perry County"
+  },
+  {
+    "geoid": "17147",
+    "state_fips": "17",
+    "county_fips": "147",
+    "name": "Piatt County"
+  },
+  {
+    "geoid": "17149",
+    "state_fips": "17",
+    "county_fips": "149",
+    "name": "Pike County"
+  },
+  {
+    "geoid": "17151",
+    "state_fips": "17",
+    "county_fips": "151",
+    "name": "Pope County"
+  },
+  {
+    "geoid": "17153",
+    "state_fips": "17",
+    "county_fips": "153",
+    "name": "Pulaski County"
+  },
+  {
+    "geoid": "17155",
+    "state_fips": "17",
+    "county_fips": "155",
+    "name": "Putnam County"
+  },
+  {
+    "geoid": "17157",
+    "state_fips": "17",
+    "county_fips": "157",
+    "name": "Randolph County"
+  },
+  {
+    "geoid": "17159",
+    "state_fips": "17",
+    "county_fips": "159",
+    "name": "Richland County"
+  },
+  {
+    "geoid": "17161",
+    "state_fips": "17",
+    "county_fips": "161",
+    "name": "Rock Island County"
+  },
+  {
+    "geoid": "17163",
+    "state_fips": "17",
+    "county_fips": "163",
+    "name": "St. Clair County"
+  },
+  {
+    "geoid": "17165",
+    "state_fips": "17",
+    "county_fips": "165",
+    "name": "Saline County"
+  },
+  {
+    "geoid": "17167",
+    "state_fips": "17",
+    "county_fips": "167",
+    "name": "Sangamon County"
+  },
+  {
+    "geoid": "17169",
+    "state_fips": "17",
+    "county_fips": "169",
+    "name": "Schuyler County"
+  },
+  {
+    "geoid": "17171",
+    "state_fips": "17",
+    "county_fips": "171",
+    "name": "Scott County"
+  },
+  {
+    "geoid": "17173",
+    "state_fips": "17",
+    "county_fips": "173",
+    "name": "Shelby County"
+  },
+  {
+    "geoid": "17175",
+    "state_fips": "17",
+    "county_fips": "175",
+    "name": "Stark County"
+  },
+  {
+    "geoid": "17177",
+    "state_fips": "17",
+    "county_fips": "177",
+    "name": "Stephenson County"
+  },
+  {
+    "geoid": "17179",
+    "state_fips": "17",
+    "county_fips": "179",
+    "name": "Tazewell County"
+  },
+  {
+    "geoid": "17181",
+    "state_fips": "17",
+    "county_fips": "181",
+    "name": "Union County"
+  },
+  {
+    "geoid": "17183",
+    "state_fips": "17",
+    "county_fips": "183",
+    "name": "Vermilion County"
+  },
+  {
+    "geoid": "17185",
+    "state_fips": "17",
+    "county_fips": "185",
+    "name": "Wabash County"
+  },
+  {
+    "geoid": "17187",
+    "state_fips": "17",
+    "county_fips": "187",
+    "name": "Warren County"
+  },
+  {
+    "geoid": "17189",
+    "state_fips": "17",
+    "county_fips": "189",
+    "name": "Washington County"
+  },
+  {
+    "geoid": "17191",
+    "state_fips": "17",
+    "county_fips": "191",
+    "name": "Wayne County"
+  },
+  {
+    "geoid": "17193",
+    "state_fips": "17",
+    "county_fips": "193",
+    "name": "White County"
+  },
+  {
+    "geoid": "17195",
+    "state_fips": "17",
+    "county_fips": "195",
+    "name": "Whiteside County"
+  },
+  {
+    "geoid": "17197",
+    "state_fips": "17",
+    "county_fips": "197",
+    "name": "Will County"
+  },
+  {
+    "geoid": "17199",
+    "state_fips": "17",
+    "county_fips": "199",
+    "name": "Williamson County"
+  },
+  {
+    "geoid": "17201",
+    "state_fips": "17",
+    "county_fips": "201",
+    "name": "Winnebago County"
+  },
+  {
+    "geoid": "17203",
+    "state_fips": "17",
+    "county_fips": "203",
+    "name": "Woodford County"
+  }
+]
