@@ -822,8 +822,16 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT research workflow",
       "action": "corrected_michigan_funding_domain_and_registered_sparc_opportunity",
-      "commit": "dd625a3e8ef32e4be746aa97c94e26c40e86e491",
+      "commit": "c1cb47e7181cdf82b2a87258cd8a490a543d05fa",
       "summary": "Separated Michigan Lighthouse Assistance Program from iCARE Lighthouse Test funding: MLAP is a physical historic-lighthouse preservation program and now sits in separate_domain_source_ids. Added the official Michigan MI Funding Hub resource and SPARC 2027 RFP. SPARC is an open opportunity for eligible Michigan nonprofits with a published January 7, 2027 3:00 p.m. EST deadline and up to $4 million available."
+    },
+    {
+      "event_id": "audit.2026-12-25.022",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "updated_restart_checkpoint_for_MI_SPArC",
+      "commit": "bbc75bc1c6feef5c1e7c68167b8655c206b3bcf3",
+      "summary": "Updated project save state to 39 canonical source records, 17 states with at least one registered grant/funding source, and five dated opportunity snapshots. Added the Michigan SPARC 2027 deadline and applicant scope. The Michigan physical lighthouse preservation grant remains explicitly separate from iCARE business Lighthouse Test funding."
     }
   ],
   "entity_discoveries": [
