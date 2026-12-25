@@ -1,0 +1,500 @@
+[
+  {
+    "geoid": "26001",
+    "state_fips": "26",
+    "county_fips": "001",
+    "name": "Alcona County"
+  },
+  {
+    "geoid": "26003",
+    "state_fips": "26",
+    "county_fips": "003",
+    "name": "Alger County"
+  },
+  {
+    "geoid": "26005",
+    "state_fips": "26",
+    "county_fips": "005",
+    "name": "Allegan County"
+  },
+  {
+    "geoid": "26007",
+    "state_fips": "26",
+    "county_fips": "007",
+    "name": "Alpena County"
+  },
+  {
+    "geoid": "26009",
+    "state_fips": "26",
+    "county_fips": "009",
+    "name": "Antrim County"
+  },
+  {
+    "geoid": "26011",
+    "state_fips": "26",
+    "county_fips": "011",
+    "name": "Arenac County"
+  },
+  {
+    "geoid": "26013",
+    "state_fips": "26",
+    "county_fips": "013",
+    "name": "Baraga County"
+  },
+  {
+    "geoid": "26015",
+    "state_fips": "26",
+    "county_fips": "015",
+    "name": "Barry County"
+  },
+  {
+    "geoid": "26017",
+    "state_fips": "26",
+    "county_fips": "017",
+    "name": "Bay County"
+  },
+  {
+    "geoid": "26019",
+    "state_fips": "26",
+    "county_fips": "019",
+    "name": "Benzie County"
+  },
+  {
+    "geoid": "26021",
+    "state_fips": "26",
+    "county_fips": "021",
+    "name": "Berrien County"
+  },
+  {
+    "geoid": "26023",
+    "state_fips": "26",
+    "county_fips": "023",
+    "name": "Branch County"
+  },
+  {
+    "geoid": "26025",
+    "state_fips": "26",
+    "county_fips": "025",
+    "name": "Calhoun County"
+  },
+  {
+    "geoid": "26027",
+    "state_fips": "26",
+    "county_fips": "027",
+    "name": "Cass County"
+  },
+  {
+    "geoid": "26029",
+    "state_fips": "26",
+    "county_fips": "029",
+    "name": "Charlevoix County"
+  },
+  {
+    "geoid": "26031",
+    "state_fips": "26",
+    "county_fips": "031",
+    "name": "Cheboygan County"
+  },
+  {
+    "geoid": "26033",
+    "state_fips": "26",
+    "county_fips": "033",
+    "name": "Chippewa County"
+  },
+  {
+    "geoid": "26035",
+    "state_fips": "26",
+    "county_fips": "035",
+    "name": "Clare County"
+  },
+  {
+    "geoid": "26037",
+    "state_fips": "26",
+    "county_fips": "037",
+    "name": "Clinton County"
+  },
+  {
+    "geoid": "26039",
+    "state_fips": "26",
+    "county_fips": "039",
+    "name": "Crawford County"
+  },
+  {
+    "geoid": "26041",
+    "state_fips": "26",
+    "county_fips": "041",
+    "name": "Delta County"
+  },
+  {
+    "geoid": "26043",
+    "state_fips": "26",
+    "county_fips": "043",
+    "name": "Dickinson County"
+  },
+  {
+    "geoid": "26045",
+    "state_fips": "26",
+    "county_fips": "045",
+    "name": "Eaton County"
+  },
+  {
+    "geoid": "26047",
+    "state_fips": "26",
+    "county_fips": "047",
+    "name": "Emmet County"
+  },
+  {
+    "geoid": "26049",
+    "state_fips": "26",
+    "county_fips": "049",
+    "name": "Genesee County"
+  },
+  {
+    "geoid": "26051",
+    "state_fips": "26",
+    "county_fips": "051",
+    "name": "Gladwin County"
+  },
+  {
+    "geoid": "26053",
+    "state_fips": "26",
+    "county_fips": "053",
+    "name": "Gogebic County"
+  },
+  {
+    "geoid": "26055",
+    "state_fips": "26",
+    "county_fips": "055",
+    "name": "Grand Traverse County"
+  },
+  {
+    "geoid": "26057",
+    "state_fips": "26",
+    "county_fips": "057",
+    "name": "Gratiot County"
+  },
+  {
+    "geoid": "26059",
+    "state_fips": "26",
+    "county_fips": "059",
+    "name": "Hillsdale County"
+  },
+  {
+    "geoid": "26061",
+    "state_fips": "26",
+    "county_fips": "061",
+    "name": "Houghton County"
+  },
+  {
+    "geoid": "26063",
+    "state_fips": "26",
+    "county_fips": "063",
+    "name": "Huron County"
+  },
+  {
+    "geoid": "26065",
+    "state_fips": "26",
+    "county_fips": "065",
+    "name": "Ingham County"
+  },
+  {
+    "geoid": "26067",
+    "state_fips": "26",
+    "county_fips": "067",
+    "name": "Ionia County"
+  },
+  {
+    "geoid": "26069",
+    "state_fips": "26",
+    "county_fips": "069",
+    "name": "Iosco County"
+  },
+  {
+    "geoid": "26071",
+    "state_fips": "26",
+    "county_fips": "071",
+    "name": "Iron County"
+  },
+  {
+    "geoid": "26073",
+    "state_fips": "26",
+    "county_fips": "073",
+    "name": "Isabella County"
+  },
+  {
+    "geoid": "26075",
+    "state_fips": "26",
+    "county_fips": "075",
+    "name": "Jackson County"
+  },
+  {
+    "geoid": "26077",
+    "state_fips": "26",
+    "county_fips": "077",
+    "name": "Kalamazoo County"
+  },
+  {
+    "geoid": "26079",
+    "state_fips": "26",
+    "county_fips": "079",
+    "name": "Kalkaska County"
+  },
+  {
+    "geoid": "26081",
+    "state_fips": "26",
+    "county_fips": "081",
+    "name": "Kent County"
+  },
+  {
+    "geoid": "26083",
+    "state_fips": "26",
+    "county_fips": "083",
+    "name": "Keweenaw County"
+  },
+  {
+    "geoid": "26085",
+    "state_fips": "26",
+    "county_fips": "085",
+    "name": "Lake County"
+  },
+  {
+    "geoid": "26087",
+    "state_fips": "26",
+    "county_fips": "087",
+    "name": "Lapeer County"
+  },
+  {
+    "geoid": "26089",
+    "state_fips": "26",
+    "county_fips": "089",
+    "name": "Leelanau County"
+  },
+  {
+    "geoid": "26091",
+    "state_fips": "26",
+    "county_fips": "091",
+    "name": "Lenawee County"
+  },
+  {
+    "geoid": "26093",
+    "state_fips": "26",
+    "county_fips": "093",
+    "name": "Livingston County"
+  },
+  {
+    "geoid": "26095",
+    "state_fips": "26",
+    "county_fips": "095",
+    "name": "Luce County"
+  },
+  {
+    "geoid": "26097",
+    "state_fips": "26",
+    "county_fips": "097",
+    "name": "Mackinac County"
+  },
+  {
+    "geoid": "26099",
+    "state_fips": "26",
+    "county_fips": "099",
+    "name": "Macomb County"
+  },
+  {
+    "geoid": "26101",
+    "state_fips": "26",
+    "county_fips": "101",
+    "name": "Manistee County"
+  },
+  {
+    "geoid": "26103",
+    "state_fips": "26",
+    "county_fips": "103",
+    "name": "Marquette County"
+  },
+  {
+    "geoid": "26105",
+    "state_fips": "26",
+    "county_fips": "105",
+    "name": "Mason County"
+  },
+  {
+    "geoid": "26107",
+    "state_fips": "26",
+    "county_fips": "107",
+    "name": "Mecosta County"
+  },
+  {
+    "geoid": "26109",
+    "state_fips": "26",
+    "county_fips": "109",
+    "name": "Menominee County"
+  },
+  {
+    "geoid": "26111",
+    "state_fips": "26",
+    "county_fips": "111",
+    "name": "Midland County"
+  },
+  {
+    "geoid": "26113",
+    "state_fips": "26",
+    "county_fips": "113",
+    "name": "Missaukee County"
+  },
+  {
+    "geoid": "26115",
+    "state_fips": "26",
+    "county_fips": "115",
+    "name": "Monroe County"
+  },
+  {
+    "geoid": "26117",
+    "state_fips": "26",
+    "county_fips": "117",
+    "name": "Montcalm County"
+  },
+  {
+    "geoid": "26119",
+    "state_fips": "26",
+    "county_fips": "119",
+    "name": "Montmorency County"
+  },
+  {
+    "geoid": "26121",
+    "state_fips": "26",
+    "county_fips": "121",
+    "name": "Muskegon County"
+  },
+  {
+    "geoid": "26123",
+    "state_fips": "26",
+    "county_fips": "123",
+    "name": "Newaygo County"
+  },
+  {
+    "geoid": "26125",
+    "state_fips": "26",
+    "county_fips": "125",
+    "name": "Oakland County"
+  },
+  {
+    "geoid": "26127",
+    "state_fips": "26",
+    "county_fips": "127",
+    "name": "Oceana County"
+  },
+  {
+    "geoid": "26129",
+    "state_fips": "26",
+    "county_fips": "129",
+    "name": "Ogemaw County"
+  },
+  {
+    "geoid": "26131",
+    "state_fips": "26",
+    "county_fips": "131",
+    "name": "Ontonagon County"
+  },
+  {
+    "geoid": "26133",
+    "state_fips": "26",
+    "county_fips": "133",
+    "name": "Osceola County"
+  },
+  {
+    "geoid": "26135",
+    "state_fips": "26",
+    "county_fips": "135",
+    "name": "Oscoda County"
+  },
+  {
+    "geoid": "26137",
+    "state_fips": "26",
+    "county_fips": "137",
+    "name": "Otsego County"
+  },
+  {
+    "geoid": "26139",
+    "state_fips": "26",
+    "county_fips": "139",
+    "name": "Ottawa County"
+  },
+  {
+    "geoid": "26141",
+    "state_fips": "26",
+    "county_fips": "141",
+    "name": "Presque Isle County"
+  },
+  {
+    "geoid": "26143",
+    "state_fips": "26",
+    "county_fips": "143",
+    "name": "Roscommon County"
+  },
+  {
+    "geoid": "26145",
+    "state_fips": "26",
+    "county_fips": "145",
+    "name": "Saginaw County"
+  },
+  {
+    "geoid": "26147",
+    "state_fips": "26",
+    "county_fips": "147",
+    "name": "St. Clair County"
+  },
+  {
+    "geoid": "26149",
+    "state_fips": "26",
+    "county_fips": "149",
+    "name": "St. Joseph County"
+  },
+  {
+    "geoid": "26151",
+    "state_fips": "26",
+    "county_fips": "151",
+    "name": "Sanilac County"
+  },
+  {
+    "geoid": "26153",
+    "state_fips": "26",
+    "county_fips": "153",
+    "name": "Schoolcraft County"
+  },
+  {
+    "geoid": "26155",
+    "state_fips": "26",
+    "county_fips": "155",
+    "name": "Shiawassee County"
+  },
+  {
+    "geoid": "26157",
+    "state_fips": "26",
+    "county_fips": "157",
+    "name": "Tuscola County"
+  },
+  {
+    "geoid": "26159",
+    "state_fips": "26",
+    "county_fips": "159",
+    "name": "Van Buren County"
+  },
+  {
+    "geoid": "26161",
+    "state_fips": "26",
+    "county_fips": "161",
+    "name": "Washtenaw County"
+  },
+  {
+    "geoid": "26163",
+    "state_fips": "26",
+    "county_fips": "163",
+    "name": "Wayne County"
+  },
+  {
+    "geoid": "26165",
+    "state_fips": "26",
+    "county_fips": "165",
+    "name": "Wexford County"
+  }
+]

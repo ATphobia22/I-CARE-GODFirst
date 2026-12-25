@@ -1,0 +1,11 @@
+{
+  "state_code": "MI",
+  "state_fips": "26",
+  "name": "Michigan",
+  "vintage": "BAS27",
+  "as_of": "2026-11-30",
+  "county_count": 83,
+  "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_mi.html",
+  "data_status": "official_geographic_reference_snapshot",
+  "scope": "County names and five-digit Census GEOIDs only. No facilities, service availability, funding eligibility, or service gaps are inferred."
+}
