@@ -1983,8 +1983,16 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT research workflow",
       "action": "added_AR_HI_NE_state_grant_sources_and_nebraska_opportunities",
-      "commit": "399a8d83fabfc5b7eda7cbf34da58acd2b6138b7",
+      "commit": "362889105507bd33b29ab251072c7430fbff46ac",
       "summary": "Added Arkansas Commerce Community Assistance and ADE education grant sources; Hawaii DHHL, Office of Homeland Security, Office of Community Services, and HANDS procurement/notice sources; Nebraska DED program directory, Crime Commission grant announcements, SBIR/STTR, and NDOT grant portal. Added Nebraska FY2028 Byrne SCIP and Byrne JAG deadlines December 30, 2026 and Nebraska SBIR/STTR FY2027 through June 30, 2027. Arkansas FY2027 Community Assistance Grant cycle is explicitly recorded as closed (August 15, 2026); Hawaii FY2027 DHHL cycles are closed."
+    },
+    {
+      "event_id": "audit.2026-12-25.038",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "updated_restart_checkpoint_for_40_state_grant_source_coverage",
+      "commit": "27d58938f4b8be132423fe3ef2493e04e042ccb4",
+      "summary": "Updated durable checkpoint to 105 canonical source records, 40 states with state-specific funding sources, and 27 dated opportunity snapshots. Arkansas, Hawaii, and Nebraska are now registered; 10 states remain queued."
     }
   ],
   "entity_discoveries": [
