@@ -1,0 +1,107 @@
+[
+  {
+    "name": "U.S. Census Bureau TIGERweb — Vermont counties",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_vt.html",
+    "purpose": "Official BAS27 names and GEOIDs for all 14 Vermont counties.",
+    "source_type": "federal_primary",
+    "as_of": "2026-11-30"
+  },
+  {
+    "name": "Vermont Community Development Program — Funding",
+    "url": "https://accd.vermont.gov/community-development/funding-incentives/vcdp",
+    "purpose": "Official Vermont CDBG program for eligible municipal housing, economic development, public facilities, public services, and accessibility projects. Applicant types and program-year dates apply.",
+    "source_type": "state_administered_federal_grant",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Vermont Emergency Management — Funding Opportunities",
+    "url": "https://vem.vermont.gov/funding",
+    "purpose": "Official state page for Emergency Management Performance Grants, Hazard Mitigation Assistance, and Public Assistance. Subscribe for opportunity updates and verify current cycle status.",
+    "source_type": "state_grant_directory",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Vermont Emergency Management — Hazard Mitigation Funding",
+    "url": "https://vem.vermont.gov/funding/mitigation",
+    "purpose": "Official state-administered FEMA hazard mitigation program guidance, project types, cost-share notes, and current funding-cycle status.",
+    "source_type": "state_administered_federal_grant",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Vermont 2-1-1",
+    "url": "https://vermont211.org/",
+    "purpose": "Free, confidential community, health, and human-service information and referral for Vermonters.",
+    "source_type": "statewide_resource_directory",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Vermont 2-1-1 searchable directory",
+    "url": "https://search.vermont211.org/",
+    "purpose": "Searchable community service directory for food, housing, health care, crisis support, and other local resources; verify each listing before referral.",
+    "source_type": "statewide_provider_directory",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Vermont Agency of Human Services — Help and Resources",
+    "url": "https://humanservices.vermont.gov/help-and-resources",
+    "purpose": "Official state directory of community agencies, partners, and 211 access for human services.",
+    "source_type": "state_government_resource_directory",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Vermont Department of Forests, Parks and Recreation — Land and Water Conservation Fund",
+    "url": "https://fpr.vermont.gov/land-and-water-conservation-fund",
+    "purpose": "Official state administration of federal recreation grants for eligible public outdoor recreation and conservation projects; confirm 2027 round dates, match, and applicant eligibility.",
+    "source_type": "state_administered_federal_grant",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Vermont Department of Public Service — Grant Management System",
+    "url": "https://publicservice.vermont.gov/about-us/grant-management-system",
+    "purpose": "Official grant management and program application information for relevant Vermont public-service programs; eligibility varies by program.",
+    "source_type": "state_grant_management_resource",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Vermont Agency of Commerce and Community Development — Funding and Incentives",
+    "url": "https://accd.vermont.gov/tourism/funding-and-incentives",
+    "purpose": "Official funding and incentive discovery for Vermont businesses, communities, and tourism-related development; confirm program ownership and active status.",
+    "source_type": "state_funding_directory",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Vermont Disaster Recovery — Community Support",
+    "url": "https://disasterrecovery.vermont.gov/communities",
+    "purpose": "Official municipal disaster recovery guidance, infrastructure repair, public assistance, mitigation, and links to state and federal funding resources.",
+    "source_type": "state_disaster_recovery_resource",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "Grants.gov",
+    "url": "https://www.grants.gov/",
+    "purpose": "Official federal grant opportunity discovery; verify full notice and applicant rules.",
+    "source_type": "federal_primary",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "FEMA OpenFEMA",
+    "url": "https://www.fema.gov/about/openfema",
+    "purpose": "Federal disaster declarations and public assistance program data; not proof of local provider coverage.",
+    "source_type": "federal_data_resource",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "USDA Rural Development — Community Facilities",
+    "url": "https://www.rd.usda.gov/programs-services/community-facilities",
+    "purpose": "Federal rural community-facility loans and grants subject to program and geographic eligibility.",
+    "source_type": "federal_financing_program",
+    "as_of": "2026-12-25"
+  },
+  {
+    "name": "988 Suicide & Crisis Lifeline",
+    "url": "https://988lifeline.org/",
+    "purpose": "National 24/7 crisis support by call, text, or chat.",
+    "source_type": "national_resource",
+    "as_of": "2026-12-25"
+  }
+]
