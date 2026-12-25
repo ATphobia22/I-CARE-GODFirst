@@ -1,0 +1,495 @@
+{
+  "schema_version": "1.0.0",
+  "framework_id": "icare-godfirst-positive-community-impact",
+  "title": "iCARE GodFirst Positive Community Impact Operating Framework",
+  "version": "1.0.0",
+  "effective_date": "2026-12-25",
+  "purpose": "Treat every community organization, business, church, nonprofit, public agency, school, and resource partner with the disciplined stewardship, operational excellence, evidence standards, and continuous improvement expected of a Fortune 500 enterprise—while measuring whether its public offer and actions increase love, mercy, grace, dignity, hope, and practical well-being in the surrounding community.",
+  "mission": "Make God's love visible through practical service; map where needs are met, where help is available, where outcomes are improving, and where a community can respond with more positive support.",
+  "guiding_principles": [
+    {
+      "id": "love",
+      "name": "Love",
+      "meaning": "Love God and love your neighbor; recognize each person's dignity and respond to real needs with compassion.",
+      "operational_behaviors": [
+        "Treat people with respect and without humiliation.",
+        "Make help discoverable, understandable, and accessible.",
+        "Prioritize service that strengthens families, neighbors, and community trust."
+      ],
+      "scripture_references": [
+        "Matthew 22:37-40",
+        "John 13:34-35",
+        "1 Corinthians 13:4-7"
+      ]
+    },
+    {
+      "id": "grace",
+      "name": "Grace",
+      "meaning": "Offer room for growth, restoration, learning, and a new beginning; do not reduce a person to a mistake or a single season.",
+      "operational_behaviors": [
+        "Use restorative language and fair correction pathways.",
+        "Recognize second-chance employment, recovery support, mentoring, and re-entry pathways.",
+        "Separate a documented organizational practice from assumptions about an individual."
+      ],
+      "scripture_references": [
+        "Ephesians 2:8-10",
+        "Titus 2:11-12"
+      ]
+    },
+    {
+      "id": "mercy",
+      "name": "Mercy",
+      "meaning": "Respond to suffering with practical compassion, protection, and help.",
+      "operational_behaviors": [
+        "Prioritize urgent safety, food, shelter, health access, and family stability.",
+        "Make referrals with consent and verify whether a receiving service can help.",
+        "Protect privacy and avoid exposing vulnerable people."
+      ],
+      "scripture_references": [
+        "Micah 6:8",
+        "Luke 10:25-37",
+        "Matthew 5:7"
+      ]
+    },
+    {
+      "id": "forgiveness",
+      "name": "Forgiveness and reconciliation",
+      "meaning": "A mistake is not a person's whole story; pursue repair, accountability, safety, and reconciliation where appropriate.",
+      "operational_behaviors": [
+        "Do not excuse abuse, fraud, exploitation, or ongoing danger.",
+        "Distinguish forgiveness from removing safeguards or legal accountability.",
+        "Provide correction and appeal paths for assessed organizations."
+      ],
+      "scripture_references": [
+        "Colossians 3:13",
+        "Romans 12:18"
+      ]
+    },
+    {
+      "id": "faith_and_stewardship",
+      "name": "Faith, stewardship, and generosity",
+      "meaning": "Use time, resources, influence, and opportunities responsibly; cultivate generosity and faithful service.",
+      "operational_behaviors": [
+        "Track resources and outcomes transparently.",
+        "Prefer sustainable help over publicity without service.",
+        "Report limitations, conflicts, and funding restrictions honestly."
+      ],
+      "scripture_references": [
+        "Matthew 6:6",
+        "2 Corinthians 9:6-8",
+        "Galatians 6:7-10"
+      ]
+    },
+    {
+      "id": "truth_and_justice",
+      "name": "Truth, holiness, and justice",
+      "meaning": "Be truthful, fair, accountable, and careful with claims; protect people from preventable harm.",
+      "operational_behaviors": [
+        "Publish source provenance, assessment dates, and uncertainty.",
+        "Apply consistent criteria and independent review.",
+        "Correct errors publicly and preserve prior versions."
+      ],
+      "scripture_references": [
+        "Micah 6:8",
+        "Proverbs 12:22",
+        "Ephesians 4:25"
+      ]
+    },
+    {
+      "id": "humility_and_unity",
+      "name": "Humility, unity, and peace",
+      "meaning": "Listen before judging, seek understanding, and work with people across organizations and communities.",
+      "operational_behaviors": [
+        "Invite community voice and partner feedback.",
+        "Resolve conflict constructively and speak with care.",
+        "Do not require religious agreement to access public resource information."
+      ],
+      "scripture_references": [
+        "James 1:19",
+        "Romans 12:18",
+        "Philippians 2:3-4"
+      ]
+    }
+  ],
+  "enterprise_operating_model": {
+    "posture": "Every organization is treated as a serious operating entity: maintain a canonical profile, ownership and jurisdiction provenance where public and appropriate, service catalog, eligibility, capacity, hours, accessibility, contacts, source evidence, verification lifecycle, outcome measures, risk controls, and improvement history.",
+    "operating_cycles": [
+      "Discover and register",
+      "Resolve identity and deduplicate",
+      "Verify source and operating details",
+      "Assess public offer and community impact",
+      "Map service coverage and unmet needs",
+      "Connect residents and referral partners",
+      "Measure outcomes and unintended harms",
+      "Review, correct, improve, and renew"
+    ],
+    "controls": [
+      "Role-based access and least privilege",
+      "Tenant separation for participating organizations",
+      "Evidence and reviewer audit trails",
+      "Versioned scorecards and correction/appeal history",
+      "Privacy-by-design and data minimization",
+      "Conflict-of-interest disclosure",
+      "Source freshness and re-verification schedules",
+      "Accessible public information and plain language"
+    ]
+  },
+  "five_dimensions": [
+    {
+      "id": "financial",
+      "name": "Financial",
+      "question": "Does the public offer strengthen financial stability, affordability, fair opportunity, and responsible stewardship—or create avoidable financial strain?",
+      "positive_signals": [
+        "Affordable essentials and transparent pricing",
+        "Fair wages and quality employment",
+        "Benefits, financial coaching, and asset-building support",
+        "Responsible lending and clear terms",
+        "Local procurement and community reinvestment"
+      ],
+      "harm_signals": [
+        "Predatory or opaque fees",
+        "Exploitative financial terms",
+        "Practices that foreseeably deepen financial distress"
+      ],
+      "measures": [
+        "Price and eligibility transparency",
+        "Living-wage and benefits evidence where available",
+        "Household cost savings or verified financial outcomes",
+        "Complaints and substantiated harm evidence"
+      ]
+    },
+    {
+      "id": "psychological_emotional",
+      "name": "Psychological / Emotional",
+      "question": "Does the public offer increase dignity, belonging, safety, trust, hope, and social connection?",
+      "positive_signals": [
+        "Welcoming and respectful service",
+        "Peer support, mentoring, and family connection",
+        "Trauma-informed and non-stigmatizing practices",
+        "Safe recreation and meaningful community gathering"
+      ],
+      "harm_signals": [
+        "Humiliation, coercion, intimidation, or discriminatory exclusion",
+        "Manipulative practices that exploit distress",
+        "Unmitigated safety risks"
+      ],
+      "measures": [
+        "Participant-reported belonging and respect",
+        "Access to supportive relationships",
+        "Complaint resolution and safeguarding evidence",
+        "Voluntary feedback collected ethically"
+      ]
+    },
+    {
+      "id": "physical",
+      "name": "Physical",
+      "question": "Does the public offer improve safety, health access, nutrition, housing, mobility, and physical well-being?",
+      "positive_signals": [
+        "Food, shelter, safe water, and healthcare access",
+        "Prevention, accessibility, and safe environments",
+        "Transportation and emergency readiness"
+      ],
+      "harm_signals": [
+        "Unsafe conditions or preventable exposure",
+        "Misleading health claims",
+        "Barriers that exclude people with disabilities"
+      ],
+      "measures": [
+        "Service availability and capacity",
+        "Accessibility and safety checks",
+        "Verified referrals completed",
+        "Public-health outcomes only when valid and properly sourced"
+      ]
+    },
+    {
+      "id": "vocational",
+      "name": "Vocational",
+      "question": "Does the public offer create dignified work, skills, education, purpose, and pathways to economic participation?",
+      "positive_signals": [
+        "Fair employment and second-chance hiring",
+        "Apprenticeships, credentials, and mentoring",
+        "Career advancement and stable work"
+      ],
+      "harm_signals": [
+        "Exploitative labor practices",
+        "Unsafe work or deceptive training promises",
+        "Unfair barriers to re-entry or advancement"
+      ],
+      "measures": [
+        "Quality jobs and retention",
+        "Credentials and skills gained",
+        "Wage progression where responsibly available",
+        "Second-chance and re-entry pathways"
+      ]
+    },
+    {
+      "id": "spiritual",
+      "name": "Spiritual",
+      "question": "Does the public offer support meaning, hope, service, faith practice, moral growth, and connection without coercion?",
+      "positive_signals": [
+        "Voluntary worship, prayer, pastoral care, and spiritual companionship",
+        "Service, generosity, forgiveness, and reconciliation",
+        "Meaningful community connection and ethical leadership"
+      ],
+      "harm_signals": [
+        "Religious coercion or conditional access to essential aid",
+        "Spiritual abuse, manipulation, or exploitation",
+        "Disrespect for conscience or religious freedom"
+      ],
+      "measures": [
+        "Voluntary participant feedback",
+        "Availability of pastoral or spiritual support when requested",
+        "Documented service and community-building practices"
+      ]
+    }
+  ],
+  "lighthouse_test": {
+    "meaning": "Would this organization, simply by being present and offering what it offers, lift the people around it?",
+    "assessment_unit": "The organization's public offer, operating practices, and evidenced community effects—not the private character, worth, faith, or motives of its owners, employees, customers, or clients.",
+    "dimensions": [
+      "financial",
+      "psychological_emotional",
+      "physical",
+      "vocational",
+      "spiritual"
+    ],
+    "separate_outputs": [
+      "five_dimension_scores",
+      "lighthouse_score",
+      "net_verdict",
+      "evidence_confidence",
+      "assessment_date",
+      "review_status"
+    ],
+    "scoring_policy": "Preserve the original November 2026 historical scores as supplied. For new scores, publish a rubric, weighting, evidence requirements, reviewer calibration, and appeal process before scoring. Do not invent or backfill missing scores. Mark unknown dimensions as unknown, not zero.",
+    "verdict_policy": "A verdict is a transparent editorial synthesis of the public offer and available evidence. It is not a consumer rating, clinical diagnosis, legal determination, or claim about every interaction.",
+    "positive_first_rule": "For every concern or negative assessment, identify constructive alternatives, improvement opportunities, restorative actions, and nearby positive resources when verified options exist.",
+    "safeguards": [
+      "No shaming, harassment, doxxing, or personal targeting.",
+      "No unsupported allegations or causal claims.",
+      "Disclose evidence gaps and assessment confidence.",
+      "Allow a right of reply, correction, and independent appeal.",
+      "Reassess when the public offer, ownership, operating practices, or evidence materially changes."
+    ]
+  },
+  "love_grace_mercy_registry": {
+    "categories": [
+      {
+        "id": "love",
+        "name": "Love",
+        "examples": [
+          "food banks and pantries",
+          "groceries and affordable essentials",
+          "childcare and family support",
+          "education and tutoring",
+          "community gathering and recreation"
+        ]
+      },
+      {
+        "id": "grace",
+        "name": "Grace",
+        "examples": [
+          "second-chance employers",
+          "recovery and re-entry support",
+          "mentoring and coaching",
+          "open-door churches and faith communities",
+          "workforce development and apprenticeships"
+        ]
+      },
+      {
+        "id": "mercy",
+        "name": "Mercy",
+        "examples": [
+          "shelters and housing support",
+          "benevolence and emergency assistance",
+          "clinics and behavioral-health access",
+          "domestic-violence and crisis support",
+          "disaster relief and accessible transportation"
+        ]
+      }
+    ],
+    "entity_types": [
+      "business",
+      "nonprofit",
+      "church_or_faith_community",
+      "public_agency",
+      "school_or_library",
+      "healthcare_provider",
+      "community_program",
+      "mutual_aid_group",
+      "volunteer_network",
+      "other_resource"
+    ],
+    "record_states": [
+      "discovered",
+      "candidate",
+      "contacted",
+      "evidence_pending",
+      "independently_verified",
+      "temporarily_unavailable",
+      "closed",
+      "disputed",
+      "archived"
+    ],
+    "verification_rule": "An official directory listing is discovery evidence only. Verification requires current record-level evidence of identity, location, public offer, access conditions, and operating status. Public facilities are opt-in where applicable.",
+    "needs_met_states": [
+      "need_identified",
+      "resource_discovered",
+      "eligibility_confirmed",
+      "referral_offered",
+      "referral_accepted_with_consent",
+      "service_connected",
+      "need_partially_met",
+      "need_met_confirmed",
+      "follow_up_due",
+      "unable_to_connect",
+      "outcome_unknown"
+    ],
+    "measurement_rule": "Count needs as met only when a valid, consented, privacy-protecting outcome confirmation exists. A map pin, referral, open door, grant award, or directory listing alone does not prove that a person's need was met.",
+    "coverage_rule": "Map service availability, service area, eligibility, capacity, and last verification separately. Straight-line distance is a discovery aid, not proof of access or a formal service gap."
+  },
+  "crisis_watch": {
+    "dimensions": [
+      "financial",
+      "psychological_emotional",
+      "physical",
+      "vocational",
+      "spiritual"
+    ],
+    "horizons": [
+      {
+        "id": "immediate_24_72_hours",
+        "name": "Right now — first 24–72 hours",
+        "focus": [
+          "immediate safety",
+          "food and water",
+          "shelter",
+          "urgent medical and emotional support",
+          "trusted person who can show up",
+          "nearest verified and eligible resource"
+        ]
+      },
+      {
+        "id": "long_term",
+        "name": "Long term — approximately one year",
+        "focus": [
+          "work and income stability",
+          "health and recovery",
+          "housing and education",
+          "family stability",
+          "trust and hope",
+          "durable support plan"
+        ]
+      },
+      {
+        "id": "generational_echo",
+        "name": "Generational echo",
+        "focus": [
+          "children's safety and stability",
+          "fear or trust",
+          "shame or belonging",
+          "educational and economic opportunity",
+          "community memory and generational integrity"
+        ]
+      }
+    ],
+    "editorial_rule": "Lead with verified facts, human dignity, what is helping, what is needed, and constructive action. A mistake is not a person's whole story. No source-backed numerical scoring rubric has been supplied; do not invent one.",
+    "positive_counterweight": "Every daily scan should deliberately search for credible positive responses, helpers, recoveries, acts of generosity, effective programs, and evidence of needs being met—not only negative headlines."
+  },
+  "positive_impact_measurement": {
+    "primary_outcomes": [
+      "needs met and sustained",
+      "time from request to useful help",
+      "service access and eligibility clarity",
+      "participant dignity and belonging",
+      "family and community stability",
+      "quality employment and skills",
+      "voluntary spiritual support and community connection"
+    ],
+    "counter_metrics": [
+      "unmet requests",
+      "failed or unsafe referrals",
+      "wait times and capacity constraints",
+      "repeat crises where follow-up is consented and lawful",
+      "complaints and unresolved corrections",
+      "accessibility and geographic exclusion"
+    ],
+    "reporting_rules": [
+      "Separate outputs, outcomes, and long-term impact.",
+      "Show denominators, dates, geography, and source quality.",
+      "Never infer causality from correlation or a map overlay.",
+      "Report positive outcomes alongside limitations and unmet needs.",
+      "Do not publish identifiable recipient-level health, crisis, faith, or financial data.",
+      "Do not use sentiment scores as clinical mental-health measures."
+    ]
+  },
+  "map_layers": [
+    "verified Love · Grace · Mercy resources",
+    "candidate and pending-verification resources, visually distinct",
+    "business Lighthouse Test assessments with date and confidence",
+    "needs and referral outcomes in aggregated privacy-safe geography",
+    "service areas, eligibility, capacity, and accessibility",
+    "state and federal funding sources and current opportunity status",
+    "approved survey-backed service gaps only",
+    "positive community responses and documented recovery stories"
+  ],
+  "grant_and_resource_pipeline": [
+    "Discover official opportunity",
+    "Normalize funder, instrument, jurisdiction, applicant, and project eligibility",
+    "Check deadlines, match, allowable costs, and geographic rules",
+    "Connect eligible project to a verified community need and partner",
+    "Prepare and review application",
+    "Track award, compliance, milestones, and outcomes",
+    "Publish privacy-safe impact results"
+  ],
+  "governance": {
+    "religious_identity": "The platform is explicitly guided by Christian teachings and seeks to make God's love visible through service. Public resource discovery, emergency help, and essential services must not require religious participation, conversion, prayer, or agreement.",
+    "fairness": "Apply the same evidence and assessment standards to churches, secular nonprofits, businesses, and public agencies. Distinguish a faith-based mission from proof of operational effectiveness.",
+    "safety": "Do not replace emergency services, licensed mental-health care, medical care, legal advice, or qualified financial counseling. Clearly signpost qualified providers and emergency channels.",
+    "privacy": "Collect the minimum information necessary. Do not store names or sensitive details of aid recipients in public maps. Obtain consent for referrals and outcome follow-up.",
+    "corrections": "Maintain dated versions, evidence, reviewers, conflicts, correction requests, appeals, and final decisions."
+  },
+  "scripture_reference_index": [
+    {
+      "reference": "Matthew 22:37-40",
+      "theme": "Love God and love your neighbor"
+    },
+    {
+      "reference": "Luke 10:25-37",
+      "theme": "Mercy and practical neighborly care"
+    },
+    {
+      "reference": "Ephesians 2:8-10",
+      "theme": "Grace and good works"
+    },
+    {
+      "reference": "Micah 6:8",
+      "theme": "Justice, mercy, and humility"
+    },
+    {
+      "reference": "Colossians 3:13",
+      "theme": "Forgiveness"
+    },
+    {
+      "reference": "James 1:19",
+      "theme": "Listening and measured speech"
+    },
+    {
+      "reference": "Matthew 6:6",
+      "theme": "Devotion and prayer"
+    },
+    {
+      "reference": "2 Corinthians 9:6-8",
+      "theme": "Generosity"
+    },
+    {
+      "reference": "Galatians 6:7-10",
+      "theme": "Sowing, reaping, and doing good"
+    },
+    {
+      "reference": "Matthew 5:16",
+      "theme": "Let good works shine"
+    }
+  ],
+  "governance_note": "Scripture references are thematic anchors for the platform's Christian mission. This framework is an operational interpretation for community service, not a claim that the Bible supplies the platform's numerical metrics or business scoring formula."
+}
