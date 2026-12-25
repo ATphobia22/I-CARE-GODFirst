@@ -2706,6 +2706,22 @@
       "action": "added_seven_unscored_business_lighthouse_candidates",
       "commit": "1a8381c688ce8b0040af1e3f9f65e6ee9161e3b0",
       "summary": "Added seven additional Evansville/Posey County business-location candidates (Hawg N Sauce, Mayse Farm Market, Your Brother's Bookstore, two Penny Lane Coffeehouse sites, Bluestocking Social, and Ace Hardware Pollack Avenue) to entity_discoveries. Five have primary business website evidence; two remain local-directory discovery only. All are pending editorial assessment with no five-dimension or Lighthouse scores assigned. Penny Lane's two locations share one business assessment. Your Brother's Bookstore has a source-address conflict; Mayse geocode is only proximate precision."
+    },
+    {
+      "event_id": "audit.2026-12-25.047",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "extended_lighthouse_map_to_include_unscored_candidates",
+      "commit": "7e41839b1a57474fb849973874a7008796077ff4",
+      "summary": "Updated the interactive map to display pending editorial candidates without inventing scores. Historical 12 scorecards retain positive/negative verdict styling; seven new business candidates display as unclassified/pending and can be filtered separately. The map now reports location pins and distinct business count, preserving the two Penny Lane locations as one business-level assessment."
+    },
+    {
+      "event_id": "audit.2026-12-25.048",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "added_tests_for_historical_and_pending_candidate_separation",
+      "commit": "9297fad9c9f0b07526f00c51bb5fea843a1d4a1d",
+      "summary": "Updated the public research-ledger test to require 19 geocoded location records, 12 historical scorecard records, seven pending editorial candidates, and no Lighthouse score values for pending candidates."
     }
   ],
   "entity_discoveries": [
