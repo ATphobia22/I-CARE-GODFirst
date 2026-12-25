@@ -165,7 +165,10 @@
       "limitations": "The FY2027 manual states applications were due November 20, 2026; that deadline has passed as of this ledger date. Do not present that cycle as open.",
       "last_checked_utc": "2026-12-25",
       "verification_status": "official_source_confirmed",
-      "related_source_ids": []
+      "related_source_ids": [],
+      "domain_separation": "physical_maritime_heritage_only",
+      "icare_lighthouse_test_eligible": false,
+      "notes": "This program preserves historic physical lighthouses. It is not a grant for iCARE business Lighthouse Test assessments or Love·Grace·Mercy community service operations."
     },
     {
       "source_id": "state.MN.grants.find",
@@ -554,6 +557,22 @@
       "action": "created_50_state_coverage_and_grant_source_tracking_matrix",
       "commit": "00b3b5d3d4fb113bb786a5587021b7175cfd8c5d",
       "summary": "Added 50-state coverage records with independent statuses for state package, Lighthouse Test research, Love·Grace·Mercy provider research, and state grant source research. Added official grant sources for California, Massachusetts (municipal applicant scope), Nevada (agency directory, not grant-awarding portal), Pennsylvania, and West Virginia (anticipated NOFO list explicitly non-comprehensive). The 50-state matrix records 13 states with at least one registered state funding source; remaining 37 stay queued, not treated as having no funding."
+    },
+    {
+      "event_id": "audit.2026-12-25.011",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "added_migration_and_seed_smoke_checks_to_ci",
+      "commit": "5c2d35997fae995fc7ed08578d0490503fc9ca6c",
+      "summary": "Extended CI to run Alembic upgrade against a fresh temporary SQLite database, seed the business dataset twice to verify idempotence, and assert all 12 historical scorecards retain IN/IL/KY state, 2026-11 vintage, and historical_snapshot_unverified status. CI run for this latest workflow revision is queued at time of ledger update."
+    },
+    {
+      "event_id": "audit.2026-12-25.012",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "completed_50_state_status_matrix_and_registered_13_state_funding_sources",
+      "commit": "55ee713a2263282235114058a593767aa34f9dab",
+      "summary": "Created a 50-state tracking matrix. Registered state grant source records for 13 states (IN, IL, KY, OH, MI, MN, IA, WI, CA, MA, NV, PA, WV) and national community discovery directories. 37 states remain unresearched; no inference is made that funding or providers are absent. Physical lighthouse preservation programs are explicitly excluded from the iCARE Lighthouse Test funding domain."
     }
   ],
   "entity_discoveries": [
