@@ -601,6 +601,149 @@
       "related_source_ids": [
         "state.MI.leo.funding-hub"
       ]
+    },
+    {
+      "source_id": "state.AL.adeca.funding-opportunities",
+      "title": "ADECA Funding Opportunities",
+      "publisher": "Alabama Department of Economic and Community Affairs",
+      "jurisdiction": "AL",
+      "source_class": "state_agency_grant_opportunity_directory",
+      "canonical_url": "https://adeca.alabama.gov/about/funding-opportunities/",
+      "access_method": "Public open-opportunity list and program links",
+      "coverage": "Currently open grant opportunities, RFPs, and RFAs administered by ADECA.",
+      "limitations": "Agency-specific rather than a complete statewide catalog; page lists currently open ADECA opportunities only. Check program NOFA for applicant scope and deadlines.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.AL.adeca.grant-calendar"
+      ]
+    },
+    {
+      "source_id": "state.AL.adeca.grant-calendar",
+      "title": "ADECA Grant Calendar",
+      "publisher": "Alabama Department of Economic and Community Affairs",
+      "jurisdiction": "AL",
+      "source_class": "state_agency_grant_calendar",
+      "canonical_url": "https://adeca.alabama.gov/grant-calendar/",
+      "access_method": "Public calendar of anticipated application seasons",
+      "coverage": "Anticipated application periods for Alabama programs including CDBG, ESG, food financing, energy, recreation, and public safety grants.",
+      "limitations": "Calendar periods are estimates and may change based on federal/state allocations; open notices appear on the separate funding-opportunities page.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.AL.adeca.funding-opportunities"
+      ]
+    },
+    {
+      "source_id": "state.AK.dcra.grants-section",
+      "title": "Alaska DCRA Grants and Funding Section",
+      "publisher": "Alaska Department of Commerce, Community, and Economic Development, Division of Community and Regional Affairs",
+      "jurisdiction": "AK",
+      "source_class": "state_grant_program_directory_and_administration",
+      "canonical_url": "https://www.commerce.alaska.gov/web/dcra/GrantsSection",
+      "access_method": "Official state grant program directory, DGMS portal, and technical assistance",
+      "coverage": "Federal and state financial assistance administered by DCRA, including CDBG, Community Assistance Program, CSBG, disaster recovery/mitigation, and designated legislative grants.",
+      "limitations": "DCRA does not administer grants to individuals; eligibility, application windows, and funding availability vary by program. Some listed cycles have closed.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.AK.cdbg"
+      ]
+    },
+    {
+      "source_id": "state.AK.cdbg",
+      "title": "Alaska Community Development Block Grant Program",
+      "publisher": "Alaska Department of Commerce, Community and Economic Development, DCRA",
+      "jurisdiction": "AK",
+      "source_class": "state_administered_federal_cdbg_grant",
+      "canonical_url": "https://www.commerce.alaska.gov/web/dcra/grantssection/communitydevelopmentblockgrants.aspx",
+      "access_method": "DGMS portal and annual competitive application handbook",
+      "coverage": "Community development, planning, housing, public facilities, and special economic development in eligible Alaska communities.",
+      "limitations": "Eligible municipal governments apply; nonprofits may participate as co-applicants. The FFY2026 CDBG application deadline was December 4, 2026 and has passed as of this snapshot.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_cycle_closed",
+      "related_source_ids": [
+        "state.AK.dcra.grants-section"
+      ]
+    },
+    {
+      "source_id": "state.GA.dca.grants-and-financing",
+      "title": "Georgia Department of Community Affairs Funding Tools and Grants",
+      "publisher": "Georgia Department of Community Affairs",
+      "jurisdiction": "GA",
+      "source_class": "state_agency_grant_and_financing_directory",
+      "canonical_url": "https://dca.georgia.gov/financing-tools",
+      "access_method": "Official state program pages and application portals",
+      "coverage": "Georgia housing, community development, infrastructure, and economic development financing and grant programs.",
+      "limitations": "Program pages have different applicant types, deadlines, and match requirements; this is an agency portfolio, not a complete statewide directory.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.GA.dca.cdbg",
+        "state.GA.dca.chip"
+      ]
+    },
+    {
+      "source_id": "state.GA.dca.cdbg",
+      "title": "Georgia Annual Community Development Block Grant Competition",
+      "publisher": "Georgia Department of Community Affairs",
+      "jurisdiction": "GA",
+      "source_class": "state_administered_federal_cdbg_grant",
+      "canonical_url": "https://dca.georgia.gov/financing-tools/infrastructure/community-development-block-grants-cdbg/annual-cdbg-competition",
+      "access_method": "Official program page and application materials",
+      "coverage": "Eligible local-government projects including housing, public facilities, health centers, water/sewer, and economic development benefiting low- and moderate-income persons.",
+      "limitations": "Eligible applicants are units of general local government as defined on the official page. Match and award caps vary by award size and project type.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.GA.dca.grants-and-financing"
+      ]
+    },
+    {
+      "source_id": "state.GA.dca.chip",
+      "title": "Georgia Community HOME Investment Program (CHIP)",
+      "publisher": "Georgia Department of Community Affairs",
+      "jurisdiction": "GA",
+      "source_class": "state_housing_grant_program",
+      "canonical_url": "https://dca.georgia.gov/press-releases/2026-10-02/2027-chip-program-grants-available",
+      "access_method": "Official state program page and Emphasys application portal",
+      "coverage": "Affordable housing and homeownership activities for eligible local governments, public government authorities, and qualifying nonprofits.",
+      "limitations": "The 2027 cycle deadline was January 31, 2027. Check the current CHIP program manual for applicant status, eligible activities, and award rules.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.GA.dca.grants-and-financing"
+      ]
+    },
+    {
+      "source_id": "state.GA.dca.supportive-housing-nofo",
+      "title": "Georgia 2027 Supportive Housing Notice of Funding Opportunity",
+      "publisher": "Georgia Department of Community Affairs / Georgia Housing Finance Authority",
+      "jurisdiction": "GA",
+      "source_class": "state_supportive_housing_grant_opportunity",
+      "canonical_url": "https://dca.georgia.gov/public-notice/2026-12-18/2027-sh-nofo",
+      "access_method": "Official NOFO and Emphasys application portal",
+      "coverage": "Single-site supportive housing projects to build, operate, and maintain housing aligned with Georgia's housing continuum strategy.",
+      "limitations": "Applications open December 18, 2026 and close February 17, 2027 at 5:00 p.m. Applicant eligibility, funding amount, and project requirements must be confirmed in the full NOFO.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.GA.dca.grants-and-financing"
+      ]
+    },
+    {
+      "source_id": "regional.SCRC.grants-and-programs",
+      "title": "Southeast Crescent Regional Commission Grants and Programs",
+      "publisher": "Southeast Crescent Regional Commission",
+      "jurisdiction": "AL;GA;MS;NC;SC;VA",
+      "source_class": "multi_state_regional_grant_program_directory",
+      "canonical_url": "https://grants.scrc.gov/",
+      "access_method": "Official SCRC grant portal, NOFA, and state program manager contacts",
+      "coverage": "Regional economic development and infrastructure funding for eligible areas of Alabama, Georgia, Mississippi, North Carolina, South Carolina, and Virginia.",
+      "limitations": "State-specific geographic eligibility and accelerated timelines may apply; requires a pre-application and full application invitation. For-profit entities are not eligible for the FY2027 SEID cycle.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
     }
   ],
   "research_queue": [
@@ -832,6 +975,14 @@
       "action": "updated_restart_checkpoint_for_MI_SPArC",
       "commit": "bbc75bc1c6feef5c1e7c68167b8655c206b3bcf3",
       "summary": "Updated project save state to 39 canonical source records, 17 states with at least one registered grant/funding source, and five dated opportunity snapshots. Added the Michigan SPARC 2027 deadline and applicant scope. The Michigan physical lighthouse preservation grant remains explicitly separate from iCARE business Lighthouse Test funding."
+    },
+    {
+      "event_id": "audit.2026-12-25.023",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "expanded_AL_AK_GA_and_SCRC_regional_funding_registry",
+      "commit": "a409d403c0d3ad26df676bff064ce53128650d97",
+      "summary": "Added Alabama ADECA funding opportunities and calendar, Alaska DCRA grant directory and CDBG program, Georgia DCA funding directory/CDBG/CHIP/Supportive Housing sources, and Southeast Crescent Regional Commission FY2027 SEID regional source. Registered three current opportunity snapshots: SCRC FY2027 SEID ($17.5m, pre-app Jan 29/full deadline Apr 2, 2027, six-state region), Georgia CHIP ($10m, deadline Jan 31, 2027), and Georgia Supportive Housing NOFO (deadline Feb 17, 2027). State-specific source count now includes AL, AK, and GA; SCRC regional source is separately attached to AL, GA, MS, NC, SC, VA."
     }
   ],
   "entity_discoveries": [
@@ -1036,9 +1187,15 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
-      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.AL.adeca.funding-opportunities",
+        "state.AL.adeca.grant-calendar"
+      ],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities.",
+      "regional_grant_source_ids": [
+        "regional.SCRC.grants-and-programs"
+      ]
     },
     {
       "state_code": "AK",
@@ -1047,8 +1204,11 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.AK.dcra.grants-section",
+        "state.AK.cdbg"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -1137,9 +1297,17 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
-      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.GA.dca.grants-and-financing",
+        "state.GA.dca.cdbg",
+        "state.GA.dca.chip",
+        "state.GA.dca.supportive-housing-nofo"
+      ],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities.",
+      "regional_grant_source_ids": [
+        "regional.SCRC.grants-and-programs"
+      ]
     },
     {
       "state_code": "HI",
@@ -1313,7 +1481,10 @@
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
       "state_grant_research_status": "not_started",
       "grant_source_ids": [],
-      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities.",
+      "regional_grant_source_ids": [
+        "regional.SCRC.grants-and-programs"
+      ]
     },
     {
       "state_code": "MO",
@@ -1422,7 +1593,10 @@
         "state.NC.grant-opportunities",
         "state.NC.renew-nc.commercial-district"
       ],
-      "next_action": "Expand agency-specific sources, classify current notices, and verify applicant/project eligibility; avoid duplicate canonical URLs."
+      "next_action": "Expand agency-specific sources, classify current notices, and verify applicant/project eligibility; avoid duplicate canonical URLs.",
+      "regional_grant_source_ids": [
+        "regional.SCRC.grants-and-programs"
+      ]
     },
     {
       "state_code": "ND",
@@ -1503,7 +1677,10 @@
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
       "state_grant_research_status": "not_started",
       "grant_source_ids": [],
-      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities.",
+      "regional_grant_source_ids": [
+        "regional.SCRC.grants-and-programs"
+      ]
     },
     {
       "state_code": "SD",
@@ -1573,7 +1750,10 @@
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
       "state_grant_research_status": "not_started",
       "grant_source_ids": [],
-      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities.",
+      "regional_grant_source_ids": [
+        "regional.SCRC.grants-and-programs"
+      ]
     },
     {
       "state_code": "WA",
@@ -1727,6 +1907,78 @@
       ],
       "project_fit": "Youth career development services for young people facing barriers to employment and postsecondary success.",
       "limitations": "The full RFP and EGrAMS application instructions govern applicant capacity, program eligibility, required materials, and award decisions. Application must be submitted through EGrAMS by the stated deadline.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.regional.SCRC.FY2027-SEID",
+      "source_id": "regional.SCRC.grants-and-programs",
+      "title": "FY2027 State Economic and Infrastructure Development (SEID) Grant Program",
+      "funding_agency": "Southeast Crescent Regional Commission",
+      "official_opportunity_url": "https://grants.scrc.gov/2027-seid-press-release/",
+      "nofa_url": "https://grants.scrc.gov/wp-content/uploads/2026/12/FY-2027-SCRC-SEID-Grant-NOFA-12.10.2026.pdf",
+      "instrument_type": "grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_preapplication",
+      "total_funding_available_usd": 17500000,
+      "award_min_usd": 50000,
+      "award_max_usd": 1000000,
+      "preapplication_deadline": "2027-01-29",
+      "full_application_deadline": "2027-04-02",
+      "eligible_states": [
+        "AL",
+        "GA",
+        "MS",
+        "NC",
+        "SC",
+        "VA"
+      ],
+      "eligible_applicant_types": [
+        "state governments",
+        "local governments",
+        "political subdivisions and consortia",
+        "federally recognized Indian Tribes",
+        "501(c) nonprofit organizations"
+      ],
+      "project_fit": "Critical infrastructure, health and support services, workforce development, business development, affordable housing, natural resources, and tourism/recreation.",
+      "limitations": "Full applications are by invitation after pre-application; state program managers may accelerate timelines. For-profit entities are not eligible. Cost share varies by distress category and NOFA. Confirm state-specific eligible counties and match requirements.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.GA.2027-CHIP",
+      "source_id": "state.GA.dca.chip",
+      "title": "Georgia 2027 Community HOME Investment Program (CHIP)",
+      "funding_agency": "Georgia Department of Community Affairs",
+      "official_opportunity_url": "https://dca.georgia.gov/press-releases/2026-10-02/2027-chip-program-grants-available",
+      "instrument_type": "grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "total_funding_available_usd": 10000000,
+      "closing_date": "2027-01-31",
+      "eligible_applicant_types": [
+        "eligible local governments",
+        "public government authorities",
+        "qualifying 501(c)(3) or 501(c)(4) nonprofits"
+      ],
+      "project_fit": "Affordable housing and homeownership projects serving low- and very-low-income households in Georgia.",
+      "limitations": "Competitive program; specific project types, application documentation, and applicant jurisdiction restrictions are governed by the 2027 CHIP application manual.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.GA.2027-supportive-housing",
+      "source_id": "state.GA.dca.supportive-housing-nofo",
+      "title": "Georgia 2027 Supportive Housing NOFO",
+      "funding_agency": "Georgia Department of Community Affairs / Georgia Housing Finance Authority",
+      "official_opportunity_url": "https://dca.georgia.gov/public-notice/2026-12-18/2027-sh-nofo",
+      "instrument_type": "grant_and_housing_finance",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "opening_date": "2026-12-18",
+      "closing_date": "2027-02-17",
+      "closing_time_local": "17:00",
+      "time_zone": "America/New_York",
+      "eligible_applicant_types": "See full NOFO.",
+      "project_fit": "Single-site supportive housing to build, operate, and maintain housing aligned with the state's housing continuum strategy.",
+      "limitations": "Funding amount and full applicant/project eligibility must be checked in the official NOFO; application submitted through Emphasys portal.",
       "last_checked_utc": "2026-12-25"
     }
   ],
