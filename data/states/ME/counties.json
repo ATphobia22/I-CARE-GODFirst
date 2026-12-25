@@ -1,0 +1,18 @@
+[
+  {"geoid": "23001", "state_fips": "23", "county_fips": "001", "name": "Androscoggin County"},
+  {"geoid": "23003", "state_fips": "23", "county_fips": "003", "name": "Aroostook County"},
+  {"geoid": "23005", "state_fips": "23", "county_fips": "005", "name": "Cumberland County"},
+  {"geoid": "23007", "state_fips": "23", "county_fips": "007", "name": "Franklin County"},
+  {"geoid": "23009", "state_fips": "23", "county_fips": "009", "name": "Hancock County"},
+  {"geoid": "23011", "state_fips": "23", "county_fips": "011", "name": "Kennebec County"},
+  {"geoid": "23013", "state_fips": "23", "county_fips": "013", "name": "Knox County"},
+  {"geoid": "23015", "state_fips": "23", "county_fips": "015", "name": "Lincoln County"},
+  {"geoid": "23017", "state_fips": "23", "county_fips": "017", "name": "Oxford County"},
+  {"geoid": "23019", "state_fips": "23", "county_fips": "019", "name": "Penobscot County"},
+  {"geoid": "23021", "state_fips": "23", "county_fips": "021", "name": "Piscataquis County"},
+  {"geoid": "23023", "state_fips": "23", "county_fips": "023", "name": "Sagadahoc County"},
+  {"geoid": "23025", "state_fips": "23", "county_fips": "025", "name": "Somerset County"},
+  {"geoid": "23027", "state_fips": "23", "county_fips": "027", "name": "Waldo County"},
+  {"geoid": "23029", "state_fips": "23", "county_fips": "029", "name": "Washington County"},
+  {"geoid": "23031", "state_fips": "23", "county_fips": "031", "name": "York County"}
+]

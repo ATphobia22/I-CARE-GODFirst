@@ -1,0 +1,16 @@
+[
+  {"geoid": "25001", "state_fips": "25", "county_fips": "001", "name": "Barnstable County"},
+  {"geoid": "25003", "state_fips": "25", "county_fips": "003", "name": "Berkshire County"},
+  {"geoid": "25005", "state_fips": "25", "county_fips": "005", "name": "Bristol County"},
+  {"geoid": "25007", "state_fips": "25", "county_fips": "007", "name": "Dukes County"},
+  {"geoid": "25009", "state_fips": "25", "county_fips": "009", "name": "Essex County"},
+  {"geoid": "25011", "state_fips": "25", "county_fips": "011", "name": "Franklin County"},
+  {"geoid": "25013", "state_fips": "25", "county_fips": "013", "name": "Hampden County"},
+  {"geoid": "25015", "state_fips": "25", "county_fips": "015", "name": "Hampshire County"},
+  {"geoid": "25017", "state_fips": "25", "county_fips": "017", "name": "Middlesex County"},
+  {"geoid": "25019", "state_fips": "25", "county_fips": "019", "name": "Nantucket County"},
+  {"geoid": "25021", "state_fips": "25", "county_fips": "021", "name": "Norfolk County"},
+  {"geoid": "25023", "state_fips": "25", "county_fips": "023", "name": "Plymouth County"},
+  {"geoid": "25025", "state_fips": "25", "county_fips": "025", "name": "Suffolk County"},
+  {"geoid": "25027", "state_fips": "25", "county_fips": "027", "name": "Worcester County"}
+]
