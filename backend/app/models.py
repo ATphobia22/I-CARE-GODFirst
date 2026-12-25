@@ -92,11 +92,16 @@ class Business(Base):
     kind: Mapped[str | None] = mapped_column(String(128))
     orientation: Mapped[str | None] = mapped_column(String(128))
     town: Mapped[str | None] = mapped_column(String(128))
+    state: Mapped[str | None] = mapped_column(String(8))
     offers: Mapped[str | None] = mapped_column(Text)
-    dims_json: Mapped[str | None] = mapped_column(Text)  # JSON-encoded dict
+    dims_json: Mapped[str | None] = mapped_column(Text)  # JSON-encoded five-dimension scorecard plus lighthouse_score
     lighthouse: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
     avg: Mapped[float | None] = mapped_column(Float)
     verdict: Mapped[str | None] = mapped_column(String(255))
+    assessment_as_of: Mapped[str | None] = mapped_column(String(32))
+    verification_status: Mapped[str] = mapped_column(
+        String(64), default="historical_snapshot_unverified", nullable=False
+    )
 
 
 class Case(Base):
