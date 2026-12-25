@@ -744,6 +744,112 @@
       "last_checked_utc": "2026-12-25",
       "verification_status": "official_source_confirmed",
       "related_source_ids": []
+    },
+    {
+      "source_id": "state.AZ.doa.grant-opportunities",
+      "title": "Arizona Department of Administration Grant Opportunities",
+      "publisher": "Arizona Department of Administration, State Grants Office",
+      "jurisdiction": "AZ",
+      "source_class": "state_grant_office_and_application_portal",
+      "canonical_url": "https://doa.az.gov/resources/grant-opportunities",
+      "access_method": "Official state grants office and eCivis application platform",
+      "coverage": "Arizona state grant solicitations managed through the State Grants Office, including current grant opportunities and application access.",
+      "limitations": "Program and agency-specific; eCivis account may be required. This does not replace individual agency grant pages.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.AZ.goyff.grants"
+      ]
+    },
+    {
+      "source_id": "state.AZ.goyff.grants",
+      "title": "Arizona Governor's Office of Youth, Faith and Family Grants",
+      "publisher": "Arizona Governor's Office of Youth, Faith and Family",
+      "jurisdiction": "AZ",
+      "source_class": "state_agency_grant_opportunity_directory",
+      "canonical_url": "https://goyff.az.gov/Grants",
+      "access_method": "Official state grant notices and state-coordinated federal application submissions",
+      "coverage": "State and federal funding for public and private organizations addressing youth, faith, and family priority issues.",
+      "limitations": "Program-specific; the FY2027 AmeriCorps national competitive application for Arizona programs must be submitted through the state package process by January 6, 2027.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.AZ.doa.grant-opportunities"
+      ]
+    },
+    {
+      "source_id": "state.LA.locd.cdbg-mad",
+      "title": "Louisiana Make a Difference Community Development Block Grant Program",
+      "publisher": "Louisiana Office of Community Development",
+      "jurisdiction": "LA",
+      "source_class": "state_administered_federal_cdbg_grant",
+      "canonical_url": "https://locd.la.gov/local-government-assistance/cdbg-and-cdbg-cv-programs/make-a-difference-program",
+      "access_method": "Official CDBG program guidance and email application submission",
+      "coverage": "FY2027 CDBG projects for eligible non-entitlement municipalities and parishes, supporting eligible community development activities with measurable impact.",
+      "limitations": "FY2027 applications are due January 20, 2027 at 4:30 p.m. Eligible applicant jurisdictions exclude entitlement areas listed on the official program page.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.LA.locd.lgap"
+      ]
+    },
+    {
+      "source_id": "state.LA.locd.lgap",
+      "title": "Louisiana Local Government Assistance Program",
+      "publisher": "Louisiana Office of Community Development",
+      "jurisdiction": "LA",
+      "source_class": "state_grant_program_for_local_governments",
+      "canonical_url": "https://locd.la.gov/local-government-assistance/local-government-assistance-program",
+      "access_method": "Official program guidance and application materials",
+      "coverage": "State assistance to eligible non-entitlement municipalities and parishes for high-priority public health and safety needs, including fire protection, water/sewer, public buildings, police protection, roads, and drainage.",
+      "limitations": "FY2026–2027 application period runs November 2, 2026 through February 26, 2027. Funds cannot be used for private-property improvements or ongoing salaries; local resolutions and support letters are required.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.LA.locd.cdbg-mad"
+      ]
+    },
+    {
+      "source_id": "state.VT.fpr.lwcf",
+      "title": "Vermont Land and Water Conservation Fund — 2027 Grant Round",
+      "publisher": "Vermont Department of Forests, Parks and Recreation",
+      "jurisdiction": "VT",
+      "source_class": "state_administered_federal_recreation_grant",
+      "canonical_url": "https://fpr.vermont.gov/land-and-water-conservation-fund",
+      "access_method": "Official grant guidance and application process",
+      "coverage": "Public outdoor recreation spaces, parks, open spaces, recreation areas, and facilities in Vermont.",
+      "limitations": "2027 full applications are due January 31, 2027. Eligible applicants are municipal entities, tribal governments, and state agencies; 50% match required. Recommended requests are $25,000–$1,000,000.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.VT.psd.grant-management",
+      "title": "Vermont Department of Public Service Grant Management System",
+      "publisher": "Vermont Department of Public Service",
+      "jurisdiction": "VT",
+      "source_class": "state_agency_grant_management_system",
+      "canonical_url": "https://publicservice.vermont.gov/about-us/grant-management-system",
+      "access_method": "AmpliFund grant lifecycle management system",
+      "coverage": "Grant management for Vermont Public Service Department funding programs from pre-award through post-award.",
+      "limitations": "Department-specific system, not a statewide grant finder; each program page controls current opportunities and eligibility.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.VT.accd.funding",
+      "title": "Vermont Agency of Commerce and Community Development Funding and Incentives",
+      "publisher": "Vermont Agency of Commerce and Community Development",
+      "jurisdiction": "VT",
+      "source_class": "state_agency_funding_directory",
+      "canonical_url": "https://accd.vermont.gov/tourism/funding-and-incentives",
+      "access_method": "Official program directory, newsletters, and closed-grant archive",
+      "coverage": "Vermont tourism and community development grant and incentive resources and funding history.",
+      "limitations": "The page reported no active programs open for application at the time checked; use it as a discovery/notification source, not an open opportunity.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_no_active_programs_at_check",
+      "related_source_ids": []
     }
   ],
   "research_queue": [
@@ -999,6 +1105,14 @@
       "action": "integrated_state_and_federal_funding_registry_into_portal",
       "commit": "fc0c0e14fddced25d525eaade06f4ef89d6104c5",
       "summary": "Added a tracked funding register to frontend/usa.html that renders all dated opportunity snapshots from the research ledger with agency, instrument, status, amount, deadlines, applicant scope, limitations, and official notice links. Expanded the source panel to include federal/national sources plus selected-state and relevant regional sources, deduplicated by canonical URL. No unrestricted Mapbox token was embedded."
+    },
+    {
+      "event_id": "audit.2026-12-25.026",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_AZ_LA_VT_grant_sources_and_open_opportunities",
+      "commit": "9ebbdacf881fdcbd6208acb86c180978093afddd",
+      "summary": "Added official Arizona State Grants Office and Governor's Office of Youth, Faith and Family sources; Louisiana Office of Community Development Make a Difference CDBG and Local Government Assistance Program sources; and Vermont FPR LWCF, Public Service AmpliFund, and ACCD funding directory sources. Added four dated leads: Arizona AmeriCorps state-package deadline Jan 6, 2027; Louisiana FY2027 Make a Difference CDBG deadline Jan 20, 2027; Louisiana LGAP window through Feb 26, 2027; Vermont 2027 LWCF deadline Jan 31, 2027 with 50% match."
     }
   ],
   "entity_discoveries": [
@@ -1234,8 +1348,11 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.AZ.doa.grant-opportunities",
+        "state.AZ.goyff.grants"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -1417,8 +1534,11 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.LA.locd.cdbg-mad",
+        "state.LA.locd.lgap"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -1753,8 +1873,12 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.VT.fpr.lwcf",
+        "state.VT.psd.grant-management",
+        "state.VT.accd.funding"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -1995,6 +2119,84 @@
       "eligible_applicant_types": "See full NOFO.",
       "project_fit": "Single-site supportive housing to build, operate, and maintain housing aligned with the state's housing continuum strategy.",
       "limitations": "Funding amount and full applicant/project eligibility must be checked in the official NOFO; application submitted through Emphasys portal.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.AZ.americorps.FY2027",
+      "source_id": "state.AZ.goyff.grants",
+      "title": "FY2027 AmeriCorps National Competitive Notice of Funding Opportunity — Arizona state package",
+      "funding_agency": "AmeriCorps, coordinated for Arizona applicants by the Governor's Office of Youth, Faith and Family",
+      "official_opportunity_url": "https://goyff.az.gov/Grants",
+      "instrument_type": "federal_grant_state_coordinated_application",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2027-01-06",
+      "eligible_applicant_types": "Public and private organizations proposing programs in Arizona; confirm AmeriCorps NOFO eligibility.",
+      "geographic_rule": "Arizona proposals must be submitted as one package through the Governor's Office of Youth, Faith and Family.",
+      "project_fit": "AmeriCorps national service programs in Arizona.",
+      "limitations": "AmeriCorps makes federal funding decisions. This is the Arizona state-package deadline, not necessarily the federal deadline; use the official NOFO and state instructions.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.LA.FY2027.make-a-difference-CDBG",
+      "source_id": "state.LA.locd.cdbg-mad",
+      "title": "Louisiana FY2027 Make a Difference CDBG Program",
+      "funding_agency": "Louisiana Office of Community Development",
+      "official_opportunity_url": "https://locd.la.gov/local-government-assistance/cdbg-and-cdbg-cv-programs/make-a-difference-program",
+      "instrument_type": "grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2027-01-20",
+      "closing_time_local": "16:30",
+      "time_zone": "America/Chicago",
+      "eligible_applicant_types": [
+        "eligible non-entitlement municipalities",
+        "eligible parishes"
+      ],
+      "project_fit": "Eligible CDBG activities designed to improve community conditions and deliver measurable impact.",
+      "limitations": "Entitlement municipalities and parishes listed on the official page are excluded. Project activities must meet CDBG national objectives and Section 105(a) eligibility.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.LA.FY2026-27.LGAP",
+      "source_id": "state.LA.locd.lgap",
+      "title": "Louisiana FY2026–2027 Local Government Assistance Program",
+      "funding_agency": "Louisiana Office of Community Development",
+      "official_opportunity_url": "https://locd.la.gov/local-government-assistance/local-government-assistance-program",
+      "instrument_type": "state_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "opening_date": "2026-11-02",
+      "closing_date": "2027-02-26",
+      "eligible_applicant_types": [
+        "eligible non-entitlement municipalities",
+        "eligible parishes"
+      ],
+      "project_fit": "High-priority local government needs such as fire protection, water/sewer, police protection, public buildings, roads, and drainage.",
+      "limitations": "Private-property improvements and ongoing salaries are ineligible. Requires local government resolution and letters of support from state senator and representative. Award ceiling varies by community population and parish allocation.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.VT.2027.LWCF",
+      "source_id": "state.VT.fpr.lwcf",
+      "title": "Vermont Land and Water Conservation Fund — 2027 Grant Round",
+      "funding_agency": "Vermont Department of Forests, Parks and Recreation / National Park Service",
+      "official_opportunity_url": "https://fpr.vermont.gov/land-and-water-conservation-fund",
+      "instrument_type": "federal_pass_through_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2027-01-31",
+      "award_min_usd": 25000,
+      "award_max_usd": 1000000,
+      "cost_sharing_required": true,
+      "cost_share_percent": 50,
+      "eligible_applicant_types": [
+        "municipal entities",
+        "tribal governments",
+        "state agencies"
+      ],
+      "project_fit": "Development of public outdoor recreation spaces, parks, open spaces, and recreation facilities in Vermont.",
+      "limitations": "The program's published request range is recommended, not a guarantee of award. A 50% match is required; confirm project eligibility and application steps with Vermont FPR.",
       "last_checked_utc": "2026-12-25"
     }
   ],
