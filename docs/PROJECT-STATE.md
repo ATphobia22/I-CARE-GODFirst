@@ -127,6 +127,8 @@ The canonical entries are in `data/registry/source-ledger.json`; these are leads
 
 Nebraska FY2028 Byrne SCIP and Byrne JAG applications close December 30, 2026 at 5:00 p.m. Central; the notices prohibit extensions and require Euna/AmpliFund submissions. Nebraska SBIR/STTR FY2027 applications run through June 30, 2027 or until funds are exhausted, subject to federal SBIR/STTR qualification and Nebraska activity requirements.
 
+**Florida FFY2026 Small Cities CDBG** — application window December 14, 2026 through January 22, 2027 at 5:00 p.m. Eastern; eligible applicants are non-entitlement units of local government, with program-area-specific open-subgrant conditions.
+
 All deadlines and status must be refreshed from the official opportunity page before an applicant acts.
 
 ## Active research queues
