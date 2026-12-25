@@ -29,7 +29,9 @@ def write_package(root: Path) -> None:
         encoding="utf-8",
     )
     (state / "sources.json").write_text(
-        json.dumps([{"name": "IndianaMap", "url": "https://www.indianamap.org/", "purpose": "GIS"}]),
+        json.dumps(
+            [{"name": "IndianaMap", "url": "https://www.indianamap.org/", "purpose": "GIS"}]
+        ),
         encoding="utf-8",
     )
 
@@ -85,7 +87,10 @@ def test_load_state_package_rejects_county_outside_state_fips(tmp_path: Path):
 def test_load_state_package_rejects_missing_source_url(tmp_path: Path):
     write_package(tmp_path)
     source_file = tmp_path / "IN" / "sources.json"
-    source_file.write_text(json.dumps([{"name": "IndianaMap", "url": "javascript:alert(1)"}]), encoding="utf-8")
+    source_file.write_text(
+        json.dumps([{"name": "IndianaMap", "url": "javascript:alert(1)"}]),
+        encoding="utf-8",
+    )
 
     with pytest.raises(ValueError, match="HTTP"):
         load_state_package(tmp_path, "IN")
