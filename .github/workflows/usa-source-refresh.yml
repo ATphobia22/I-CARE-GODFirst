@@ -46,12 +46,16 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/states
-          if ! git diff --cached --quiet; then
-            git commit -m "data: refresh official state county packages"
-            git push
+          if [ -d data/states ]; then
+            git add data/states
+            if ! git diff --cached --quiet; then
+              git commit -m "data: refresh official state county packages"
+              git push
+            else
+              echo "No state package updates required."
+            fi
           else
-            echo "No state package updates required."
+            echo "No state packages are published yet."
           fi
       - name: Check live Census and Grants.gov APIs
         run: |
