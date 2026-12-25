@@ -1,0 +1,32 @@
+[
+  {
+    "geoid": "44001",
+    "state_fips": "44",
+    "county_fips": "001",
+    "name": "Bristol County"
+  },
+  {
+    "geoid": "44003",
+    "state_fips": "44",
+    "county_fips": "003",
+    "name": "Kent County"
+  },
+  {
+    "geoid": "44005",
+    "state_fips": "44",
+    "county_fips": "005",
+    "name": "Newport County"
+  },
+  {
+    "geoid": "44007",
+    "state_fips": "44",
+    "county_fips": "007",
+    "name": "Providence County"
+  },
+  {
+    "geoid": "44009",
+    "state_fips": "44",
+    "county_fips": "009",
+    "name": "Washington County"
+  }
+]
