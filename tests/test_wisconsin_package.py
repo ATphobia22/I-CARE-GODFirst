@@ -33,10 +33,9 @@ def test_wisconsin_package_documents_health_and_211_jurisdiction_limits():
     assert "Wisconsin DHS — Local Public Health Departments" in sources
     assert "Wisconsin DHS — WISH County and Local Health Department Statistics" in sources
     assert "211 Wisconsin — Statewide Community Resource Directory" in sources
-    assert "some local health department jurisdictions cover only a portion of a county" in (
-        package["state"]["scope"] + " " + package["sources"][5]["purpose"]
-    ) or "Some LHD jurisdictions cover only a portion of a county" in (
-        package["state"]["scope"] + " " + package["sources"][5]["refresh"]
+    assert (
+        "Some LHD jurisdictions cover only part of a county"
+        in sources["Wisconsin DHS — Local Public Health Departments"]["refresh"]
     )
 
 
