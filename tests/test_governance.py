@@ -103,6 +103,19 @@ def test_public_facility_requires_explicit_opt_in():
     assert response.status_code == 422
     assert "explicit opt-in" in str(response.json()["detail"])
 
+    missing_consent_evidence = client.post(
+        "/api/provider-submissions",
+        json={
+            "entity_type": "public_facility",
+            "name": "Town Library",
+            "state_code": "IN",
+            "public_facility": True,
+            "opt_in_public_listing": True,
+        },
+    )
+    assert missing_consent_evidence.status_code == 422
+    assert "consent evidence URL" in str(missing_consent_evidence.json()["detail"])
+
 
 def test_new_provider_submission_is_pending_and_not_public_until_independently_verified():
     tenant_id = create_tenant("Community Network", "community-network")
