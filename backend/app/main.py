@@ -16,7 +16,7 @@ from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from .config import settings
-from .routers import admin, beacons, directories, health, impact, live, reference, usa
+from .routers import admin, beacons, directories, governance, health, impact, live, reference, usa
 from .services.live import upstream_stats
 
 logger = logging.getLogger("icare")
@@ -97,6 +97,7 @@ app.include_router(impact.router)
 app.include_router(live.router)
 app.include_router(admin.router)
 app.include_router(usa.router)
+app.include_router(governance.router)
 
 
 @app.get("/metrics")
