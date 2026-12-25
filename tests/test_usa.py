@@ -77,3 +77,17 @@ def test_state_directory_is_exactly_50_states_and_excludes_dc(monkeypatch):
     assert response.json()["total"] == 50
     assert all(item["state_fips"] != "11" for item in response.json()["items"])
     usa._cache.pop("states", None)
+
+def test_research_ledger_endpoint_exposes_durable_state_and_source_registry():
+    response = client.get("/api/usa/research/ledger")
+    assert response.status_code == 200
+    body = response.json()
+    assert body["registry_id"] == "icare-godfirst-usa-source-ledger"
+    assert len(body["state_coverage"]) == 50
+    assert len(body["source_records"]) >= 30
+    assert len(body["funding_opportunities"]) >= 4
+    assert body["entity_discoveries"]
+    assert all("provider_ref" not in item for item in body["entity_discoveries"])
+    assert body["audit_events"]
+
+
