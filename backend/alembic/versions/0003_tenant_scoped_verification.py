@@ -7,6 +7,8 @@ Create Date: 2026-12-25
 
 from __future__ import annotations
 
+from datetime import datetime, timezone
+
 import sqlalchemy as sa
 from alembic import op
 
@@ -43,7 +45,7 @@ def upgrade() -> None:
                 "name": "Public community submissions",
                 "slug": "public",
                 "status": "active",
-                "created_at": sa.func.now(),
+                "created_at": datetime.now(timezone.utc),
             }
         ],
     )
