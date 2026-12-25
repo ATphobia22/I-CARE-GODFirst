@@ -31,11 +31,20 @@ def test_iowa_package_documents_platform_and_coverage_changes():
     sources = {source["name"]: source for source in package["sources"]}
 
     assert "Iowa Data Hub — Statewide Open Data Catalog" in sources
-    assert "Google-hosted platform" in sources["Iowa Data Hub — Statewide Open Data Catalog"]["refresh"]
-    assert "Iowa Homeland Security and Emergency Management — County Emergency Management" in sources
+    assert (
+        "Google-hosted platform"
+        in sources["Iowa Data Hub — Statewide Open Data Catalog"]["refresh"]
+    )
+    assert (
+        "Iowa Homeland Security and Emergency Management — County Emergency Management"
+        in sources
+    )
     assert "211 Iowa — Statewide Community Resource Directory" in sources
     assert "95 counties" in sources["211 Iowa — Statewide Community Resource Directory"]["refresh"]
-    assert "79 counties" in sources["Iowa 511 — Traveler Information and County Road Closures"]["refresh"]
+    assert (
+        "79 counties"
+        in sources["Iowa 511 — Traveler Information and County Road Closures"]["refresh"]
+    )
 
 
 def test_iowa_package_api_returns_vintage_and_source_catalog():
