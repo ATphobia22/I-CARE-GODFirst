@@ -249,6 +249,38 @@
       "last_checked_utc": "2026-12-25",
       "verification_status": "official_source_confirmed",
       "related_source_ids": []
+    },
+    {
+      "source_id": "icare.family-snapshot.business-assessments",
+      "title": "iCARE family snapshot — Lighthouse Test business scorecards",
+      "publisher": "iCARE family snapshot preserved in repository",
+      "jurisdiction": "Tri-State River Valley",
+      "source_class": "repository_seed_snapshot",
+      "canonical_url": null,
+      "source_path": "data/seed/businesses.json",
+      "as_of": "2026-11",
+      "access_method": "Version-controlled JSON seed file",
+      "coverage": "12 historical business public-offer assessments with five dimension scores, separate Lighthouse score, average score, and net verdict.",
+      "limitations": "The seed does not contain per-business primary source URLs or current independent operating-status verification. Preserve the scores as historical editorial assessments; do not represent them as current reviews or verified facts about owners.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "source_snapshot_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "icare.family-snapshot.community-beacons",
+      "title": "iCARE family snapshot — Love · Grace · Mercy service beacons",
+      "publisher": "iCARE family snapshot preserved in repository",
+      "jurisdiction": "Tri-State River Valley",
+      "source_class": "repository_seed_snapshot",
+      "canonical_url": null,
+      "source_path": "data/seed/beacons.json",
+      "as_of": "2026-11",
+      "access_method": "Version-controlled JSON seed file",
+      "coverage": "61 regional service beacon records across the original 22-town coverage model.",
+      "limitations": "A historical seed snapshot is not proof that each service remains active or that a public facility has opted in. Preserve existing verification flags and independently reconfirm current details before public promotion.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "source_snapshot_confirmed",
+      "related_source_ids": []
     }
   ],
   "research_queue": [
@@ -328,6 +360,136 @@
       "action": "registered_multi_engine_source_research_results",
       "commit": "cb0c4c9c6043171eb2743dfb01c026070149cca5",
       "summary": "Added official federal funding source records and state funding/preservation sources for IN, IL, KY, OH, MI, MN, IA, and WI to the canonical ledger. Confirmed distinct instrument classifications including WIFIA loan financing and Michigan lighthouse preservation grant cycle whose FY2027 application deadline had passed by 2026-12-25. Multi-engine lighthouse/heritage research is intentionally kept outside the iCARE Lighthouse Test domain."
+    },
+    {
+      "event_id": "audit.2026-12-25.006",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "registered_lighthouse_business_location_candidates_and_seed_sources",
+      "commit": "24d3ce314cd9e39ab9e6290edcfea09bd8690d7c",
+      "summary": "Registered 12 address-level location discoveries corresponding to the 12 historical Lighthouse Test scorecards. Each is marked discovered_secondary_listing, not independently verified; scorecards remain linked to the original seed snapshot rather than duplicated. Added source records for the 12-business scorecard snapshot and 61 Love·Grace·Mercy service-beacon snapshot."
+    }
+  ],
+  "entity_discoveries": [
+    {
+      "candidate_id": "business.mckims-iga.mount-vernon-in",
+      "name": "McKim's IGA",
+      "locality": "Mount Vernon, IN",
+      "address": "1320 Main St, Mt Vernon, IN 47620",
+      "discovery_source": "local business index",
+      "provider_ref": "turn902978business0",
+      "location_status": "discovered_secondary_listing",
+      "assessment_source_id": "icare.family-snapshot.business-assessments"
+    },
+    {
+      "candidate_id": "business.buds-hardware.mount-vernon-in",
+      "name": "Bud's Hardware Store",
+      "locality": "Mount Vernon, IN",
+      "address": "413 Main St, Mt Vernon, IN 47620",
+      "discovery_source": "local business index",
+      "provider_ref": "turn902978business1",
+      "location_status": "discovered_secondary_listing",
+      "assessment_source_id": "icare.family-snapshot.business-assessments"
+    },
+    {
+      "candidate_id": "business.posey-lanes.mount-vernon-in",
+      "name": "Posey Lanes",
+      "locality": "Mount Vernon, IN",
+      "address": "6401 Lower New Harmony Rd, Mt Vernon, IN 47620",
+      "discovery_source": "local business index",
+      "provider_ref": "turn902978business2",
+      "location_status": "discovered_secondary_listing",
+      "assessment_source_id": "icare.family-snapshot.business-assessments"
+    },
+    {
+      "candidate_id": "business.roadhouse-liquor.mount-vernon-in",
+      "name": "Roadhouse Liquor",
+      "locality": "Mount Vernon, IN",
+      "address": "233 W 3rd St, Mt Vernon, IN 47620",
+      "discovery_source": "local business index",
+      "provider_ref": "turn902978business3",
+      "location_status": "discovered_secondary_listing",
+      "assessment_source_id": "icare.family-snapshot.business-assessments"
+    },
+    {
+      "candidate_id": "business.one-love-distribution.mount-vernon-in",
+      "name": "One Love Distribution (All The Smoke)",
+      "locality": "Mount Vernon, IN",
+      "address": "529 E 4th St, Mt Vernon, IN 47620",
+      "discovery_source": "local business index",
+      "provider_ref": "turn902978business4",
+      "location_status": "discovered_secondary_listing",
+      "assessment_source_id": "icare.family-snapshot.business-assessments"
+    },
+    {
+      "candidate_id": "business.ruler-foods.princeton-in",
+      "name": "Ruler Foods",
+      "locality": "Princeton, IN",
+      "address": "1503 W Broadway St, Princeton, IN 47670",
+      "discovery_source": "local business index",
+      "provider_ref": "turn902978business5",
+      "location_status": "discovered_secondary_listing",
+      "assessment_source_id": "icare.family-snapshot.business-assessments"
+    },
+    {
+      "candidate_id": "business.carmis-main-street-cafe.carmi-il",
+      "name": "Carmi's Main Street Cafe",
+      "locality": "Carmi, IL",
+      "address": "214 E Main St, Carmi, IL 62821",
+      "discovery_source": "local business index",
+      "provider_ref": "turn902978business6",
+      "location_status": "discovered_secondary_listing",
+      "assessment_source_id": "icare.family-snapshot.business-assessments"
+    },
+    {
+      "candidate_id": "business.jl-hirsch.poseyville-in",
+      "name": "J.L. Hirsch Company",
+      "locality": "Poseyville, IN",
+      "address": "8 W Main St, Poseyville, IN 47633",
+      "discovery_source": "local business index",
+      "provider_ref": "turn902978business7",
+      "location_status": "discovered_secondary_listing",
+      "assessment_source_id": "icare.family-snapshot.business-assessments"
+    },
+    {
+      "candidate_id": "business.ballys-evansville.evansville-in",
+      "name": "Bally's Evansville Casino & Hotel",
+      "locality": "Evansville, IN",
+      "address": "421 NW Riverside Dr, Evansville, IN 47708",
+      "discovery_source": "local business index",
+      "provider_ref": "turn902978business8",
+      "location_status": "discovered_secondary_listing",
+      "assessment_source_id": "icare.family-snapshot.business-assessments"
+    },
+    {
+      "candidate_id": "business.advance-america.evansville-in",
+      "name": "Advance America",
+      "locality": "Evansville, IN",
+      "address": "1355 Covert Ave, Evansville, IN 47714",
+      "discovery_source": "local business index",
+      "provider_ref": "turn902978business9",
+      "location_status": "discovered_secondary_listing",
+      "assessment_source_id": "icare.family-snapshot.business-assessments"
+    },
+    {
+      "candidate_id": "business.beverage-barn.henderson-ky",
+      "name": "Beverage Barn",
+      "locality": "Henderson, KY",
+      "address": "810 N Green St, Henderson, KY 42420",
+      "discovery_source": "local business index",
+      "provider_ref": "turn902978business10",
+      "location_status": "discovered_secondary_listing",
+      "assessment_source_id": "icare.family-snapshot.business-assessments"
+    },
+    {
+      "candidate_id": "business.tnt-vape-shop.henderson-ky",
+      "name": "TNT Vape Shop",
+      "locality": "Henderson, KY",
+      "address": "513 Barret Blvd, Henderson, KY 42420",
+      "discovery_source": "local business index",
+      "provider_ref": "turn622322business0",
+      "location_status": "discovered_secondary_listing",
+      "assessment_source_id": "icare.family-snapshot.business-assessments"
     }
   ]
 }
