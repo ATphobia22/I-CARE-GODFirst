@@ -8,7 +8,7 @@ import pytest
 os.environ["DATABASE_URL"] = "sqlite:///" + os.path.join(
     tempfile.mkdtemp(), "governance-test.db"
 )
-os.environ["ADMIN_TOKEN"] = "governance-test-token"
+os.environ["ADMIN_TOKEN"] = "test-token"
 os.environ["CORS_ORIGINS"] = "http://localhost:8000"
 
 from fastapi.testclient import TestClient
@@ -50,7 +50,7 @@ def isolated_governance_database():
 def create_tenant(name: str, slug: str) -> str:
     response = client.post(
         "/api/admin/tenants",
-        headers={"X-Admin-Token": "governance-test-token"},
+        headers={"X-Admin-Token": "test-token"},
         json={"name": name, "slug": slug},
     )
     assert response.status_code == 201, response.text
@@ -60,7 +60,7 @@ def create_tenant(name: str, slug: str) -> str:
 def create_credential(tenant_id: str, reviewer_id: str, role: str = "reviewer") -> str:
     response = client.post(
         f"/api/admin/tenants/{tenant_id}/credentials",
-        headers={"X-Admin-Token": "governance-test-token"},
+        headers={"X-Admin-Token": "test-token"},
         json={"reviewer_id": reviewer_id, "role": role},
     )
     assert response.status_code == 201, response.text
@@ -97,6 +97,7 @@ def test_public_facility_requires_explicit_opt_in():
             "state_code": "IN",
             "public_facility": True,
             "opt_in_public_listing": False,
+            "source_urls": ["https://example.org/facility"],
         },
     )
 
@@ -111,6 +112,7 @@ def test_public_facility_requires_explicit_opt_in():
             "state_code": "IN",
             "public_facility": True,
             "opt_in_public_listing": True,
+            "source_urls": ["https://example.org/facility"],
         },
     )
     assert missing_consent_evidence.status_code == 422
