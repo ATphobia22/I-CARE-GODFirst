@@ -30,7 +30,8 @@ def test_illinois_package_documents_source_access_boundaries():
     assert "Illinois Open Data Portal" in sources
     assert "Illinois Department of Public Health — Public Health Community Map" in sources
     assert (
-        "Illinois Emergency Management Agency and Office of Homeland Security — Emergency Operations Plan"
+        "Illinois Emergency Management Agency and Office of Homeland Security — "
+        "Emergency Operations Plan"
         in sources
     )
     assert (
