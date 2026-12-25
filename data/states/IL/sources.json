@@ -1,0 +1,94 @@
+[
+  {
+    "name": "U.S. Census Bureau TIGERweb — Illinois counties",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_il.html",
+    "purpose": "Official 2026 BAS27 county names, county FIPS, and five-digit GEOIDs.",
+    "source_type": "federal_primary",
+    "refresh": "Annual/current Census vintage; verified source date 2026-11-30.",
+    "as_of": "2026-11-30"
+  },
+  {
+    "name": "Illinois Open Data Portal",
+    "url": "https://data.illinois.gov/",
+    "purpose": "Official state open-data catalog across health and human services, public safety, local government, education, natural resources, and other agencies.",
+    "source_type": "state_primary",
+    "refresh": "Many portal datasets are updated daily or more often; use each dataset's metadata."
+  },
+  {
+    "name": "Illinois Geospatial Data Clearinghouse",
+    "url": "https://clearinghouse.isgs.illinois.edu/data",
+    "purpose": "State geospatial data catalog hosted by the Illinois State Geological Survey; provides GIS and remote-sensing data used by public agencies, counties, municipalities, and researchers.",
+    "source_type": "state_primary",
+    "refresh": "Dataset-specific metadata and publication dates govern freshness."
+  },
+  {
+    "name": "Illinois Department of Transportation — GIS Data",
+    "url": "https://apps1.dot.illinois.gov/gist2/",
+    "purpose": "Official transportation GIS data and highway-system information with county selection; relevant to roads, bridges, and transport access.",
+    "source_type": "state_primary",
+    "refresh": "Data are year-selectable; check the selected year and IDOT terms before reuse."
+  },
+  {
+    "name": "211 Illinois — Statewide Resource Directory",
+    "url": "https://211illinois.org/",
+    "purpose": "Statewide health and human-services referral directory with public search, call, text, and local resource discovery.",
+    "source_type": "state_resource",
+    "refresh": "211 Illinois describes ongoing directory curation. API access requires an annual paid subscription; no API connection or bulk data license is claimed here."
+  },
+  {
+    "name": "211 Illinois — Directory Management and API Access",
+    "url": "https://211illinois.org/directory-management/",
+    "purpose": "Documents statewide directory curation and paid API subscription terms; establishes the access boundary for any future integration.",
+    "source_type": "state_resource",
+    "refresh": "Partner subscription and contract terms apply; not connected."
+  },
+  {
+    "name": "Illinois Transparency & Accountability Portal",
+    "url": "https://itap.illinois.gov/",
+    "purpose": "Official public reference for state expenditures, contracts, agency programs, professional license lookup, and local-government annual financial reports.",
+    "source_type": "state_primary",
+    "refresh": "Portal service and dataset publication schedules; inspect each dataset's own reporting period."
+  },
+  {
+    "name": "Illinois Secretary of State — 2025–2026 Blue Book County Map",
+    "url": "https://www.ilsos.gov/content/dam/publications/illinois-bluebook/2025-26/map-of-illinois-counties.pdf",
+    "purpose": "Official reference confirming 102 Illinois counties and county seats.",
+    "source_type": "state_primary",
+    "refresh": "Edition-based publication; preserve edition date when using county-seat details."
+  },
+  {
+    "name": "Illinois Department of Public Health — Public Health Community Map",
+    "url": "https://dph.illinois.gov/topics-services/prevention-wellness/patient-safety-quality/il-public-health-community-map.html",
+    "purpose": "Public county/region community health and health-care-access indicators; aggregated planning data, not a directory of operating providers.",
+    "source_type": "state_primary",
+    "refresh": "IDPH states the map is updated annually and sometimes several times per year."
+  },
+  {
+    "name": "Illinois Department of Public Health — IQuery",
+    "url": "https://dph.illinois.gov/data-statistics/iquery.html",
+    "purpose": "County-level public-health data query and planning system; access to the IQuery dashboard requires an Illinois.gov account and local-health-department affiliation.",
+    "source_type": "state_primary_restricted",
+    "refresh": "Use IDPH access and data governance requirements; no automated login or restricted data access is implemented."
+  },
+  {
+    "name": "Illinois Emergency Management Agency and Office of Homeland Security — Emergency Operations Plan",
+    "url": "https://iemaohs.illinois.gov/preparedness/ieop.html",
+    "purpose": "Official statewide emergency-management coordination, response, and recovery framework; identifies the county emergency-management structure.",
+    "source_type": "state_primary",
+    "refresh": "Plan version and publication date are authoritative; this is a planning document, not a live incident feed."
+  },
+  {
+    "name": "Illinois Secretary of State — Online Resources for Illinois Residents",
+    "url": "https://www.ilsos.gov/departments/library/databases/online-resources.html",
+    "purpose": "Official directory of Illinois government agencies, officials, public records, state finance, and resident services.",
+    "source_type": "state_primary",
+    "refresh": "State-maintained directory; confirm each destination agency's current contact and data date."
+  },
+  {
+    "name": "Illinois Department of Public Health — Illinois Disease Surveillance System",
+    "url": "https://dph.illinois.gov/data-statistics/public-data-assets/idss.html",
+    "purpose": "Aggregated public-health surveillance data with city/county and other geographic coverage; not an individual medical record or a facility directory.",
+    "source_type": "state_primary",
+    "refresh": "IDPH lists daily update frequency for this public-data asset; preserve the dataset's own aggregation and privacy limits."
+  }
+]
