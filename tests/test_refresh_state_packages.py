@@ -1,7 +1,6 @@
 """Tests for automatic Census county-package refresh parsing."""
-from scripts.refresh_state_packages import parse_census_counties
-
 import pytest
+from scripts.refresh_state_packages import parse_census_counties
 
 
 HTML = """
