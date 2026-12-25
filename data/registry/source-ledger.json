@@ -1619,8 +1619,16 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT research workflow",
       "action": "added_ID_KS_MD_grant_sources_and_four_opportunities",
-      "commit": "6f28a316049ed87973b1137cca2f8271e9bf67e9",
+      "commit": "971785f5512ffd65c2d43eb76a7b118b0f0419e8",
       "summary": "Registered Idaho Commerce, Workforce Development Council, Parks and Recreation, and DEQ grant/loan sources; Kansas Governor's Grants Program, KDHE Rural Health Transformation, and State Treasurer Community Talent Recruitment; Maryland Governor's Grants Office, InfoPortal, Community Compass, Road to Careers, and Capital Grants & Loans. Added current Idaho DEQ FY2028 LOI, Kansas RHTP Emerging Technology and Pathways to Integration grants, and Maryland Road to Careers FY2027 NOI deadline."
+    },
+    {
+      "event_id": "audit.2026-12-25.034",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "updated_restart_checkpoint_for_33_state_grant_source_coverage",
+      "commit": "62ed909dbdbfede71c8ac74766b4a0848d33914e",
+      "summary": "Updated the save state to 84 canonical source records, 33 states with state-specific funding sources, and 19 dated opportunity snapshots. Idaho, Kansas, and Maryland are now registered; 17 states remain queued."
     }
   ],
   "entity_discoveries": [
