@@ -571,6 +571,36 @@
       "related_source_ids": [
         "icare.family-snapshot.business-assessments"
       ]
+    },
+    {
+      "source_id": "state.MI.leo.funding-hub",
+      "title": "MI Funding Hub",
+      "publisher": "Michigan Department of Labor and Economic Opportunity",
+      "jurisdiction": "MI",
+      "source_class": "state_funding_navigation_and_technical_assistance",
+      "canonical_url": "https://www.michigan.gov/leo/initiatives/mi-funding-hub",
+      "access_method": "Official state information page linking to MI Funding Hub tools",
+      "coverage": "Free technical assistance, grant information, and tools helping communities identify and apply for state and federal funding.",
+      "limitations": "Funding navigation and technical assistance resource; not itself a grant award or universal application portal.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.MI.leo.sparc",
+      "title": "Supporting Pathways and Readiness for Careers (SPARC) 2027 RFP",
+      "publisher": "Michigan Department of Labor and Economic Opportunity, Workforce Development",
+      "jurisdiction": "MI",
+      "source_class": "state_workforce_development_grant_program",
+      "canonical_url": "https://www.michigan.gov/leo/bureaus-agencies/wd/funding-opportunities/2026/sparc",
+      "access_method": "Official program page and EGrAMS application system",
+      "coverage": "Michigan nonprofit organizations expanding career development services for youth facing barriers to employment and postsecondary success.",
+      "limitations": "The December 22, 2026 state notice describes up to $4 million available and a January 7, 2027 3:00 p.m. EST deadline. Verify full RFP, applicant requirements, and EGrAMS registration before applying.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MI.leo.funding-hub"
+      ]
     }
   ],
   "research_queue": [
@@ -786,6 +816,14 @@
       "action": "exposed_positive_impact_framework_through_read_only_api",
       "commit": "67c4beb0a9a78c6778165b09b76ae4573fcbe169",
       "summary": "Added GET /api/impact/framework, loading the canonical version-controlled docs/positive-impact-framework.json. The route validates framework identity, schema version, and exact five-dimension taxonomy and returns a 503 integrity error rather than serving a malformed policy. Added API contract test and registered router in FastAPI."
+    },
+    {
+      "event_id": "audit.2026-12-25.021",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "corrected_michigan_funding_domain_and_registered_sparc_opportunity",
+      "commit": "dd625a3e8ef32e4be746aa97c94e26c40e86e491",
+      "summary": "Separated Michigan Lighthouse Assistance Program from iCARE Lighthouse Test funding: MLAP is a physical historic-lighthouse preservation program and now sits in separate_domain_source_ids. Added the official Michigan MI Funding Hub resource and SPARC 2027 RFP. SPARC is an open opportunity for eligible Michigan nonprofits with a published January 7, 2027 3:00 p.m. EST deadline and up to $4 million available."
     }
   ],
   "entity_discoveries": [
@@ -1233,11 +1271,15 @@
       "state_package_status": "published",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "agency_source_confirmed",
+      "state_grant_research_status": "official_state_funding_hub_and_program_sources_registered",
       "grant_source_ids": [
-        "state.MI.shpo.mlap"
+        "state.MI.leo.funding-hub",
+        "state.MI.leo.sparc"
       ],
-      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+      "next_action": "Expand Michigan agency-specific grant sources and current opportunities; keep physical lighthouse preservation programs in the separate maritime-heritage domain.",
+      "separate_domain_source_ids": [
+        "state.MI.shpo.mlap"
+      ]
     },
     {
       "state_code": "MN",
@@ -1657,6 +1699,26 @@
       "eligible_applicant_types": "See current NOFO; do not infer from the program summary.",
       "project_fit": "Commercial district revitalization in North Carolina.",
       "limitations": "Competitive scoring includes applicant capacity, community need, development approach, leveraged resources, and long-term outcomes. Check the official Round 2 NOFO and portal for applicant and project eligibility.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.MI.sparc.2027",
+      "source_id": "state.MI.leo.sparc",
+      "title": "Supporting Pathways and Readiness for Careers (SPARC) 2027",
+      "funding_agency": "Michigan Department of Labor and Economic Opportunity",
+      "official_opportunity_url": "https://www.michigan.gov/leo/bureaus-agencies/wd/funding-opportunities/2026/sparc",
+      "instrument_type": "grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "total_funding_available_usd": 4000000,
+      "closing_date": "2027-01-07",
+      "closing_time_local": "15:00",
+      "time_zone": "America/Detroit",
+      "eligible_applicant_types": [
+        "Michigan-based nonprofit organizations"
+      ],
+      "project_fit": "Youth career development services for young people facing barriers to employment and postsecondary success.",
+      "limitations": "The full RFP and EGrAMS application instructions govern applicant capacity, program eligibility, required materials, and award decisions. Application must be submitted through EGrAMS by the stated deadline.",
       "last_checked_utc": "2026-12-25"
     }
   ],
