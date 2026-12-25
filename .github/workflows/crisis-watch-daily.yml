@@ -55,3 +55,13 @@ jobs:
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
+      - name: Sync stories into the persistent editorial review database
+        env:
+          ICARE_API_BASE_URL: ${{ secrets.ICARE_API_BASE_URL }}
+          ICARE_ADMIN_TOKEN: ${{ secrets.ICARE_ADMIN_TOKEN }}
+        run: |
+          if [ -n "$ICARE_API_BASE_URL" ] && [ -n "$ICARE_ADMIN_TOKEN" ]; then
+            python scripts/publish_crisis_watch.py
+          else
+            echo "Database sync skipped; versioned Crisis Watch inbox remains available in the repository."
+          fi
