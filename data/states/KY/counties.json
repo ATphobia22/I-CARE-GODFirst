@@ -1,0 +1,722 @@
+[
+  {
+    "geoid": "21001",
+    "state_fips": "21",
+    "county_fips": "001",
+    "name": "Adair County"
+  },
+  {
+    "geoid": "21003",
+    "state_fips": "21",
+    "county_fips": "003",
+    "name": "Allen County"
+  },
+  {
+    "geoid": "21005",
+    "state_fips": "21",
+    "county_fips": "005",
+    "name": "Anderson County"
+  },
+  {
+    "geoid": "21007",
+    "state_fips": "21",
+    "county_fips": "007",
+    "name": "Ballard County"
+  },
+  {
+    "geoid": "21009",
+    "state_fips": "21",
+    "county_fips": "009",
+    "name": "Barren County"
+  },
+  {
+    "geoid": "21011",
+    "state_fips": "21",
+    "county_fips": "011",
+    "name": "Bath County"
+  },
+  {
+    "geoid": "21013",
+    "state_fips": "21",
+    "county_fips": "013",
+    "name": "Bell County"
+  },
+  {
+    "geoid": "21015",
+    "state_fips": "21",
+    "county_fips": "015",
+    "name": "Boone County"
+  },
+  {
+    "geoid": "21017",
+    "state_fips": "21",
+    "county_fips": "017",
+    "name": "Bourbon County"
+  },
+  {
+    "geoid": "21019",
+    "state_fips": "21",
+    "county_fips": "019",
+    "name": "Boyd County"
+  },
+  {
+    "geoid": "21021",
+    "state_fips": "21",
+    "county_fips": "021",
+    "name": "Boyle County"
+  },
+  {
+    "geoid": "21023",
+    "state_fips": "21",
+    "county_fips": "023",
+    "name": "Bracken County"
+  },
+  {
+    "geoid": "21025",
+    "state_fips": "21",
+    "county_fips": "025",
+    "name": "Breathitt County"
+  },
+  {
+    "geoid": "21027",
+    "state_fips": "21",
+    "county_fips": "027",
+    "name": "Breckinridge County"
+  },
+  {
+    "geoid": "21029",
+    "state_fips": "21",
+    "county_fips": "029",
+    "name": "Bullitt County"
+  },
+  {
+    "geoid": "21031",
+    "state_fips": "21",
+    "county_fips": "031",
+    "name": "Butler County"
+  },
+  {
+    "geoid": "21033",
+    "state_fips": "21",
+    "county_fips": "033",
+    "name": "Caldwell County"
+  },
+  {
+    "geoid": "21035",
+    "state_fips": "21",
+    "county_fips": "035",
+    "name": "Calloway County"
+  },
+  {
+    "geoid": "21037",
+    "state_fips": "21",
+    "county_fips": "037",
+    "name": "Campbell County"
+  },
+  {
+    "geoid": "21039",
+    "state_fips": "21",
+    "county_fips": "039",
+    "name": "Carlisle County"
+  },
+  {
+    "geoid": "21041",
+    "state_fips": "21",
+    "county_fips": "041",
+    "name": "Carroll County"
+  },
+  {
+    "geoid": "21043",
+    "state_fips": "21",
+    "county_fips": "043",
+    "name": "Carter County"
+  },
+  {
+    "geoid": "21045",
+    "state_fips": "21",
+    "county_fips": "045",
+    "name": "Casey County"
+  },
+  {
+    "geoid": "21047",
+    "state_fips": "21",
+    "county_fips": "047",
+    "name": "Christian County"
+  },
+  {
+    "geoid": "21049",
+    "state_fips": "21",
+    "county_fips": "049",
+    "name": "Clark County"
+  },
+  {
+    "geoid": "21051",
+    "state_fips": "21",
+    "county_fips": "051",
+    "name": "Clay County"
+  },
+  {
+    "geoid": "21053",
+    "state_fips": "21",
+    "county_fips": "053",
+    "name": "Clinton County"
+  },
+  {
+    "geoid": "21055",
+    "state_fips": "21",
+    "county_fips": "055",
+    "name": "Crittenden County"
+  },
+  {
+    "geoid": "21057",
+    "state_fips": "21",
+    "county_fips": "057",
+    "name": "Cumberland County"
+  },
+  {
+    "geoid": "21059",
+    "state_fips": "21",
+    "county_fips": "059",
+    "name": "Daviess County"
+  },
+  {
+    "geoid": "21061",
+    "state_fips": "21",
+    "county_fips": "061",
+    "name": "Edmonson County"
+  },
+  {
+    "geoid": "21063",
+    "state_fips": "21",
+    "county_fips": "063",
+    "name": "Elliott County"
+  },
+  {
+    "geoid": "21065",
+    "state_fips": "21",
+    "county_fips": "065",
+    "name": "Estill County"
+  },
+  {
+    "geoid": "21067",
+    "state_fips": "21",
+    "county_fips": "067",
+    "name": "Fayette County"
+  },
+  {
+    "geoid": "21069",
+    "state_fips": "21",
+    "county_fips": "069",
+    "name": "Fleming County"
+  },
+  {
+    "geoid": "21071",
+    "state_fips": "21",
+    "county_fips": "071",
+    "name": "Floyd County"
+  },
+  {
+    "geoid": "21073",
+    "state_fips": "21",
+    "county_fips": "073",
+    "name": "Franklin County"
+  },
+  {
+    "geoid": "21075",
+    "state_fips": "21",
+    "county_fips": "075",
+    "name": "Fulton County"
+  },
+  {
+    "geoid": "21077",
+    "state_fips": "21",
+    "county_fips": "077",
+    "name": "Gallatin County"
+  },
+  {
+    "geoid": "21079",
+    "state_fips": "21",
+    "county_fips": "079",
+    "name": "Garrard County"
+  },
+  {
+    "geoid": "21081",
+    "state_fips": "21",
+    "county_fips": "081",
+    "name": "Grant County"
+  },
+  {
+    "geoid": "21083",
+    "state_fips": "21",
+    "county_fips": "083",
+    "name": "Graves County"
+  },
+  {
+    "geoid": "21085",
+    "state_fips": "21",
+    "county_fips": "085",
+    "name": "Grayson County"
+  },
+  {
+    "geoid": "21087",
+    "state_fips": "21",
+    "county_fips": "087",
+    "name": "Green County"
+  },
+  {
+    "geoid": "21089",
+    "state_fips": "21",
+    "county_fips": "089",
+    "name": "Greenup County"
+  },
+  {
+    "geoid": "21091",
+    "state_fips": "21",
+    "county_fips": "091",
+    "name": "Hancock County"
+  },
+  {
+    "geoid": "21093",
+    "state_fips": "21",
+    "county_fips": "093",
+    "name": "Hardin County"
+  },
+  {
+    "geoid": "21095",
+    "state_fips": "21",
+    "county_fips": "095",
+    "name": "Harlan County"
+  },
+  {
+    "geoid": "21097",
+    "state_fips": "21",
+    "county_fips": "097",
+    "name": "Harrison County"
+  },
+  {
+    "geoid": "21099",
+    "state_fips": "21",
+    "county_fips": "099",
+    "name": "Hart County"
+  },
+  {
+    "geoid": "21101",
+    "state_fips": "21",
+    "county_fips": "101",
+    "name": "Henderson County"
+  },
+  {
+    "geoid": "21103",
+    "state_fips": "21",
+    "county_fips": "103",
+    "name": "Henry County"
+  },
+  {
+    "geoid": "21105",
+    "state_fips": "21",
+    "county_fips": "105",
+    "name": "Hickman County"
+  },
+  {
+    "geoid": "21107",
+    "state_fips": "21",
+    "county_fips": "107",
+    "name": "Hopkins County"
+  },
+  {
+    "geoid": "21109",
+    "state_fips": "21",
+    "county_fips": "109",
+    "name": "Jackson County"
+  },
+  {
+    "geoid": "21111",
+    "state_fips": "21",
+    "county_fips": "111",
+    "name": "Jefferson County"
+  },
+  {
+    "geoid": "21113",
+    "state_fips": "21",
+    "county_fips": "113",
+    "name": "Jessamine County"
+  },
+  {
+    "geoid": "21115",
+    "state_fips": "21",
+    "county_fips": "115",
+    "name": "Johnson County"
+  },
+  {
+    "geoid": "21117",
+    "state_fips": "21",
+    "county_fips": "117",
+    "name": "Kenton County"
+  },
+  {
+    "geoid": "21119",
+    "state_fips": "21",
+    "county_fips": "119",
+    "name": "Knott County"
+  },
+  {
+    "geoid": "21121",
+    "state_fips": "21",
+    "county_fips": "121",
+    "name": "Knox County"
+  },
+  {
+    "geoid": "21123",
+    "state_fips": "21",
+    "county_fips": "123",
+    "name": "Larue County"
+  },
+  {
+    "geoid": "21125",
+    "state_fips": "21",
+    "county_fips": "125",
+    "name": "Laurel County"
+  },
+  {
+    "geoid": "21127",
+    "state_fips": "21",
+    "county_fips": "127",
+    "name": "Lawrence County"
+  },
+  {
+    "geoid": "21129",
+    "state_fips": "21",
+    "county_fips": "129",
+    "name": "Lee County"
+  },
+  {
+    "geoid": "21131",
+    "state_fips": "21",
+    "county_fips": "131",
+    "name": "Leslie County"
+  },
+  {
+    "geoid": "21133",
+    "state_fips": "21",
+    "county_fips": "133",
+    "name": "Letcher County"
+  },
+  {
+    "geoid": "21135",
+    "state_fips": "21",
+    "county_fips": "135",
+    "name": "Lewis County"
+  },
+  {
+    "geoid": "21137",
+    "state_fips": "21",
+    "county_fips": "137",
+    "name": "Lincoln County"
+  },
+  {
+    "geoid": "21139",
+    "state_fips": "21",
+    "county_fips": "139",
+    "name": "Livingston County"
+  },
+  {
+    "geoid": "21141",
+    "state_fips": "21",
+    "county_fips": "141",
+    "name": "Logan County"
+  },
+  {
+    "geoid": "21143",
+    "state_fips": "21",
+    "county_fips": "143",
+    "name": "Lyon County"
+  },
+  {
+    "geoid": "21145",
+    "state_fips": "21",
+    "county_fips": "145",
+    "name": "McCracken County"
+  },
+  {
+    "geoid": "21147",
+    "state_fips": "21",
+    "county_fips": "147",
+    "name": "McCreary County"
+  },
+  {
+    "geoid": "21149",
+    "state_fips": "21",
+    "county_fips": "149",
+    "name": "McLean County"
+  },
+  {
+    "geoid": "21151",
+    "state_fips": "21",
+    "county_fips": "151",
+    "name": "Madison County"
+  },
+  {
+    "geoid": "21153",
+    "state_fips": "21",
+    "county_fips": "153",
+    "name": "Magoffin County"
+  },
+  {
+    "geoid": "21155",
+    "state_fips": "21",
+    "county_fips": "155",
+    "name": "Marion County"
+  },
+  {
+    "geoid": "21157",
+    "state_fips": "21",
+    "county_fips": "157",
+    "name": "Marshall County"
+  },
+  {
+    "geoid": "21159",
+    "state_fips": "21",
+    "county_fips": "159",
+    "name": "Martin County"
+  },
+  {
+    "geoid": "21161",
+    "state_fips": "21",
+    "county_fips": "161",
+    "name": "Mason County"
+  },
+  {
+    "geoid": "21163",
+    "state_fips": "21",
+    "county_fips": "163",
+    "name": "Meade County"
+  },
+  {
+    "geoid": "21165",
+    "state_fips": "21",
+    "county_fips": "165",
+    "name": "Menifee County"
+  },
+  {
+    "geoid": "21167",
+    "state_fips": "21",
+    "county_fips": "167",
+    "name": "Mercer County"
+  },
+  {
+    "geoid": "21169",
+    "state_fips": "21",
+    "county_fips": "169",
+    "name": "Metcalfe County"
+  },
+  {
+    "geoid": "21171",
+    "state_fips": "21",
+    "county_fips": "171",
+    "name": "Monroe County"
+  },
+  {
+    "geoid": "21173",
+    "state_fips": "21",
+    "county_fips": "173",
+    "name": "Montgomery County"
+  },
+  {
+    "geoid": "21175",
+    "state_fips": "21",
+    "county_fips": "175",
+    "name": "Morgan County"
+  },
+  {
+    "geoid": "21177",
+    "state_fips": "21",
+    "county_fips": "177",
+    "name": "Muhlenberg County"
+  },
+  {
+    "geoid": "21179",
+    "state_fips": "21",
+    "county_fips": "179",
+    "name": "Nelson County"
+  },
+  {
+    "geoid": "21181",
+    "state_fips": "21",
+    "county_fips": "181",
+    "name": "Nicholas County"
+  },
+  {
+    "geoid": "21183",
+    "state_fips": "21",
+    "county_fips": "183",
+    "name": "Ohio County"
+  },
+  {
+    "geoid": "21185",
+    "state_fips": "21",
+    "county_fips": "185",
+    "name": "Oldham County"
+  },
+  {
+    "geoid": "21187",
+    "state_fips": "21",
+    "county_fips": "187",
+    "name": "Owen County"
+  },
+  {
+    "geoid": "21189",
+    "state_fips": "21",
+    "county_fips": "189",
+    "name": "Owsley County"
+  },
+  {
+    "geoid": "21191",
+    "state_fips": "21",
+    "county_fips": "191",
+    "name": "Pendleton County"
+  },
+  {
+    "geoid": "21193",
+    "state_fips": "21",
+    "county_fips": "193",
+    "name": "Perry County"
+  },
+  {
+    "geoid": "21195",
+    "state_fips": "21",
+    "county_fips": "195",
+    "name": "Pike County"
+  },
+  {
+    "geoid": "21197",
+    "state_fips": "21",
+    "county_fips": "197",
+    "name": "Powell County"
+  },
+  {
+    "geoid": "21199",
+    "state_fips": "21",
+    "county_fips": "199",
+    "name": "Pulaski County"
+  },
+  {
+    "geoid": "21201",
+    "state_fips": "21",
+    "county_fips": "201",
+    "name": "Robertson County"
+  },
+  {
+    "geoid": "21203",
+    "state_fips": "21",
+    "county_fips": "203",
+    "name": "Rockcastle County"
+  },
+  {
+    "geoid": "21205",
+    "state_fips": "21",
+    "county_fips": "205",
+    "name": "Rowan County"
+  },
+  {
+    "geoid": "21207",
+    "state_fips": "21",
+    "county_fips": "207",
+    "name": "Russell County"
+  },
+  {
+    "geoid": "21209",
+    "state_fips": "21",
+    "county_fips": "209",
+    "name": "Scott County"
+  },
+  {
+    "geoid": "21211",
+    "state_fips": "21",
+    "county_fips": "211",
+    "name": "Shelby County"
+  },
+  {
+    "geoid": "21213",
+    "state_fips": "21",
+    "county_fips": "213",
+    "name": "Simpson County"
+  },
+  {
+    "geoid": "21215",
+    "state_fips": "21",
+    "county_fips": "215",
+    "name": "Spencer County"
+  },
+  {
+    "geoid": "21217",
+    "state_fips": "21",
+    "county_fips": "217",
+    "name": "Taylor County"
+  },
+  {
+    "geoid": "21219",
+    "state_fips": "21",
+    "county_fips": "219",
+    "name": "Todd County"
+  },
+  {
+    "geoid": "21221",
+    "state_fips": "21",
+    "county_fips": "221",
+    "name": "Trigg County"
+  },
+  {
+    "geoid": "21223",
+    "state_fips": "21",
+    "county_fips": "223",
+    "name": "Trimble County"
+  },
+  {
+    "geoid": "21225",
+    "state_fips": "21",
+    "county_fips": "225",
+    "name": "Union County"
+  },
+  {
+    "geoid": "21227",
+    "state_fips": "21",
+    "county_fips": "227",
+    "name": "Warren County"
+  },
+  {
+    "geoid": "21229",
+    "state_fips": "21",
+    "county_fips": "229",
+    "name": "Washington County"
+  },
+  {
+    "geoid": "21231",
+    "state_fips": "21",
+    "county_fips": "231",
+    "name": "Wayne County"
+  },
+  {
+    "geoid": "21233",
+    "state_fips": "21",
+    "county_fips": "233",
+    "name": "Webster County"
+  },
+  {
+    "geoid": "21235",
+    "state_fips": "21",
+    "county_fips": "235",
+    "name": "Whitley County"
+  },
+  {
+    "geoid": "21237",
+    "state_fips": "21",
+    "county_fips": "237",
+    "name": "Wolfe County"
+  },
+  {
+    "geoid": "21239",
+    "state_fips": "21",
+    "county_fips": "239",
+    "name": "Woodford County"
+  }
+]
