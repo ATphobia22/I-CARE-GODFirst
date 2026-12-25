@@ -26,6 +26,34 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Alembic migration smoke test
+        run: DATABASE_URL=sqlite:////tmp/icare-ci-migration.db alembic upgrade head
+
+      - name: Seed idempotence and business-jurisdiction smoke test
+        run: |
+          python scripts/seed.py --db sqlite:////tmp/icare-ci-seed.db
+          python scripts/seed.py --db sqlite:////tmp/icare-ci-seed.db
+          python - <<'PY'
+          from sqlalchemy import create_engine, text
+
+          engine = create_engine("sqlite:////tmp/icare-ci-seed.db")
+          with engine.connect() as connection:
+              rows = connection.execute(
+                  text(
+                      "SELECT name, state, assessment_as_of, verification_status "
+                      "FROM businesses ORDER BY name"
+                  )
+              ).all()
+          assert len(rows) == 12, f"expected 12 business assessments, got {len(rows)}"
+          assert {row.state for row in rows} == {"IN", "IL", "KY"}
+          assert all(row.assessment_as_of == "2026-11" for row in rows)
+          assert all(
+              row.verification_status == "historical_snapshot_unverified"
+              for row in rows
+          )
+          print("Seeded 12 historical scorecards with preserved state and provenance.")
+          PY
+
       - name: Lint (ruff)
         run: ruff check .
 
