@@ -1,0 +1,51 @@
+"""Tests for official national data adapters; upstream network is isolated."""
+from fastapi.testclient import TestClient
+
+from backend.app.main import app
+from backend.app.routers import usa
+
+client = TestClient(app)
+
+
+def test_national_source_registry_identifies_official_sources():
+    response = client.get("/api/usa/sources")
+    assert response.status_code == 200
+    body = response.json()
+    assert any(item["name"] == "U.S. Census Bureau TIGERweb" for item in body["sources"])
+    assert "not a confirmed service gap" in body["coverage_policy"]
+
+
+def test_county_endpoint_rejects_invalid_fips():
+    response = client.get("/api/usa/counties?state_fips=Indiana")
+    assert response.status_code == 422
+
+
+def test_county_endpoint_rejects_non_state_fips():
+    response = client.get("/api/usa/counties?state_fips=72")
+    assert response.status_code == 422
+
+
+def test_funding_search_rejects_short_keywords():
+    response = client.get("/api/usa/funding/search?keyword=x")
+    assert response.status_code == 422
+
+
+def test_cache_refresh_requires_admin_token():
+    response = client.post("/api/usa/cache/refresh")
+    assert response.status_code in (401, 503)
+
+
+def test_cache_refresh_clears_cached_items(monkeypatch):
+    monkeypatch.setattr(usa.settings, "admin_token", "test-token")
+    usa._store("test-entry", {"ok": True})
+    response = client.post("/api/usa/cache/refresh", headers={"X-Admin-Token": "test-token"})
+    assert response.status_code == 200
+    assert response.json()["invalidated_entries"] >= 1
+    assert usa._cached("test-entry") is None
+
+
+def test_national_routes_are_registered():
+    paths = {route.path for route in app.routes}
+    assert "/api/usa/states" in paths
+    assert "/api/usa/counties" in paths
+    assert "/api/usa/funding/search" in paths
