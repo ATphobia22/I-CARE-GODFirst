@@ -40,6 +40,13 @@ Canonical source records and research queue are in `data/registry/source-ledger.
 
 The ledger includes initial official federal funding references and official state grant/preservation resources for the eight currently published states. It is not yet a complete 50-state grant catalog.
 
+## 50-state research tracking
+
+- `data/registry/source-ledger.json` now contains a 50-state coverage matrix with separate progress for state packages, Lighthouse Test business research, Love · Grace · Mercy provider research, and state grant source research.
+- 13 states currently have at least one registered state funding source: IN, IL, KY, OH, MI, MN, IA, WI, CA, MA, NV, PA, and WV. This is a starting inventory, not a complete grant catalog. The other 37 states remain queued; their absence is not a finding that no grants exist.
+- National discovery directories registered: United Way 211 locator, Feeding America member food-bank finder, ACF/OCS Community Action association directory, National CAP Find-a-CAP, NPS SHPO directory, and NCSHPO directory. These locate networks or agencies; they do not independently verify each provider.
+- Michigan's Michigan Lighthouse Assistance Program is a physical historic-lighthouse preservation grant, not an iCARE business Lighthouse Test grant. Keep that program and all maritime-heritage data in a separate domain.
+
 ## Active research queues
 
 - All 50 states: Lighthouse Test candidates — `queue.us.all-states.lighthouse-test-businesses`.
