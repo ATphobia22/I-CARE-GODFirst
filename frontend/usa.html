@@ -36,9 +36,18 @@
     .item a{color:#185a39}
     .meta{font-size:.86rem;color:#5b6c61}
     .empty{padding:.9rem;border:1px dashed #b8c8bc;border-radius:9px;color:#526357}
+    .lighthouse-map{width:100%;height:440px;min-height:320px;border:1px solid #d8e1da;border-radius:10px;overflow:hidden;background:#edf2ee}
+    .lighthouse-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.75rem;margin:.8rem 0}
+    .lighthouse-legend{display:flex;gap:1rem;flex-wrap:wrap;margin:.7rem 0;color:#405448;font-size:.9rem}
+    .legend-dot{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;margin-right:.35rem}
+    .legend-positive{background:#18804b}.legend-negative{background:#b54735}
+    .lighthouse-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.25rem .8rem;align-items:center}
+    .lighthouse-card .meta{grid-column:1/-1}
     footer{max-width:1100px;margin:0 auto;padding:1rem 1.25rem 2rem;color:#5b6c61;font-size:.9rem}
     @media(max-width:520px){main{padding:.85rem}.row button{width:100%}}
   </style>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" defer></script>
   <script src="js/usa.js" defer></script>
 </head>
 <body>
@@ -85,6 +94,36 @@
       <div id="grant-list" class="list" aria-live="polite"></div>
     </section>
   </div>
+
+  <section aria-labelledby="lighthouse-title">
+    <h2 id="lighthouse-title">Business Lighthouse Test map</h2>
+    <p class="muted">These pins show the 12 businesses in the historical iCARE scorecard snapshot. The five-dimension assessment evaluates each public offer, not its owner. Location coordinates are secondary geocoding results and are not proof of current operation or independent verification.</p>
+    <div class="lighthouse-controls">
+      <div>
+        <label for="lighthouse-state-filter">State</label>
+        <select id="lighthouse-state-filter">
+          <option value="">All states</option>
+        </select>
+      </div>
+      <div>
+        <label for="lighthouse-verdict-filter">Net verdict</label>
+        <select id="lighthouse-verdict-filter">
+          <option value="">All verdicts</option>
+          <option value="positive">Positive</option>
+          <option value="negative">Negative</option>
+        </select>
+      </div>
+    </div>
+    <div class="lighthouse-legend" aria-label="Map legend">
+      <span><span class="legend-dot legend-positive"></span>Positive assessment</span>
+      <span><span class="legend-dot legend-negative"></span>Negative assessment</span>
+    </div>
+    <p class="meta" id="lighthouse-status" role="status" aria-live="polite">Loading historical Lighthouse Test locations…</p>
+    <div id="lighthouse-map" class="lighthouse-map" role="region" aria-label="Interactive map of iCARE Lighthouse Test business locations"></div>
+    <div id="lighthouse-list" class="list" aria-live="polite">
+      <div class="empty">Business assessment locations will appear after the research ledger loads.</div>
+    </div>
+  </section>
 
   <section aria-labelledby="sources-title">
     <h2 id="sources-title">Official sources and resources</h2>
