@@ -1,8 +1,5 @@
 """Geodesic helpers shared by beacon and provider proximity endpoints."""
 
-import math
-
-
 EARTH_MEAN_RADIUS_KM = 6371.0088
 
 
@@ -13,6 +10,8 @@ def haversine_km(
     longitude_b: float,
 ) -> float:
     """Return great-circle distance in kilometers using the mean Earth radius."""
+    import math
+
     phi_a = math.radians(latitude_a)
     phi_b = math.radians(latitude_b)
     delta_phi = math.radians(latitude_b - latitude_a)
