@@ -63,6 +63,10 @@ jobs:
       - name: Seed-data validation
         run: python scripts/validate-seed.py
 
+      - name: Source ledger integrity validation
+        run: python scripts/validate_source_ledger.py
+
+
       - name: Tests (pytest)
         run: python -m pytest tests/ -q
 
