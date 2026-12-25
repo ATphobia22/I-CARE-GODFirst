@@ -39,6 +39,16 @@ def upgrade() -> None:
     )
     op.execute(
         """
+        INSERT INTO provider_geographies (submission_id, location)
+        SELECT id, ST_SetSRID(ST_MakePoint(longitude, latitude), 4326)::geography
+        FROM provider_submissions
+        WHERE latitude IS NOT NULL AND longitude IS NOT NULL
+        ON CONFLICT (submission_id) DO UPDATE
+        SET location = EXCLUDED.location, updated_at = now()
+        """
+    )
+    op.execute(
+        """
         CREATE TABLE beacon_geographies (
             beacon_id INTEGER PRIMARY KEY
                 REFERENCES beacons(id) ON DELETE CASCADE,
