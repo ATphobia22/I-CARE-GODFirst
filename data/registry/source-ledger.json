@@ -312,6 +312,22 @@
       "action": "committed_domain_contract_and_restart_checkpoint",
       "commit": "cb30eb00db79d1510a3c04ac76d553f269bb7eee",
       "summary": "Added docs/ICARE-LIGHTHOUSE-AND-CRISIS-WATCH.md and docs/PROJECT-STATE.md on main. Established canonical source IDs, deduplication rules, federal and eight-state funding source records, and five national research queues in data/registry/source-ledger.json. No business score or verification status was changed."
+    },
+    {
+      "event_id": "audit.2026-12-25.004",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "discovered_locations_for_historical_lighthouse_test_businesses",
+      "commit": "cb0c4c9c6043171eb2743dfb01c026070149cca5",
+      "summary": "Ran structured local-business discovery for the 12 businesses in data/seed/businesses.json across Mount Vernon IN, Princeton IN, Carmi IL, Poseyville IN, Evansville IN, and Henderson KY. Search results returned address-level candidates for all 12; TNT Vape Shop in Henderson was separately corroborated by multiple directory search results. Discovery records are not independent verification and do not change historical iCARE scores, verdicts, or verified status. Provider lookup refs are in this conversation's tool results; they are not durable evidence URLs."
+    },
+    {
+      "event_id": "audit.2026-12-25.005",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "registered_multi_engine_source_research_results",
+      "commit": "cb0c4c9c6043171eb2743dfb01c026070149cca5",
+      "summary": "Added official federal funding source records and state funding/preservation sources for IN, IL, KY, OH, MI, MN, IA, and WI to the canonical ledger. Confirmed distinct instrument classifications including WIFIA loan financing and Michigan lighthouse preservation grant cycle whose FY2027 application deadline had passed by 2026-12-25. Multi-engine lighthouse/heritage research is intentionally kept outside the iCARE Lighthouse Test domain."
     }
   ]
 }
