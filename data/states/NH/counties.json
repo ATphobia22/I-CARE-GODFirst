@@ -1,0 +1,12 @@
+[
+  {"geoid": "33001", "state_fips": "33", "county_fips": "001", "name": "Belknap County"},
+  {"geoid": "33003", "state_fips": "33", "county_fips": "003", "name": "Carroll County"},
+  {"geoid": "33005", "state_fips": "33", "county_fips": "005", "name": "Cheshire County"},
+  {"geoid": "33007", "state_fips": "33", "county_fips": "007", "name": "Co\u00f6s County"},
+  {"geoid": "33009", "state_fips": "33", "county_fips": "009", "name": "Grafton County"},
+  {"geoid": "33011", "state_fips": "33", "county_fips": "011", "name": "Hillsborough County"},
+  {"geoid": "33013", "state_fips": "33", "county_fips": "013", "name": "Merrimack County"},
+  {"geoid": "33015", "state_fips": "33", "county_fips": "015", "name": "Rockingham County"},
+  {"geoid": "33017", "state_fips": "33", "county_fips": "017", "name": "Strafford County"},
+  {"geoid": "33019", "state_fips": "33", "county_fips": "019", "name": "Sullivan County"}
+]

@@ -1,0 +1,16 @@
+[
+  {"geoid": "50001", "state_fips": "50", "county_fips": "001", "name": "Addison County"},
+  {"geoid": "50003", "state_fips": "50", "county_fips": "003", "name": "Bennington County"},
+  {"geoid": "50005", "state_fips": "50", "county_fips": "005", "name": "Caledonia County"},
+  {"geoid": "50007", "state_fips": "50", "county_fips": "007", "name": "Chittenden County"},
+  {"geoid": "50009", "state_fips": "50", "county_fips": "009", "name": "Essex County"},
+  {"geoid": "50011", "state_fips": "50", "county_fips": "011", "name": "Franklin County"},
+  {"geoid": "50013", "state_fips": "50", "county_fips": "013", "name": "Grand Isle County"},
+  {"geoid": "50015", "state_fips": "50", "county_fips": "015", "name": "Lamoille County"},
+  {"geoid": "50017", "state_fips": "50", "county_fips": "017", "name": "Orange County"},
+  {"geoid": "50019", "state_fips": "50", "county_fips": "019", "name": "Orleans County"},
+  {"geoid": "50021", "state_fips": "50", "county_fips": "021", "name": "Rutland County"},
+  {"geoid": "50023", "state_fips": "50", "county_fips": "023", "name": "Washington County"},
+  {"geoid": "50025", "state_fips": "50", "county_fips": "025", "name": "Windham County"},
+  {"geoid": "50027", "state_fips": "50", "county_fips": "027", "name": "Windsor County"}
+]
