@@ -392,7 +392,10 @@ def test_service_beacon_requires_pillar_and_only_publishes_after_independent_rev
     review_payload = {
         "decision": "approve",
         "evidence_urls": ["https://example.org/hope-pantry/about"],
-        "rationale": "The primary source confirms the provider identity, services, and public offer.",
+        "rationale": (
+            "The primary source confirms the provider identity, services, "
+            "and public offer."
+        ),
     }
     review_path = f"/api/provider-submissions/{submission_id}/reviews"
     first = client.post(
