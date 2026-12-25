@@ -2405,6 +2405,36 @@
       "last_checked_utc": "2026-12-25",
       "verification_status": "official_api_documentation_reviewed",
       "related_source_ids": []
+    },
+    {
+      "source_id": "legacy.tri-state.beacon-snapshot",
+      "title": "iCARE Tri-State legacy beacon snapshot",
+      "publisher": "iCARE legacy application",
+      "jurisdiction": "Indiana, Illinois, and Kentucky",
+      "source_class": "legacy_application_export",
+      "canonical_url": "https://github.com/ATphobia22/I-CARE-GODFirst/blob/main/data/seed/beacons.json",
+      "access_method": "Version-controlled legacy seed export; 61 beacon records with location and category fields.",
+      "coverage": "Historical Love, Grace, Mercy beacon network reported by the original iCARE app as 61 verified beacons across 22 towns.",
+      "limitations": "The exported rows do not preserve per-record verification dates or evidence URLs. The enterprise registry preserves the legacy verified claim but marks all records pending current independent re-verification. Pillar assignments are candidates pending editorial confirmation.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "legacy_snapshot_imported_requires_enterprise_reverification",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "legacy.tri-state.directory-snapshot",
+      "title": "iCARE Tri-State legacy resource directory snapshot",
+      "publisher": "iCARE legacy application",
+      "jurisdiction": "Indiana, Illinois, and Kentucky",
+      "source_class": "legacy_application_export",
+      "canonical_url": "https://github.com/ATphobia22/I-CARE-GODFirst/blob/main/data/seed/directories.json",
+      "access_method": "Version-controlled legacy seed export; 216 directory records with category, source, and legacy verification metadata.",
+      "coverage": "Historical food, faith, housing, family, health, learning, youth, senior, and community resource directory.",
+      "limitations": "Legacy directory status and verification dates are retained as provenance only. They do not establish current enterprise verification, availability, capacity, or public-facility opt-in.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "legacy_snapshot_imported_requires_enterprise_reverification",
+      "related_source_ids": [
+        "legacy.tri-state.beacon-snapshot"
+      ]
     }
   ],
   "research_queue": [
@@ -2944,6 +2974,14 @@
       "action": "registered_daily_regional_crisis_watch_news_discovery",
       "commit": "e67c2536199497fc5f5682358f31d64037b10223",
       "summary": "Registered the GDELT DOC 2.0 API as a national discovery source; added a daily scheduled and manual regional ingestion workflow, stable URL hashing and deduplication, run manifests, an index, a no-auto-scoring validator, and tests. The pipeline separates hard-story signals from positive-opportunity discovery across four U.S. regions. All articles remain pending editorial review; geographic attribution is query-match-only."
+    },
+    {
+      "event_id": "audit.2026-12-25.063",
+      "timestamp_utc": "2026-12-25T23:55:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "registered_legacy_love_grace_mercy_snapshot_and_deduplicated_registry",
+      "commit": "16ba2dcc174882d94c238720e9cad2996b58178f",
+      "summary": "Registered the 61-record legacy beacon snapshot and 216-record legacy directory snapshot as separate provenance sources. Built a deterministic deduplicated Love, Grace, Mercy registry containing 277 source records, 259 merged entities, and 61 geocoded entities. Pillar labels remain editorial candidates; all legacy entities require enterprise re-verification; no new Lighthouse scores or verdicts were fabricated."
     }
   ],
   "entity_discoveries": [
