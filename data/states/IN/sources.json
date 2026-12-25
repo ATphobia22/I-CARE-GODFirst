@@ -1,0 +1,52 @@
+[
+  {
+    "name": "U.S. Census Bureau TIGERweb — Indiana counties",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_in.html",
+    "purpose": "Official 2026 BAS27 county names, county FIPS, and five-digit GEOIDs.",
+    "source_type": "federal_primary",
+    "refresh": "Annual/current Census vintage; verify before replacing snapshot.",
+    "as_of": "2026-11-30"
+  },
+  {
+    "name": "IndianaMap — Geospatial Open Data Portal",
+    "url": "https://www.indianamap.org/",
+    "purpose": "Statewide geospatial data catalog and map viewer for boundaries, transportation, utilities, environment, health, and other themes.",
+    "source_type": "state_primary",
+    "refresh": "Catalog and linked services; inspect each dataset's metadata and update date."
+  },
+  {
+    "name": "Indiana Geographic Information Office — Current Administrative Boundaries",
+    "url": "https://gisdata.in.gov/server/rest/services/Hosted/Administrative_Boundaries_of_Indiana_Current/FeatureServer",
+    "purpose": "Official state/local administrative boundary feature service.",
+    "source_type": "state_primary",
+    "refresh": "IGIO reports its 2025 Data Harvest web services automatically refresh annually."
+  },
+  {
+    "name": "Indiana Geographic Information Office — Address Points",
+    "url": "https://gisdata.in.gov/server/rest/services/Hosted/Address_Points_of_Indiana_Current/FeatureServer",
+    "purpose": "Statewide address-point reference service; supports geocoding and location validation, not facility verification.",
+    "source_type": "state_primary",
+    "refresh": "IGIO reports its 2025 Data Harvest web services automatically refresh annually."
+  },
+  {
+    "name": "Indiana Geographic Information Office — State Geocoder",
+    "url": "https://gisdata.in.gov/server/rest/services/Geocode/State_Geocoder_MultiRole_WGS84/GeocodeServer",
+    "purpose": "Official statewide address geocoding service; use only to resolve address candidates, not to certify a facility.",
+    "source_type": "state_primary",
+    "refresh": "Service-managed; verify locator metadata and response freshness."
+  },
+  {
+    "name": "Indiana FSSA — Indiana 211",
+    "url": "https://www.in.gov/fssa/indiana-211/",
+    "purpose": "Official human-services referral resource and access channel for Indiana residents; no public API is asserted by this package.",
+    "source_type": "state_primary",
+    "refresh": "Provider-maintained resource directory; validate individual records with the provider."
+  },
+  {
+    "name": "Indiana Department of Homeland Security — Data and Statistics",
+    "url": "https://www.in.gov/dhs/data-and-dashboards/data-and-statistics/",
+    "purpose": "Official public safety, emergency management, fire/EMS and related data/statistics reference.",
+    "source_type": "state_primary",
+    "refresh": "Agency publication schedule; inspect dataset-level dates."
+  }
+]
