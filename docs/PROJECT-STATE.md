@@ -103,6 +103,8 @@ The canonical entries are in `data/registry/source-ledger.json`; these are leads
 
 **Vermont 2027 Land and Water Conservation Fund** — applications due January 31, 2027; eligible municipal, tribal, and state agency applicants; 50% match.
 
+**Oregon STIF Formula Fund** — Oregon Department of Transportation public transportation grant; final application submission deadline January 14, 2027. Applicant qualification and STIF plan rules must be confirmed from ODOT guidance.
+
 All deadlines and status must be refreshed from the official opportunity page before an applicant acts.
 
 ## Active research queues
