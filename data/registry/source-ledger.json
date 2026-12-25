@@ -2862,6 +2862,14 @@
       "action": "updated_checkpoint_for_153_sources_and_national_business_discovery",
       "commit": "4d31834d6112e787ab19ccab80bc18044195569c",
       "summary": "Updated handoff to 153 canonical source records, including national B Corp, worker-cooperative, USDA local-food, Main Street America, and CDFI discovery directories. These sources are for candidate discovery only; no score or verdict is inferred from certification or directory membership."
+    },
+    {
+      "event_id": "audit.2026-12-25.054",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT data-integrity workflow",
+      "action": "reran_50_state_source_and_business_candidate_deduplication_audit",
+      "commit": "ef6da3e3827d6e684b4995b53330e0cdab6625b8",
+      "summary": "Post-expansion integrity audit: 153 source records with zero duplicate source IDs and zero duplicate canonical URLs; exactly 50 unique state rows and no state missing grant-source registrations; 19 unique geocoded business-location candidates with no invalid coordinate ranges; 12 historical scorecards, seven pending candidates; 46 unique funding opportunity IDs. The source ledger remains the canonical restart and duplicate-prevention record."
     }
   ],
   "entity_discoveries": [
