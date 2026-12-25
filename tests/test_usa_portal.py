@@ -21,3 +21,10 @@ def test_usa_portal_explains_evidence_boundaries():
     assert "not a government agency" in page
     assert "not proof of facility presence" in page
     assert "not a service-gap determination" in page
+
+def test_usa_portal_renders_untrusted_api_data_as_text():
+    script = (ROOT / "frontend" / "js" / "usa.js").read_text(encoding="utf-8")
+
+    assert "textContent" in script
+    assert "innerHTML" not in script
+    assert 'rel = "noopener noreferrer"' in script
