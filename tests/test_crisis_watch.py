@@ -11,6 +11,7 @@ from scripts.ingest_crisis_watch import (
     ingest_articles,
     normalize_article,
 )
+from scripts.publish_crisis_watch import build_import_batch
 from scripts.validate_crisis_watch import validate_crisis_watch
 
 
@@ -145,3 +146,29 @@ def test_validator_rejects_scores_on_unreviewed_story(tmp_path: Path):
 
     errors = validate_crisis_watch(tmp_path)
     assert any("unreviewed story contains numeric scores" in error for error in errors)
+
+
+
+def test_database_publisher_exports_only_provenance_fields(tmp_path: Path):
+    article = {
+        "url": "https://news.example.org/story",
+        "title": "Community recovery program opens",
+        "seendate": "20261225T120000Z",
+        "domain": "news.example.org",
+        "sourcecountry": "US",
+        "language": "English",
+    }
+    ingest_articles(
+        tmp_path,
+        [(article, "Midwest", "positive_opportunity", ["IL", "IN"])],
+        now=datetime(2026, 12, 25, 12, 30, tzinfo=timezone.utc),
+    )
+
+    batch = build_import_batch(tmp_path)
+
+    assert len(batch) == 1
+    assert batch[0]["story_id"]
+    assert batch[0]["source_url"] == "https://news.example.org/story"
+    assert batch[0]["geographic_attribution"] == "regional_query_match_only"
+    assert "numeric_scores" not in batch[0]
+    assert "impact_dimensions" not in batch[0]
