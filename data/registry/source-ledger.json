@@ -1121,6 +1121,15 @@
       "action": "updated_restart_checkpoint_for_23_state_funding_source_coverage",
       "commit": "a4d3e152dcfa58bc0e974b271594da01e359f370",
       "summary": "Updated the durable handoff to 55 canonical source records, 23 states with state-specific grant sources, and 12 dated opportunity snapshots. Added Arizona, Louisiana, and Vermont opportunity dates and eligibility constraints. 27 states remain in the state-specific research queue."
+    },
+    {
+      "event_id": "audit.2026-12-25.028",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "GitHub Actions CI",
+      "action": "verified_Lighthouse_API_map_funding_register_and_database_smoke_tests",
+      "commit": "fc0c0e14fddced25d525eaade06f4ef89d6104c5",
+      "workflow_run_id": 51856168015,
+      "summary": "CI run 51856168015 completed successfully on the code revision that introduced the state/federal funding register. Results: Ruff passed; mypy passed; seed validation passed; 78 pytest tests passed; Alembic migration smoke test passed; business seed idempotence and IN/IL/KY state/vintage assertions passed; USA portal JavaScript syntax passed; secret scan passed; Docker build (no push) passed. Later changes after this tested revision are source-ledger and documentation updates; a final run for the newest data snapshot is queued."
     }
   ],
   "entity_discoveries": [
