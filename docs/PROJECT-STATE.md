@@ -75,6 +75,11 @@ Canonical source records and research queue are in `data/registry/source-ledger.
 
 The ledger includes initial official federal funding references and official state grant/preservation resources for the eight currently published states. It is not yet a complete 50-state grant catalog.
 
+## National business-discovery sources
+
+- The source ledger now includes B Lab Certified B Corps, U.S. worker cooperatives/democratic workplaces, USDA Local Food Directories (farmers markets, CSAs, food hubs, agritourism, on-farm markets), Main Street America communities, U.S. Treasury certified CDFIs/CIMS mapping, and the OFN CDFI locator.
+- These are candidate-discovery sources only. Certification, membership, location, or directory presence does not generate a Lighthouse score or a positive verdict. Candidate records remain unscored until their public offers are reviewed against the five dimensions.
+
 ## Registry integrity checkpoint
 
 - Deduplication audit: 146 source records, zero duplicate source IDs, zero duplicate canonical URLs, 50 unique state rows with no missing state grant-source registrations, 19 unique geocoded business-location candidates with valid coordinate ranges, 46 unique funding opportunity IDs, and 51 audit events before the integrity event was appended.
