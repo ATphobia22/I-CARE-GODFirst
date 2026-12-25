@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "icare-godfirst-usa-source-ledger",
+  "purpose": "Canonical source registry and deduplication ledger for iCARE Lighthouse Test, Love-Grace-Mercy community beacons, Crisis Watch context, and state/federal funding discovery.",
+  "policy": {
+    "canonical_identity": "Prefer canonical URL after removing tracking parameters and normalizing scheme/host/path; retain the publisher's canonical landing URL and exact API/download endpoint as separate records when they are materially distinct resources.",
+    "deduplication": "Do not create a second source record for the same canonical URL and publisher. Add coverage, search terms, aliases, and state mappings to the existing record. Similar but distinct program pages remain separate records and are linked by related_source_ids.",
+    "evidence": "Record only facts stated by the source. Never infer service availability, public access, eligibility, award status, operating status, geographic completeness, or a Lighthouse score.",
+    "verification": "A source being official does not independently verify an individual business, organization, address, program, or current service. Lighthouse Test scores are editorial assessments of a public offer, not owner reviews.",
+    "coverage": "An absent record is not evidence of a service gap. Formal gap classification requires a completed, scoped, independently reviewed, approved survey.",
+    "history": "Never overwrite prior evidence silently. Append a new audit event and retain previous observed values, timestamps, and source versions."
+  },
+  "source_records": [
+    {
+      "source_id": "federal.grants.gov.search2",
+      "title": "Grants.gov public opportunity search API",
+      "publisher": "U.S. Department of Health and Human Services / Grants.gov",
+      "jurisdiction": "US",
+      "source_class": "federal_grant_discovery_api",
+      "canonical_url": "https://www.grants.gov/api/api-guide",
+      "endpoint_url": "https://api.grants.gov/v1/api/search2",
+      "access_method": "Public POST JSON API",
+      "update_frequency": "Live opportunity search; opportunity records may change; verify full package before action.",
+      "coverage": "Federal discretionary grant opportunity discovery.",
+      "limitations": "Search results are leads only. The official opportunity package controls eligibility, applicant types, match, allowable costs, amendments, and deadline.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "federal.sam.assistance-listings",
+      "title": "SAM.gov Assistance Listings",
+      "publisher": "U.S. General Services Administration",
+      "jurisdiction": "US",
+      "source_class": "federal_assistance_program_catalog",
+      "canonical_url": "https://sam.gov/content/assistance-listings",
+      "access_method": "Public web catalog",
+      "update_frequency": "Program-level records; check source record for current revision.",
+      "coverage": "Federal domestic assistance programs and program descriptions.",
+      "limitations": "An Assistance Listing is not itself an open funding opportunity or a guarantee of eligibility.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "discovery_candidate_official",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "federal.usda.community-facilities",
+      "title": "Community Facilities Direct Loan & Grant Program",
+      "publisher": "USDA Rural Development",
+      "jurisdiction": "US",
+      "source_class": "federal_grant_and_loan_program",
+      "canonical_url": "https://www.rd.usda.gov/programs-services/community-facilities",
+      "access_method": "Official program page and local Rural Development offices",
+      "update_frequency": "Program guidance and notices may change; confirm current state office guidance.",
+      "coverage": "Eligible essential community facilities in rural areas.",
+      "limitations": "Eligibility depends on applicant, rural location, facility purpose, financial capacity, and current program rules.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_reference",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "federal.epa.wifia",
+      "title": "Water Infrastructure Finance and Innovation Act (WIFIA)",
+      "publisher": "U.S. Environmental Protection Agency",
+      "jurisdiction": "US",
+      "source_class": "federal_loan_financing",
+      "canonical_url": "https://www.epa.gov/wifia",
+      "access_method": "Official program page and application materials",
+      "update_frequency": "Funding rounds and program guidance change; verify current solicitation.",
+      "coverage": "Eligible water and wastewater infrastructure projects.",
+      "limitations": "WIFIA is credit/loan financing, not a general-purpose grant.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_reference",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "federal.fema.hma",
+      "title": "Hazard Mitigation Assistance",
+      "publisher": "Federal Emergency Management Agency",
+      "jurisdiction": "US",
+      "source_class": "federal_grant_program_family",
+      "canonical_url": "https://www.fema.gov/grants/mitigation",
+      "access_method": "Official program page and FEMA grant systems",
+      "update_frequency": "Program notices, disaster declarations, and application windows vary.",
+      "coverage": "Eligible hazard mitigation planning and projects.",
+      "limitations": "Program-specific applicant, cost-share, hazard, and declaration rules apply; verify current notices.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_reference",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.IN.isda.grants",
+      "title": "Indiana State Department of Agriculture Grants & Funding Opportunities",
+      "publisher": "Indiana State Department of Agriculture",
+      "jurisdiction": "IN",
+      "source_class": "state_grant_program_directory",
+      "canonical_url": "https://www.in.gov/isda/grants-and-funding-opportunities",
+      "endpoint_url": "https://in-lg.my.site.com/Grants/s/",
+      "access_method": "Official program directory and program-specific grants management portal",
+      "update_frequency": "Program-specific; portal accounts may be available only while a program is accepting applications.",
+      "coverage": "Indiana agriculture, food systems, conservation, and related ISDA grant programs.",
+      "limitations": "Agency-specific, not a complete statewide directory of all Indiana grant programs.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.IL.gata.grants",
+      "title": "Illinois Grants / Grant Accountability and Transparency Act portal",
+      "publisher": "Illinois Governor's Office of Management and Budget / State of Illinois",
+      "jurisdiction": "IL",
+      "source_class": "state_grant_directory_and_management",
+      "canonical_url": "https://grants.illinois.gov/",
+      "endpoint_url": "https://grants.illinois.gov/grants/csfa.html",
+      "access_method": "Public Catalog of State Financial Assistance and grantee portal",
+      "update_frequency": "Catalog and notices change as agencies post programs and opportunities.",
+      "coverage": "State of Illinois financial assistance programs, active funding opportunities, and grantee resources.",
+      "limitations": "The CSFA is the state assistance catalog; eligibility and live application status must be checked on the individual program notice.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.KY.dlg.grants",
+      "title": "Kentucky Energy and Environment / Local Government Grants Management Portal",
+      "publisher": "Kentucky Department for Local Government / Commonwealth of Kentucky",
+      "jurisdiction": "KY",
+      "source_class": "state_grant_portal",
+      "canonical_url": "https://www.dlgportal.ky.gov/en-US/",
+      "endpoint_url": "https://www.dlgportal.ky.gov/en-US/grants/",
+      "access_method": "Official grants management portal",
+      "update_frequency": "Program-specific; verify each opportunity page.",
+      "coverage": "State and federal grant opportunities and local-government resources surfaced through DLG.",
+      "limitations": "Not a universal catalog for every Kentucky agency or private foundation.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.OH.grants.partnership",
+      "title": "Ohio Grants Partnership Funding Opportunities",
+      "publisher": "State of Ohio",
+      "jurisdiction": "OH",
+      "source_class": "state_grant_opportunity_directory",
+      "canonical_url": "https://grants.ohio.gov/funding-opportunities/find-current-opportunities",
+      "endpoint_url": "https://grantsportal.ohio.gov/",
+      "access_method": "Official public opportunity directory and application portal",
+      "update_frequency": "Opportunity-specific; deadlines and status change frequently.",
+      "coverage": "Ohio state agency funding opportunities across eligible applicant types.",
+      "limitations": "Each opportunity has its own eligible applicants, deadlines, and program rules.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.MI.shpo.mlap",
+      "title": "Michigan Lighthouse Assistance Program / Save Our Lights",
+      "publisher": "Michigan State Historic Preservation Office, Michigan Economic Development Corporation / State of Michigan",
+      "jurisdiction": "MI",
+      "source_class": "state_historic_lighthouse_preservation_grant",
+      "canonical_url": "https://www.miplace.org/historic-preservation/",
+      "endpoint_url": "https://www.michigan.gov/saveourlights",
+      "access_method": "Official SHPO program information and annual grant manual",
+      "update_frequency": "Annual program cycle; verify current manual and deadline.",
+      "coverage": "Competitive matching grants for historic lighthouse rehabilitation and repair in Michigan.",
+      "limitations": "The FY2027 manual states applications were due November 20, 2026; that deadline has passed as of this ledger date. Do not present that cycle as open.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.MN.grants.find",
+      "title": "Minnesota Grants - Find a Grant",
+      "publisher": "Minnesota Office of Grants Management / State of Minnesota",
+      "jurisdiction": "MN",
+      "source_class": "state_grant_opportunity_directory",
+      "canonical_url": "https://mn.gov/grants/find",
+      "endpoint_url": "https://mn.gov/grants/find/find-grants.jsp",
+      "access_method": "Official searchable state grant portal",
+      "update_frequency": "Agency opportunity listings change as notices are published.",
+      "coverage": "Single entry point for Minnesota state grant opportunities by agency and topic.",
+      "limitations": "Applicants are directed to the administering agency for full requirements and application details.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MN.shpo.clg",
+        "state.MN.mnhs.legacy"
+      ]
+    },
+    {
+      "source_id": "state.MN.shpo.clg",
+      "title": "Minnesota Certified Local Government Grants",
+      "publisher": "Minnesota State Historic Preservation Office",
+      "jurisdiction": "MN",
+      "source_class": "historic_preservation_grant",
+      "canonical_url": "https://mn.gov/admin/shpo/preservation/clg-grants/index.jsp",
+      "access_method": "Official program page and grant manual",
+      "update_frequency": "Annual federal Historic Preservation Fund cycle.",
+      "coverage": "Historic preservation planning and survey projects for eligible Certified Local Governments.",
+      "limitations": "The FY2027 page states this program does not fund capital improvements or bricks-and-mortar projects; its published draft and final deadlines are cycle-specific.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MN.grants.find"
+      ]
+    },
+    {
+      "source_id": "state.MN.mnhs.legacy",
+      "title": "Minnesota Historical and Cultural Heritage Grants",
+      "publisher": "Minnesota Historical Society",
+      "jurisdiction": "MN",
+      "source_class": "state_historic_and_cultural_grant",
+      "canonical_url": "https://www.mnhs.org/preservation/legacy-grants",
+      "access_method": "Official program page and application materials",
+      "update_frequency": "Program-cycle based; verify current application round.",
+      "coverage": "Preservation of Minnesota history and culture through the Arts and Cultural Heritage Fund.",
+      "limitations": "Program-specific applicant and project requirements apply; not a general-purpose capital grant.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MN.grants.find"
+      ]
+    },
+    {
+      "source_id": "state.IA.iowagrants",
+      "title": "IowaGrants",
+      "publisher": "State of Iowa",
+      "jurisdiction": "IA",
+      "source_class": "state_grant_management_portal",
+      "canonical_url": "https://www.iowagrants.gov/",
+      "access_method": "Official grant management portal with state single sign-on",
+      "update_frequency": "Program-specific; portal announcements and opportunities vary.",
+      "coverage": "State-administered grant programs using the IowaGrants platform.",
+      "limitations": "A portal login may be required for applications; not every federal, local, or private funding opportunity is necessarily listed.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.WI.wisconsin-historical-society.funding",
+      "title": "Wisconsin Historical Society Grants & Funding",
+      "publisher": "Wisconsin Historical Society / Wisconsin State Historic Preservation Office",
+      "jurisdiction": "WI",
+      "source_class": "state_historic_preservation_funding_resource",
+      "canonical_url": "https://www.wisconsinhistory.org/preserve/grants-funding",
+      "access_method": "Official program guidance and grant links",
+      "update_frequency": "Program-specific; confirm current grant cycle on linked program pages.",
+      "coverage": "Historic preservation funding guidance, including Certified Local Government grants and historic rehabilitation tax credits.",
+      "limitations": "This is a preservation funding resource, not a single comprehensive statewide grant application portal.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    }
+  ],
+  "research_queue": [
+    {
+      "queue_id": "queue.us.all-states.lighthouse-test-businesses",
+      "scope": "All 50 states",
+      "task": "Discover public-offer businesses and community organizations eligible for iCARE assessment; independently verify current identity, location, operating status, and public offer; do not score without documented editorial evidence.",
+      "status": "not_started",
+      "dedup_key": "lighthouse-test|state|normalized-entity-name|locality"
+    },
+    {
+      "queue_id": "queue.us.all-states.love-grace-mercy-beacons",
+      "scope": "All 50 states",
+      "task": "Discover Love, Grace, and Mercy service beacons, record provider coverage and eligibility, and independently verify contact/location and current service information.",
+      "status": "not_started",
+      "dedup_key": "community-beacon|state|normalized-entity-name|locality"
+    },
+    {
+      "queue_id": "queue.us.all-states.state-grants",
+      "scope": "All 50 states",
+      "task": "Identify each state's central grant portal and agency-specific funding sources; link program-specific notices to official source records.",
+      "status": "in_progress",
+      "dedup_key": "state-grant-source|state-code|canonical-url"
+    },
+    {
+      "queue_id": "queue.us.federal-grants",
+      "scope": "Federal",
+      "task": "Index official federal grant and financing sources, opportunity APIs, assistance listings, agency program pages, and application systems; separate grants from loans and tax credits.",
+      "status": "in_progress",
+      "dedup_key": "federal-funding-source|agency|program|canonical-url"
+    },
+    {
+      "queue_id": "queue.us.crisis-watch",
+      "scope": "All 50 states",
+      "task": "Define evidence-backed daily regional news workflow, impact dimensions, horizons, forgiveness-first language, and editorial review. Do not invent numerical rubric.",
+      "status": "not_started",
+      "dedup_key": "crisis-watch|source-url|story-canonical-url"
+    }
+  ],
+  "audit_events": [
+    {
+      "event_id": "audit.2026-12-25.001",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "created_source_ledger_baseline",
+      "commit": "520a14f5e0e55c5b01846d000f0253c3c170d2db",
+      "summary": "Established canonical source IDs, URL-based deduplication policy, official state/federal grant sources found during multi-engine research, and explicit research queues. Existing eight state packages remain unchanged."
+    },
+    {
+      "event_id": "audit.2026-12-25.002",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "corrected_lighthouse_domain_definition",
+      "commit": "520a14f5e0e55c5b01846d000f0253c3c170d2db",
+      "summary": "Lighthouse Test means an iCARE editorial assessment of a business public offer across five dimensions plus separate Lighthouse score and net verdict. Physical navigational lighthouse data is a separate heritage/transportation dataset and is not a community lighthouse."
+    }
+  ]
+}
