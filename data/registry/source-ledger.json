@@ -1633,6 +1633,165 @@
       "related_source_ids": [
         "state.NE.ded.programs"
       ]
+    },
+    {
+      "source_id": "state.ND.webgrants",
+      "title": "North Dakota WebGrants",
+      "publisher": "State of North Dakota",
+      "jurisdiction": "ND",
+      "source_class": "statewide_grant_management_portal",
+      "canonical_url": "https://grants.nd.gov/",
+      "access_method": "Official WebGrants opportunity search and grant application system",
+      "coverage": "State grant opportunities and grant management for North Dakota agencies; Department of Public Instruction opportunities have moved to a separate portal.",
+      "limitations": "Applicant must complete NDLogin account setup before WebGrants access; some agencies use separate grant systems.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.ND.commerce.grant-programs",
+        "state.ND.ndic.renewable-energy"
+      ]
+    },
+    {
+      "source_id": "state.ND.commerce.grant-programs",
+      "title": "North Dakota Department of Commerce Grant Programs",
+      "publisher": "North Dakota Department of Commerce",
+      "jurisdiction": "ND",
+      "source_class": "state_agency_grant_program_directory",
+      "canonical_url": "https://www.commerce.nd.gov/services-assistance/grant-programs",
+      "access_method": "Official program directory and program-specific application portals",
+      "coverage": "North Dakota state grants across community services, rural development, energy efficiency, tourism, economic development, workforce, and tribal business support.",
+      "limitations": "Program funds, eligibility, and application windows vary. Some listed programs are one-time appropriations, have committed funds, or require specific population/geographic criteria.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.ND.webgrants"
+      ]
+    },
+    {
+      "source_id": "state.ND.ndic.renewable-energy",
+      "title": "North Dakota Renewable Energy Program Grant Round 59",
+      "publisher": "North Dakota Industrial Commission",
+      "jurisdiction": "ND",
+      "source_class": "state_energy_grant_program",
+      "canonical_url": "https://www.ndic.nd.gov/research-grant-programs/renewable-energy-program/renewable-energy-program-applicant-information",
+      "access_method": "Official applicant information and Grants Management System",
+      "coverage": "Legislatively funded renewable-energy research, demonstration, and development grants; applications submitted online.",
+      "limitations": "Round 59 applications are currently accepted with an April 1, 2027 deadline. A $100 application fee applies; total biennial program appropriation is not the same as per-award amount.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.ND.webgrants"
+      ]
+    },
+    {
+      "source_id": "state.ND.commerce.regional-workforce-impact",
+      "title": "North Dakota Regional Workforce Impact Program",
+      "publisher": "North Dakota Department of Commerce",
+      "jurisdiction": "ND",
+      "source_class": "state_workforce_grant_program",
+      "canonical_url": "https://www.commerce.nd.gov/workforce/workforce-programs/regional-workforce-impact-program",
+      "access_method": "Official program guidance and online application portal",
+      "coverage": "Regional workforce development and sector strategy projects in North Dakota.",
+      "limitations": "Applications are accepted only through the portal; deadline and full applicant eligibility must be confirmed in the current program guidance.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.ND.commerce.grant-programs"
+      ]
+    },
+    {
+      "source_id": "state.NM.dhsem.grants",
+      "title": "New Mexico DHSEM Grants Management Bureau",
+      "publisher": "New Mexico Department of Homeland Security and Emergency Management",
+      "jurisdiction": "NM",
+      "source_class": "state_administered_federal_emergency_grant_directory",
+      "canonical_url": "https://www.dhsem.nm.gov/grants/",
+      "access_method": "Official grant program information, application support, and technical assistance",
+      "coverage": "Federal disaster and non-disaster preparedness, mitigation, homeland security, cybersecurity, and nonprofit security grant programs serving New Mexico cities, counties, tribes, and other eligible partners.",
+      "limitations": "Program eligibility, subgrant availability, and application windows vary; this office provides state-level administration and technical assistance.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.NM.iad.grants",
+        "state.NM.lwcf",
+        "state.NM.water.supply"
+      ]
+    },
+    {
+      "source_id": "state.NM.iad.grants",
+      "title": "New Mexico Indian Affairs Department Grants, RFPs, and RFQs",
+      "publisher": "New Mexico Indian Affairs Department",
+      "jurisdiction": "NM",
+      "source_class": "state_tribal_community_grant_directory",
+      "canonical_url": "https://www.iad.nm.gov/programs-and-funding/iad-grants-rfps-and-rfqs/",
+      "access_method": "Official grant notices and rolling application information",
+      "coverage": "Funding opportunities for New Mexico Nations, Pueblos, Tribes, and tribal-serving entities, including community gardens and suicide prevention projects.",
+      "limitations": "Listings are updated periodically; some opportunities are available only until funds are expended and applicant scope is tribal or tribal-serving.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.NM.dhsem.grants"
+      ]
+    },
+    {
+      "source_id": "state.NM.lwcf",
+      "title": "New Mexico Land and Water Conservation Fund 2026 Grant Round",
+      "publisher": "New Mexico Energy, Minerals and Natural Resources Department, State Parks Division",
+      "jurisdiction": "NM",
+      "source_class": "state_administered_federal_recreation_grant",
+      "canonical_url": "https://www.emnrd.nm.gov/spd/land-and-water-conservation-fund/",
+      "access_method": "Official program page, application instructions, and webinar registration",
+      "coverage": "Matching grants for outdoor recreation projects such as parks, sports fields, playgrounds, nature preserves, and hiking/multi-use trails in New Mexico.",
+      "limitations": "2026 application window runs September 8, 2026 through January 5, 2027. Applicants must contact the LWCF coordinator before submitting. Up to 50% reimbursement match; request cap $500,000.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.NM.water.strategic-supply",
+      "title": "New Mexico Strategic Water Supply Grant Program",
+      "publisher": "New Mexico Environment Department and Office of the State Engineer",
+      "jurisdiction": "NM",
+      "source_class": "state_water_infrastructure_grant_program",
+      "canonical_url": "https://www.env.nm.gov/strategic-water-supply/strategic-water-supply-grant/",
+      "access_method": "Official RFA and Submittable application portal",
+      "coverage": "2026 strategic water supply construction, design pilot, environmental documentation, feasibility, and research projects.",
+      "limitations": "Anticipated award ranges are estimates only; final awards depend on application quality, priorities, and available funding. Eligible entities are public entities and federally recognized Indian Nations, Tribes, or Pueblos located wholly or partially in New Mexico.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.NM.dhsem.grants"
+      ]
+    },
+    {
+      "source_id": "state.NM.community-connect",
+      "title": "New Mexico Community Connect Grant Program",
+      "publisher": "New Mexico Office of Broadband Access and Expansion",
+      "jurisdiction": "NM",
+      "source_class": "state_broadband_community_grant",
+      "canonical_url": "https://connect.nm.gov/community-connect.html",
+      "access_method": "Official program page and grant application information",
+      "coverage": "$7 million grant pool for public Wi-Fi rollout or expansion in New Mexico communities with poor connectivity and digital inclusion.",
+      "limitations": "Reimbursement grant. Eligible applicants include municipal, county, regional, tribal governments, state agencies, public educational institutions, and ISPs with target-community support. Current application deadline must be confirmed.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_application_window_unconfirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.ND.rural-catalyst",
+      "title": "North Dakota Rural Catalyst Grant",
+      "publisher": "North Dakota Department of Commerce",
+      "jurisdiction": "ND",
+      "source_class": "state_rural_community_grant",
+      "canonical_url": "https://www.commerce.nd.gov/community-services/community-development-rural-prosperity/cdrp-resources/cdrp-grant-programs-6",
+      "access_method": "Official program guidance and application resources",
+      "coverage": "Rural quality-of-life and economic development projects in communities with populations of 4,500 or fewer, including community development, education, health and wellness, and rural grocery preservation/reopening.",
+      "limitations": "Political subdivisions, Tribal entities, and regional councils are eligible; one-for-one non-state match required. $2.5 million one-time legislative appropriation; reimbursement grant; verify whether funds remain available.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.ND.commerce.grant-programs"
+      ]
     }
   ],
   "research_queue": [
@@ -1993,6 +2152,14 @@
       "action": "updated_restart_checkpoint_for_40_state_grant_source_coverage",
       "commit": "27d58938f4b8be132423fe3ef2493e04e042ccb4",
       "summary": "Updated durable checkpoint to 105 canonical source records, 40 states with state-specific funding sources, and 27 dated opportunity snapshots. Arkansas, Hawaii, and Nebraska are now registered; 10 states remain queued."
+    },
+    {
+      "event_id": "audit.2026-12-25.039",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_ND_NM_state_grant_sources_and_opportunities",
+      "commit": "0646eeb9f8e6ecfc05e4788647c43abdcef088d6",
+      "summary": "Registered North Dakota WebGrants, Department of Commerce program directory, Industrial Commission Renewable Energy Program, Regional Workforce Impact, and Rural Catalyst sources; New Mexico DHSEM, Indian Affairs, LWCF, Strategic Water Supply, and Community Connect sources. Added ND Renewable Energy Round 59 (April 1, 2027), NM 2026 LWCF (January 5, 2027, 50% match), and NM FY27 Tribal Community Garden rolling-until-funds-expended opportunity."
     }
   ],
   "entity_discoveries": [
@@ -2629,8 +2796,14 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.NM.dhsem.grants",
+        "state.NM.iad.grants",
+        "state.NM.lwcf",
+        "state.NM.water.strategic-supply",
+        "state.NM.community-connect"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -2670,8 +2843,14 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.ND.webgrants",
+        "state.ND.commerce.grant-programs",
+        "state.ND.ndic.renewable-energy",
+        "state.ND.commerce.regional-workforce-impact",
+        "state.ND.rural-catalyst"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -3412,6 +3591,67 @@
       "geographic_rule": "At least 51% of the proposed activities must be conducted in Nebraska; federal SBIR/STTR qualifications apply.",
       "project_fit": "Phase 0 proposal preparation, Phase I research, and Phase II commercialization matching support for federal SBIR/STTR awardees.",
       "limitations": "Phase 0 reimbursement up to $5,000; Phase I match up to $150,000 or 65% of federal award; Phase II match up to $300,000 or 65% of federal award. Subject to annual budget and funds available.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.ND.renewable-energy.round-59",
+      "source_id": "state.ND.ndic.renewable-energy",
+      "title": "North Dakota Renewable Energy Program — Grant Round 59",
+      "funding_agency": "North Dakota Industrial Commission",
+      "official_opportunity_url": "https://www.ndic.nd.gov/research-grant-programs/renewable-energy-program/renewable-energy-program-applicant-information",
+      "instrument_type": "state_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2027-04-01",
+      "application_fee_usd": 100,
+      "eligible_applicant_types": "See the Renewable Energy Program applicant guidelines.",
+      "project_fit": "Renewable energy research, demonstration, and development projects consistent with the program's statutory purpose.",
+      "limitations": "A $100 application fee applies. The $3 million biennial program appropriation is not a per-project award amount. Verify project eligibility and application requirements.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.NM.2026.LWCF",
+      "source_id": "state.NM.lwcf",
+      "title": "New Mexico 2026 Land and Water Conservation Fund",
+      "funding_agency": "New Mexico State Parks Division / National Park Service",
+      "official_opportunity_url": "https://www.emnrd.nm.gov/spd/land-and-water-conservation-fund/",
+      "instrument_type": "federal_pass_through_matching_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "opening_date": "2026-09-08",
+      "closing_date": "2027-01-05",
+      "total_state_allocation_usd": 3540000,
+      "award_max_usd": 500000,
+      "cost_sharing_required": true,
+      "cost_share_percent": 50,
+      "eligible_applicant_types": [
+        "cities",
+        "counties",
+        "towns",
+        "Pueblos",
+        "other tribal communities"
+      ],
+      "project_fit": "Community parks, sports fields, playgrounds, picnic areas, public nature preserves, and local hiking or multi-use trails.",
+      "limitations": "Applicants must contact the LWCF coordinator before applying. Up to 50% reimbursement of approved costs; request cap $500,000 per project. Check current guidelines.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.NM.FY27.tribal-community-garden",
+      "source_id": "state.NM.iad.grants",
+      "title": "New Mexico FY2027 Tribal Community Garden Grant",
+      "funding_agency": "New Mexico Indian Affairs Department",
+      "official_opportunity_url": "https://www.iad.nm.gov/programs-and-funding/iad-grants-rfps-and-rfqs/",
+      "instrument_type": "state_tribal_community_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "rolling_until_funds_expended",
+      "eligible_applicant_types": [
+        "Nations",
+        "Pueblos",
+        "Tribes",
+        "tribal-serving entities"
+      ],
+      "project_fit": "Community-led gardens, food and gardening education, hands-on experience, seed saving, and long-term community capacity building.",
+      "limitations": "The program page states the application period remains open until funds are expended; confirm availability and current application documents with IAD.",
       "last_checked_utc": "2026-12-25"
     }
   ],
