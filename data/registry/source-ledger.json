@@ -991,6 +991,14 @@
       "action": "updated_project_checkpoint_for_20_state_grant_source_coverage",
       "commit": "56360c96089542364550f383babe3dd8d6ec242f",
       "summary": "Updated the restart checkpoint to 48 source records, 20 states with state-specific grant/funding sources, 8 dated funding opportunity snapshots, and 30 states still queued. Added SCRC regional coverage notes and current Georgia/Alabama/Alaska source work."
+    },
+    {
+      "event_id": "audit.2026-12-25.025",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "integrated_state_and_federal_funding_registry_into_portal",
+      "commit": "fc0c0e14fddced25d525eaade06f4ef89d6104c5",
+      "summary": "Added a tracked funding register to frontend/usa.html that renders all dated opportunity snapshots from the research ledger with agency, instrument, status, amount, deadlines, applicant scope, limitations, and official notice links. Expanded the source panel to include federal/national sources plus selected-state and relevant regional sources, deduplicated by canonical URL. No unrestricted Mapbox token was embedded."
     }
   ],
   "entity_discoveries": [
