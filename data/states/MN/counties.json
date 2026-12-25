@@ -1,0 +1,524 @@
+[
+  {
+    "geoid": "27001",
+    "state_fips": "27",
+    "county_fips": "001",
+    "name": "Aitkin County"
+  },
+  {
+    "geoid": "27003",
+    "state_fips": "27",
+    "county_fips": "003",
+    "name": "Anoka County"
+  },
+  {
+    "geoid": "27005",
+    "state_fips": "27",
+    "county_fips": "005",
+    "name": "Becker County"
+  },
+  {
+    "geoid": "27007",
+    "state_fips": "27",
+    "county_fips": "007",
+    "name": "Beltrami County"
+  },
+  {
+    "geoid": "27009",
+    "state_fips": "27",
+    "county_fips": "009",
+    "name": "Benton County"
+  },
+  {
+    "geoid": "27011",
+    "state_fips": "27",
+    "county_fips": "011",
+    "name": "Big Stone County"
+  },
+  {
+    "geoid": "27013",
+    "state_fips": "27",
+    "county_fips": "013",
+    "name": "Blue Earth County"
+  },
+  {
+    "geoid": "27015",
+    "state_fips": "27",
+    "county_fips": "015",
+    "name": "Brown County"
+  },
+  {
+    "geoid": "27017",
+    "state_fips": "27",
+    "county_fips": "017",
+    "name": "Carlton County"
+  },
+  {
+    "geoid": "27019",
+    "state_fips": "27",
+    "county_fips": "019",
+    "name": "Carver County"
+  },
+  {
+    "geoid": "27021",
+    "state_fips": "27",
+    "county_fips": "021",
+    "name": "Cass County"
+  },
+  {
+    "geoid": "27023",
+    "state_fips": "27",
+    "county_fips": "023",
+    "name": "Chippewa County"
+  },
+  {
+    "geoid": "27025",
+    "state_fips": "27",
+    "county_fips": "025",
+    "name": "Chisago County"
+  },
+  {
+    "geoid": "27027",
+    "state_fips": "27",
+    "county_fips": "027",
+    "name": "Clay County"
+  },
+  {
+    "geoid": "27029",
+    "state_fips": "27",
+    "county_fips": "029",
+    "name": "Clearwater County"
+  },
+  {
+    "geoid": "27031",
+    "state_fips": "27",
+    "county_fips": "031",
+    "name": "Cook County"
+  },
+  {
+    "geoid": "27033",
+    "state_fips": "27",
+    "county_fips": "033",
+    "name": "Cottonwood County"
+  },
+  {
+    "geoid": "27035",
+    "state_fips": "27",
+    "county_fips": "035",
+    "name": "Crow Wing County"
+  },
+  {
+    "geoid": "27037",
+    "state_fips": "27",
+    "county_fips": "037",
+    "name": "Dakota County"
+  },
+  {
+    "geoid": "27039",
+    "state_fips": "27",
+    "county_fips": "039",
+    "name": "Dodge County"
+  },
+  {
+    "geoid": "27041",
+    "state_fips": "27",
+    "county_fips": "041",
+    "name": "Douglas County"
+  },
+  {
+    "geoid": "27043",
+    "state_fips": "27",
+    "county_fips": "043",
+    "name": "Faribault County"
+  },
+  {
+    "geoid": "27045",
+    "state_fips": "27",
+    "county_fips": "045",
+    "name": "Fillmore County"
+  },
+  {
+    "geoid": "27047",
+    "state_fips": "27",
+    "county_fips": "047",
+    "name": "Freeborn County"
+  },
+  {
+    "geoid": "27049",
+    "state_fips": "27",
+    "county_fips": "049",
+    "name": "Goodhue County"
+  },
+  {
+    "geoid": "27051",
+    "state_fips": "27",
+    "county_fips": "051",
+    "name": "Grant County"
+  },
+  {
+    "geoid": "27053",
+    "state_fips": "27",
+    "county_fips": "053",
+    "name": "Hennepin County"
+  },
+  {
+    "geoid": "27055",
+    "state_fips": "27",
+    "county_fips": "055",
+    "name": "Houston County"
+  },
+  {
+    "geoid": "27057",
+    "state_fips": "27",
+    "county_fips": "057",
+    "name": "Hubbard County"
+  },
+  {
+    "geoid": "27059",
+    "state_fips": "27",
+    "county_fips": "059",
+    "name": "Isanti County"
+  },
+  {
+    "geoid": "27061",
+    "state_fips": "27",
+    "county_fips": "061",
+    "name": "Itasca County"
+  },
+  {
+    "geoid": "27063",
+    "state_fips": "27",
+    "county_fips": "063",
+    "name": "Jackson County"
+  },
+  {
+    "geoid": "27065",
+    "state_fips": "27",
+    "county_fips": "065",
+    "name": "Kanabec County"
+  },
+  {
+    "geoid": "27067",
+    "state_fips": "27",
+    "county_fips": "067",
+    "name": "Kandiyohi County"
+  },
+  {
+    "geoid": "27069",
+    "state_fips": "27",
+    "county_fips": "069",
+    "name": "Kittson County"
+  },
+  {
+    "geoid": "27071",
+    "state_fips": "27",
+    "county_fips": "071",
+    "name": "Koochiching County"
+  },
+  {
+    "geoid": "27073",
+    "state_fips": "27",
+    "county_fips": "073",
+    "name": "Lac qui Parle County"
+  },
+  {
+    "geoid": "27075",
+    "state_fips": "27",
+    "county_fips": "075",
+    "name": "Lake County"
+  },
+  {
+    "geoid": "27077",
+    "state_fips": "27",
+    "county_fips": "077",
+    "name": "Lake of the Woods County"
+  },
+  {
+    "geoid": "27079",
+    "state_fips": "27",
+    "county_fips": "079",
+    "name": "Le Sueur County"
+  },
+  {
+    "geoid": "27081",
+    "state_fips": "27",
+    "county_fips": "081",
+    "name": "Lincoln County"
+  },
+  {
+    "geoid": "27083",
+    "state_fips": "27",
+    "county_fips": "083",
+    "name": "Lyon County"
+  },
+  {
+    "geoid": "27085",
+    "state_fips": "27",
+    "county_fips": "085",
+    "name": "McLeod County"
+  },
+  {
+    "geoid": "27087",
+    "state_fips": "27",
+    "county_fips": "087",
+    "name": "Mahnomen County"
+  },
+  {
+    "geoid": "27089",
+    "state_fips": "27",
+    "county_fips": "089",
+    "name": "Marshall County"
+  },
+  {
+    "geoid": "27091",
+    "state_fips": "27",
+    "county_fips": "091",
+    "name": "Martin County"
+  },
+  {
+    "geoid": "27093",
+    "state_fips": "27",
+    "county_fips": "093",
+    "name": "Meeker County"
+  },
+  {
+    "geoid": "27095",
+    "state_fips": "27",
+    "county_fips": "095",
+    "name": "Mille Lacs County"
+  },
+  {
+    "geoid": "27097",
+    "state_fips": "27",
+    "county_fips": "097",
+    "name": "Morrison County"
+  },
+  {
+    "geoid": "27099",
+    "state_fips": "27",
+    "county_fips": "099",
+    "name": "Mower County"
+  },
+  {
+    "geoid": "27101",
+    "state_fips": "27",
+    "county_fips": "101",
+    "name": "Murray County"
+  },
+  {
+    "geoid": "27103",
+    "state_fips": "27",
+    "county_fips": "103",
+    "name": "Nicollet County"
+  },
+  {
+    "geoid": "27105",
+    "state_fips": "27",
+    "county_fips": "105",
+    "name": "Nobles County"
+  },
+  {
+    "geoid": "27107",
+    "state_fips": "27",
+    "county_fips": "107",
+    "name": "Norman County"
+  },
+  {
+    "geoid": "27109",
+    "state_fips": "27",
+    "county_fips": "109",
+    "name": "Olmsted County"
+  },
+  {
+    "geoid": "27111",
+    "state_fips": "27",
+    "county_fips": "111",
+    "name": "Otter Tail County"
+  },
+  {
+    "geoid": "27113",
+    "state_fips": "27",
+    "county_fips": "113",
+    "name": "Pennington County"
+  },
+  {
+    "geoid": "27115",
+    "state_fips": "27",
+    "county_fips": "115",
+    "name": "Pine County"
+  },
+  {
+    "geoid": "27117",
+    "state_fips": "27",
+    "county_fips": "117",
+    "name": "Pipestone County"
+  },
+  {
+    "geoid": "27119",
+    "state_fips": "27",
+    "county_fips": "119",
+    "name": "Polk County"
+  },
+  {
+    "geoid": "27121",
+    "state_fips": "27",
+    "county_fips": "121",
+    "name": "Pope County"
+  },
+  {
+    "geoid": "27123",
+    "state_fips": "27",
+    "county_fips": "123",
+    "name": "Ramsey County"
+  },
+  {
+    "geoid": "27125",
+    "state_fips": "27",
+    "county_fips": "125",
+    "name": "Red Lake County"
+  },
+  {
+    "geoid": "27127",
+    "state_fips": "27",
+    "county_fips": "127",
+    "name": "Redwood County"
+  },
+  {
+    "geoid": "27129",
+    "state_fips": "27",
+    "county_fips": "129",
+    "name": "Renville County"
+  },
+  {
+    "geoid": "27131",
+    "state_fips": "27",
+    "county_fips": "131",
+    "name": "Rice County"
+  },
+  {
+    "geoid": "27133",
+    "state_fips": "27",
+    "county_fips": "133",
+    "name": "Rock County"
+  },
+  {
+    "geoid": "27135",
+    "state_fips": "27",
+    "county_fips": "135",
+    "name": "Roseau County"
+  },
+  {
+    "geoid": "27137",
+    "state_fips": "27",
+    "county_fips": "137",
+    "name": "St. Louis County"
+  },
+  {
+    "geoid": "27139",
+    "state_fips": "27",
+    "county_fips": "139",
+    "name": "Scott County"
+  },
+  {
+    "geoid": "27141",
+    "state_fips": "27",
+    "county_fips": "141",
+    "name": "Sherburne County"
+  },
+  {
+    "geoid": "27143",
+    "state_fips": "27",
+    "county_fips": "143",
+    "name": "Sibley County"
+  },
+  {
+    "geoid": "27145",
+    "state_fips": "27",
+    "county_fips": "145",
+    "name": "Stearns County"
+  },
+  {
+    "geoid": "27147",
+    "state_fips": "27",
+    "county_fips": "147",
+    "name": "Steele County"
+  },
+  {
+    "geoid": "27149",
+    "state_fips": "27",
+    "county_fips": "149",
+    "name": "Stevens County"
+  },
+  {
+    "geoid": "27151",
+    "state_fips": "27",
+    "county_fips": "151",
+    "name": "Swift County"
+  },
+  {
+    "geoid": "27153",
+    "state_fips": "27",
+    "county_fips": "153",
+    "name": "Todd County"
+  },
+  {
+    "geoid": "27155",
+    "state_fips": "27",
+    "county_fips": "155",
+    "name": "Traverse County"
+  },
+  {
+    "geoid": "27157",
+    "state_fips": "27",
+    "county_fips": "157",
+    "name": "Wabasha County"
+  },
+  {
+    "geoid": "27159",
+    "state_fips": "27",
+    "county_fips": "159",
+    "name": "Wadena County"
+  },
+  {
+    "geoid": "27161",
+    "state_fips": "27",
+    "county_fips": "161",
+    "name": "Waseca County"
+  },
+  {
+    "geoid": "27163",
+    "state_fips": "27",
+    "county_fips": "163",
+    "name": "Washington County"
+  },
+  {
+    "geoid": "27165",
+    "state_fips": "27",
+    "county_fips": "165",
+    "name": "Watonwan County"
+  },
+  {
+    "geoid": "27167",
+    "state_fips": "27",
+    "county_fips": "167",
+    "name": "Wilkin County"
+  },
+  {
+    "geoid": "27169",
+    "state_fips": "27",
+    "county_fips": "169",
+    "name": "Winona County"
+  },
+  {
+    "geoid": "27171",
+    "state_fips": "27",
+    "county_fips": "171",
+    "name": "Wright County"
+  },
+  {
+    "geoid": "27173",
+    "state_fips": "27",
+    "county_fips": "173",
+    "name": "Yellow Medicine County"
+  }
+]
