@@ -57,7 +57,7 @@ static Pages site above. It does **not** change the Pages site: the root
 - Seed data: `data/seed/` — 61 beacons, 22 towns, 12 businesses, 17 grants, 9 counties, 6 cases, 7 proposals, 216 directory rows (202 verified / 14 unverified, flagged as such)
 - Runbook: `docs/FULL-APP-README.md` (full setup, migrations, seed, tests, Docker, verify-live checklist) and `BUILD_REPORT.md` for the build, tests, and verification
 - National APIs: `/api/usa/states`, `/api/usa/counties?state_fips=18`, `/api/usa/funding/search`, `/api/usa/sources`, and `/api/usa/state/IN/package`
-- State packages: `data/states/` — Indiana (92 counties), Illinois (102), and Kentucky (120) are published with Census GEOIDs and official source catalogs; the remaining 47 states are added through one state-specific branch per state and merged to `main`
+- State packages: `data/states/` — Indiana (92 counties), Illinois (102), Kentucky (120), and Ohio (88) are published with Census GEOIDs and official source catalogs; the remaining 46 states are added through one state-specific branch per state and merged to `main`
 - Auto-refresh: `.github/workflows/usa-source-refresh.yml` validates live Census TIGERweb and Grants.gov APIs daily and refreshes published state county snapshots from official Census pages
 - Run it: `docker compose up` or `alembic upgrade head && python scripts/seed.py && uvicorn backend.app.main:app` — open `/usa.html` on the backend host; see `docs/` for full setup, health checks, and backup procedure
 
