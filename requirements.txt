@@ -10,3 +10,4 @@ ruff==0.17.6
 SQLAlchemy==2.1.9
 starlette==1.10.0
 uvicorn==0.54.0
+psycopg2-binary==2.9.11
