@@ -28,6 +28,12 @@
 - The 12 business scorecards are stored in `data/seed/businesses.json`; the source snapshot is November 2026 and does not include per-business source URLs. Current operating status and independent verification are not established by that file.
 - API already exposes `/api/businesses`, `/api/beacons`, `/api/directories`, `/api/grants`, `/api/usa/sources`, and live Grants.gov discovery.
 
+## Newly implemented Lighthouse API foundation
+
+- `GET /api/lighthouse/assessments` now exposes the existing 12 historical scorecards with five named dimensions, separate Lighthouse score, net score/verdict, public-offer assessment scope, source dataset, vintage, and explicit status.
+- `Business` now persists the state code, assessment vintage, and verification status. Migration: `backend/alembic/versions/0002_business_lighthouse_provenance.py`.
+- The seed loader parses the two-letter state from the existing `location` value and stores the November 2026 snapshot vintage. The API does not promote these historic assessments to independently verified current business records.
+
 ## Source ledger
 
 Canonical source records and research queue are in `data/registry/source-ledger.json`. Search engines are discovery channels, not separate source identities. Deduplicate by canonical publisher URL; append aliases to an existing record. Preserve materially distinct program pages and API endpoints as separate records linked by `related_source_ids`.
