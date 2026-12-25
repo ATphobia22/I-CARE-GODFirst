@@ -281,6 +281,90 @@
       "last_checked_utc": "2026-12-25",
       "verification_status": "source_snapshot_confirmed",
       "related_source_ids": []
+    },
+    {
+      "source_id": "national.211.locator",
+      "title": "United Way 211 local locator",
+      "publisher": "United Way 211",
+      "jurisdiction": "US",
+      "source_class": "national_community_resource_locator",
+      "canonical_url": "https://www.211.org/about-us/your-local-211",
+      "access_method": "Public web directory",
+      "coverage": "National 211 network; find local 211 service by location.",
+      "limitations": "Local coverage, hours, language access, and participating provider data vary. The locator is a discovery path, not a guarantee that a particular service is available.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_or_national_directory_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "national.feeding-america.food-bank-finder",
+      "title": "Feeding America member food bank finder",
+      "publisher": "Feeding America",
+      "jurisdiction": "US",
+      "source_class": "national_food_bank_network_directory",
+      "canonical_url": "https://www.feedingamerica.org/find-your-local-foodbank/all-food-banks",
+      "access_method": "Public web directory",
+      "coverage": "Feeding America member food banks and local food-bank discovery.",
+      "limitations": "Covers the Feeding America member network, not every independent pantry or food provider; confirm local pantry schedules and eligibility with the food bank.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_or_national_directory_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "national.acf.community-action-associations",
+      "title": "State and Regional Community Action Associations Contacts",
+      "publisher": "U.S. Department of Health and Human Services, Administration for Children and Families / Office of Community Services",
+      "jurisdiction": "US",
+      "source_class": "federal_state_association_directory",
+      "canonical_url": "https://acf.gov/ocs/data/map/state-and-regional-community-action-associations-contacts",
+      "access_method": "Public web directory",
+      "coverage": "State and regional Community Action association contacts across the United States.",
+      "limitations": "Association-level contacts are not a complete provider-by-provider service directory. Some states are explicitly listed as having no association.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_or_national_directory_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "national.cap.find-a-cap",
+      "title": "Find a Community Action Program",
+      "publisher": "National Community Action Partnership",
+      "jurisdiction": "US",
+      "source_class": "national_community_action_provider_locator",
+      "canonical_url": "https://communityactionpartnership.com/find-a-cap/",
+      "access_method": "Public web directory",
+      "coverage": "Discovery of local Community Action agencies and programs.",
+      "limitations": "Directory coverage and service availability must be confirmed with the local agency; not a guarantee of eligibility or open enrollment.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_or_national_directory_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "national.nps.shpo-directory",
+      "title": "State Historic Preservation Offices directory",
+      "publisher": "National Park Service",
+      "jurisdiction": "US",
+      "source_class": "federal_state_agency_directory",
+      "canonical_url": "https://www.nps.gov/subjects/nationalregister/state-historic-preservation-offices.htm",
+      "access_method": "Public web directory",
+      "coverage": "Official links to state and territorial State Historic Preservation Offices.",
+      "limitations": "Agency directory only; does not establish that a specific property is listed or eligible for funding.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_or_national_directory_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "national.ncshpo.directory",
+      "title": "National Conference of State Historic Preservation Officers directory",
+      "publisher": "National Conference of State Historic Preservation Officers",
+      "jurisdiction": "US",
+      "source_class": "national_state_preservation_officer_directory",
+      "canonical_url": "https://ncshpo.org/directory/",
+      "access_method": "Public web directory",
+      "coverage": "Directory of state and jurisdictional preservation officers.",
+      "limitations": "Association directory, not a grant listing or official property verification record.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_or_national_directory_confirmed",
+      "related_source_ids": []
     }
   ],
   "research_queue": [
@@ -384,6 +468,14 @@
       "action": "ci_failure_and_lint_correction",
       "commit": "001b6e2c07e581f447b15b6a5b5cb1772d3d8821",
       "summary": "CI run 51854663902 failed at Ruff before mypy/tests due to four formatting findings: one model comment line length, one import order, and two router line lengths. Corrected all four findings in commits 4c6302facf8f4ec899010701f25e981c472c902c and 001b6e2c07e581f447b15b6a5b5cb1772d3d8821. Follow-up CI run 51854742162 is queued; its result is not yet known."
+    },
+    {
+      "event_id": "audit.2026-12-25.009",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_national_community_resource_discovery_directories",
+      "commit": "9417d212490dc446424c8558a1c8b192aacf5b8e",
+      "summary": "Registered United Way 211 locator, Feeding America member food-bank finder, ACF/OCS state and regional Community Action association directory, National Community Action Partnership Find-a-CAP, NPS SHPO directory, and NCSHPO directory. Each record includes coverage limitations and is a discovery source, not proof of individual provider verification."
     }
   ],
   "entity_discoveries": [
