@@ -2912,6 +2912,15 @@
       "commit": "cb6cd13d0b46bf9d4844052a0550c8c24b2302e8",
       "workflow_run_id": 51858037521,
       "summary": "CI run 51858037521 completed successfully. Ruff, mypy, seed validation, permanent source-ledger integrity validation, 85 pytest tests, USA portal JavaScript syntax, secret scan, Alembic migration smoke test, seed idempotence, and Docker build (no push) all passed. Ledger validator reported sources=153, states=50, business_locations=19, funding_opportunities=46, audit_events=59."
+    },
+    {
+      "event_id": "audit.2026-12-25.061",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "GitHub Actions CI",
+      "action": "verified_final_50_state_registry_and_business_lighthouse_map_revision",
+      "commit": "b0bbf2c9e41f681c2c299721c69c78dad256b5fe",
+      "workflow_run_id": 51858208094,
+      "summary": "Final CI run 51858208094 completed successfully on the current portal and registry revision. Ruff, mypy, seed validation, source-ledger integrity validation, 85 pytest tests, USA portal JavaScript syntax, secret scan, Alembic migration smoke test, seed idempotence, and Docker build (no push) all passed. Ledger validator reported 153 source records, 50 state rows, 19 geocoded business locations, 46 funding opportunity snapshots, and 60 audit events before this CI result was appended."
     }
   ],
   "entity_discoveries": [
