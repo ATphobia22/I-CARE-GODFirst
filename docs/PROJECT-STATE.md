@@ -109,6 +109,12 @@ The canonical entries are in `data/registry/source-ledger.json`; these are leads
 
 **Delaware Site Readiness Fund** — rolling applications until funds are exhausted; may provide grants, loans, or other economic assistance to qualified businesses or local governments improving commercial/industrial sites.
 
+**Idaho DEQ FY2028 water funding** — drinking-water and wastewater grant/loan letter of interest due January 8, 2027; top-ranked projects are invited to apply July 1 subject to funding.
+
+**Kansas Rural Health Transformation Program** — Year 2 Emerging Technology ($10 million) closes January 26, 2027; Pathways to Integration ($300,000) closes February 3, 2027. Confirm eligible rural providers and RFA details.
+
+**Maryland Road to Careers FY2027** — $8 million released from a $24 million initiative; awards up to $500,000. Notice of Intent to Apply due January 27, 2027; full application deadline is not yet stated on the official page.
+
 All deadlines and status must be refreshed from the official opportunity page before an applicant acts.
 
 ## Active research queues
