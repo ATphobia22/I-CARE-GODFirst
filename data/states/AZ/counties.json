@@ -1,0 +1,17 @@
+[
+  {"geoid": "04001", "state_fips": "04", "county_fips": "001", "name": "Apache County"},
+  {"geoid": "04003", "state_fips": "04", "county_fips": "003", "name": "Cochise County"},
+  {"geoid": "04005", "state_fips": "04", "county_fips": "005", "name": "Coconino County"},
+  {"geoid": "04007", "state_fips": "04", "county_fips": "007", "name": "Gila County"},
+  {"geoid": "04009", "state_fips": "04", "county_fips": "009", "name": "Graham County"},
+  {"geoid": "04011", "state_fips": "04", "county_fips": "011", "name": "Greenlee County"},
+  {"geoid": "04012", "state_fips": "04", "county_fips": "012", "name": "La Paz County"},
+  {"geoid": "04013", "state_fips": "04", "county_fips": "013", "name": "Maricopa County"},
+  {"geoid": "04015", "state_fips": "04", "county_fips": "015", "name": "Mohave County"},
+  {"geoid": "04017", "state_fips": "04", "county_fips": "017", "name": "Navajo County"},
+  {"geoid": "04019", "state_fips": "04", "county_fips": "019", "name": "Pima County"},
+  {"geoid": "04021", "state_fips": "04", "county_fips": "021", "name": "Pinal County"},
+  {"geoid": "04023", "state_fips": "04", "county_fips": "023", "name": "Santa Cruz County"},
+  {"geoid": "04025", "state_fips": "04", "county_fips": "025", "name": "Yavapai County"},
+  {"geoid": "04027", "state_fips": "04", "county_fips": "027", "name": "Yuma County"}
+]
