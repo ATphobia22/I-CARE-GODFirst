@@ -1301,6 +1301,181 @@
       "related_source_ids": [
         "state.MD.ggo.grants"
       ]
+    },
+    {
+      "source_id": "state.MS.dfa.magic-egrants",
+      "title": "Mississippi MAGIC e-Grants Portal",
+      "publisher": "Mississippi Department of Finance and Administration",
+      "jurisdiction": "MS",
+      "source_class": "statewide_grant_management_portal",
+      "canonical_url": "https://www.dfa.ms.gov/magics-e-grants-portal",
+      "access_method": "MAGIC e-Grants applicant and grantee portal",
+      "coverage": "Central Mississippi state-government grant application and administration system used by individuals, organizations, and governmental entities applying for state agency funding.",
+      "limitations": "Portal access and agency-specific requirements vary; this is the grant management system, not a comprehensive list of every state opportunity.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MS.dps.highway-safety-grants",
+        "state.MS.mohs.slcgp"
+      ]
+    },
+    {
+      "source_id": "state.MS.dps.highway-safety-grants",
+      "title": "Mississippi FY2028 Highway Safety Grant Funding",
+      "publisher": "Mississippi Department of Public Safety, Office of Highway Safety",
+      "jurisdiction": "MS",
+      "source_class": "state_administered_federal_highway_safety_grant",
+      "canonical_url": "https://www.dps.ms.gov/public-safety-planning/highway-safety/grant-application-information",
+      "access_method": "Official application packets and program guidelines",
+      "coverage": "Competitive traffic enforcement, occupant protection, traffic records, community/youth outreach, and public information grants for eligible law enforcement agencies and other eligible applicants.",
+      "limitations": "FY2028 application deadline is January 29, 2027. Law enforcement and specialized funding tracks have different eligible applicants and allowable costs.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MS.dfa.magic-egrants"
+      ]
+    },
+    {
+      "source_id": "state.MS.mohs.slcgp",
+      "title": "Mississippi State and Local Cybersecurity Grant Program",
+      "publisher": "Mississippi Office of Homeland Security",
+      "jurisdiction": "MS",
+      "source_class": "state_administered_federal_cybersecurity_grant",
+      "canonical_url": "https://www.homelandsecurity.ms.gov/grants/homeland-security-state-and-local-cybersecurity-grant-program-slcgp",
+      "access_method": "Official NOFO, state application process, and technical assistance",
+      "coverage": "Federal State and Local Cybersecurity Grant Program funding for eligible Mississippi state and local entities to address cybersecurity risks.",
+      "limitations": "Application release is scheduled January 4, 2027; applications to the Mississippi Office of Homeland Security are due February 20, 2027. Follow the current state notice and eligible-entity guidance.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MS.dfa.magic-egrants"
+      ]
+    },
+    {
+      "source_id": "state.MT.webgrants",
+      "title": "Montana WebGrants — State Agency Funding Opportunities",
+      "publisher": "State of Montana",
+      "jurisdiction": "MT",
+      "source_class": "statewide_grant_management_and_opportunity_portal",
+      "canonical_url": "https://funding.mt.gov/",
+      "access_method": "Public grant opportunity portal and WebGrants-Cloud links",
+      "coverage": "Funding opportunities offered by Montana state agencies, including agency-specific grant management systems.",
+      "limitations": "Some agencies and programs are transitioning to separate WebGrants-Cloud portals; applicants should follow the administering agency's current instructions.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MT.dnrc.grants",
+        "state.MT.commerce.ore-planning"
+      ]
+    },
+    {
+      "source_id": "state.MT.dnrc.grants",
+      "title": "Montana DNRC Grants and Loans",
+      "publisher": "Montana Department of Natural Resources and Conservation",
+      "jurisdiction": "MT",
+      "source_class": "state_agency_grant_and_loan_directory",
+      "canonical_url": "https://dnrc.mt.gov/Grants-and-Loans/",
+      "access_method": "Official program directory and WebGrants application portal",
+      "coverage": "Conservation and development grants and loans for cities, towns, conservation districts, private landowners, and other eligible groups, including irrigation, renewable resources, and aquatic invasive species programs.",
+      "limitations": "Program eligibility, match, and application windows vary. The Irrigation Development Grant Program application deadline listed is January 15, 2027; other programs have rolling or separate cycles.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MT.webgrants"
+      ]
+    },
+    {
+      "source_id": "state.MT.commerce.ore-planning",
+      "title": "Montana Opportunities in Rural Economies Planning Grant Program",
+      "publisher": "Montana Department of Commerce",
+      "jurisdiction": "MT",
+      "source_class": "state_rural_economic_development_planning_grant",
+      "canonical_url": "https://commerce.mt.gov/Business/Community-Development/ORE-Planning-Grant-Program",
+      "access_method": "Official program guidance and application page",
+      "coverage": "Matching planning grants up to $50,000 for planning projects expected to create positive economic impacts in rural Montana communities.",
+      "limitations": "The 2026 application window closes December 31, 2026. Match and applicant/project requirements are governed by the current guidelines.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MT.webgrants"
+      ]
+    },
+    {
+      "source_id": "state.SC.ria.state-grants",
+      "title": "South Carolina Rural Infrastructure Authority State Grants",
+      "publisher": "South Carolina Rural Infrastructure Authority",
+      "jurisdiction": "SC",
+      "source_class": "state_infrastructure_grant_program_directory",
+      "canonical_url": "https://ria.sc.gov/grants/",
+      "access_method": "Official competitive grant programs and application guidance",
+      "coverage": "State grants for community infrastructure, public health/environmental compliance, and economic growth; two competitive funding rounds annually.",
+      "limitations": "Comparative review based on need, feasibility, and impact; applicant eligibility and current round dates are program-specific.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.SC.energy.mini-grant",
+        "state.SC.scorf.gps"
+      ]
+    },
+    {
+      "source_id": "state.SC.energy.mini-grant",
+      "title": "South Carolina Energy Office FY2027 Mini-Grant Program",
+      "publisher": "South Carolina Energy Office",
+      "jurisdiction": "SC",
+      "source_class": "state_administered_federal_energy_grant",
+      "canonical_url": "https://energy.sc.gov/programs/funding/mini-grant-program",
+      "access_method": "Official solicitation and application package",
+      "coverage": "Projects in energy efficiency, renewable energy, and clean transportation; maximum award $75,000; eligible applicants include state/local government, public education institutions, and nonprofits.",
+      "limitations": "The FY2027 application deadline was extended to December 18, 2026 and has passed as of this ledger date. Recheck for the next cycle.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_closed_cycle",
+      "related_source_ids": [
+        "state.SC.ria.state-grants"
+      ]
+    },
+    {
+      "source_id": "state.SC.scorf.gps",
+      "title": "South Carolina Opioid Recovery Fund Board Grant Portal",
+      "publisher": "South Carolina Opioid Recovery Fund Board",
+      "jurisdiction": "SC",
+      "source_class": "state_opioid_recovery_grant_program",
+      "canonical_url": "https://bcbis.sc.gov/apply-for-funds",
+      "access_method": "Official Grant Management System and application schedule",
+      "coverage": "Opioid recovery grants through GPS and Discretionary SubFund cycles for eligible projects and applicants under SCORF rules.",
+      "limitations": "The current GPS cycle is open December 14, 2026 through January 29, 2027. Board meeting, project period, and reporting dates are program-specific; consult the current technical proposal requirements.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.SC.ria.state-grants"
+      ]
+    },
+    {
+      "source_id": "state.VA.dss.grant-opportunities",
+      "title": "Virginia Department of Social Services Grant Opportunities Portal",
+      "publisher": "Virginia Department of Social Services",
+      "jurisdiction": "VA",
+      "source_class": "state_agency_grant_opportunity_portal",
+      "canonical_url": "https://grants.dss.virginia.gov/grantopportunities/",
+      "access_method": "Official grant application portal and GCMS help resources",
+      "coverage": "Grant applications administered by Virginia Department of Social Services.",
+      "limitations": "The portal reported no available grant applications at the time checked; it is agency-specific, not a complete statewide grant finder.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_no_open_applications_at_check",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.VA.governor.grants-resource",
+      "title": "Virginia Governor's Office Grants Resources",
+      "publisher": "Office of the Governor of Virginia",
+      "jurisdiction": "VA",
+      "source_class": "state_grant_and_foundation_discovery_resource",
+      "canonical_url": "https://www.governor.virginia.gov/constituent-services/grants/",
+      "access_method": "Official curated links to federal grant search and community foundation resources",
+      "coverage": "Federal grant discovery for Virginia organizations and state community foundation resource links.",
+      "limitations": "This page is not a statewide state-agency grant portal; it directs users to Grants.gov and private foundations.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_discovery_resource",
+      "related_source_ids": []
     }
   ],
   "research_queue": [
@@ -1629,6 +1804,14 @@
       "action": "updated_restart_checkpoint_for_33_state_grant_source_coverage",
       "commit": "62ed909dbdbfede71c8ac74766b4a0848d33914e",
       "summary": "Updated the save state to 84 canonical source records, 33 states with state-specific funding sources, and 19 dated opportunity snapshots. Idaho, Kansas, and Maryland are now registered; 17 states remain queued."
+    },
+    {
+      "event_id": "audit.2026-12-25.035",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_MS_MT_SC_VA_state_grant_sources_and_current_opportunities",
+      "commit": "8569027cf2680ce024958f44cc17c64cb93c277c",
+      "summary": "Registered Mississippi MAGIC e-Grants, Highway Safety and SLCGP sources; Montana WebGrants, DNRC, and ORE Planning sources; South Carolina RIA, Energy Office Mini-Grant, and SCORF; and Virginia DSS and Governor's Grants discovery resources. Added five dated opportunities: Mississippi FY28 highway safety (Jan 29), Mississippi SLCGP (Jan 4 release, Feb 20 deadline), Montana DNRC Irrigation Development (Jan 15), Montana ORE Planning (Dec 31), and South Carolina SCORF GPS (Jan 29). The South Carolina Energy Office FY27 mini-grant is retained as a closed-cycle source (Dec 18 deadline passed)."
     }
   ],
   "entity_discoveries": [
@@ -2156,8 +2339,12 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.MS.dfa.magic-egrants",
+        "state.MS.dps.highway-safety-grants",
+        "state.MS.mohs.slcgp"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities.",
       "regional_grant_source_ids": [
         "regional.SCRC.grants-and-programs"
@@ -2184,8 +2371,12 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.MT.webgrants",
+        "state.MT.dnrc.grants",
+        "state.MT.commerce.ore-planning"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -2363,8 +2554,12 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.SC.ria.state-grants",
+        "state.SC.energy.mini-grant",
+        "state.SC.scorf.gps"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities.",
       "regional_grant_source_ids": [
         "regional.SCRC.grants-and-programs"
@@ -2440,8 +2635,11 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.VA.dss.grant-opportunities",
+        "state.VA.governor.grants-resource"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities.",
       "regional_grant_source_ids": [
         "regional.SCRC.grants-and-programs"
@@ -2883,6 +3081,85 @@
       ],
       "project_fit": "Transportation construction workforce pathways using registered apprenticeship, pre-apprenticeship, and integrated education/training, with supportive services.",
       "limitations": "Notice of Intent is required to receive application materials; full application deadline is not stated on the page. Confirm full RFA and period of performance.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.MS.FY2028.highway-safety",
+      "source_id": "state.MS.dps.highway-safety-grants",
+      "title": "Mississippi FY2028 Highway Safety Grant Funding",
+      "funding_agency": "Mississippi Office of Highway Safety",
+      "official_opportunity_url": "https://www.dps.ms.gov/public-safety-planning/highway-safety/grant-application-information",
+      "instrument_type": "state_administered_federal_highway_safety_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2027-01-29",
+      "eligible_applicant_types": "Municipal police departments, county sheriff offices, and other eligible applicants for specialized funding tracks as described in the guidelines.",
+      "project_fit": "Traffic enforcement, occupant protection, traffic records, community/youth outreach, and public information/education.",
+      "limitations": "Law enforcement and non-law-enforcement tracks use different application packets and guidelines. Confirm eligible agency type and allowable costs.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.MS.FY2027.SLCGP",
+      "source_id": "state.MS.mohs.slcgp",
+      "title": "Mississippi State and Local Cybersecurity Grant Program",
+      "funding_agency": "Mississippi Office of Homeland Security",
+      "official_opportunity_url": "https://www.homelandsecurity.ms.gov/grants/homeland-security-state-and-local-cybersecurity-grant-program-slcgp",
+      "instrument_type": "federal_pass_through_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "upcoming_application_window",
+      "application_release_date": "2027-01-04",
+      "closing_date": "2027-02-20",
+      "eligible_applicant_types": "Eligible Mississippi state and local government entities; see current state notice.",
+      "project_fit": "Cybersecurity risk reduction and resilience for state and local government information systems.",
+      "limitations": "Application release is January 4, 2027. The Mississippi state deadline is February 20, 2027; verify match, applicant tier, and eligible costs in the official notice.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.MT.2027.irrigation-development-grant",
+      "source_id": "state.MT.dnrc.grants",
+      "title": "Montana Irrigation Development Grant Program",
+      "funding_agency": "Montana Department of Natural Resources and Conservation",
+      "official_opportunity_url": "https://dnrc.mt.gov/Grants-and-Loans/",
+      "instrument_type": "state_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2027-01-15",
+      "eligible_applicant_types": "See current DNRC program guidance.",
+      "project_fit": "Irrigation development and related eligible natural-resource infrastructure projects in Montana.",
+      "limitations": "Confirm the specific grant guidelines, eligible applicant types, matching requirements, and required application portal before applying.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.MT.2026.ore-planning-grant",
+      "source_id": "state.MT.commerce.ore-planning",
+      "title": "Montana Opportunities in Rural Economies Planning Grant Program",
+      "funding_agency": "Montana Department of Commerce",
+      "official_opportunity_url": "https://commerce.mt.gov/Business/Community-Development/ORE-Planning-Grant-Program",
+      "instrument_type": "state_matching_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2026-12-31",
+      "award_max_usd": 50000,
+      "cost_sharing_required": true,
+      "eligible_applicant_types": "See current program guidelines for eligible rural community applicants and partners.",
+      "project_fit": "Planning projects expected to create positive economic impacts in rural Montana communities.",
+      "limitations": "Matching grant; verify required match and eligible applicant/project conditions in the current program guidelines.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.SC.2027.SCORF-GPS",
+      "source_id": "state.SC.scorf.gps",
+      "title": "South Carolina Opioid Recovery Fund GPS Grant Cycle",
+      "funding_agency": "South Carolina Opioid Recovery Fund Board",
+      "official_opportunity_url": "https://bcbis.sc.gov/apply-for-funds",
+      "instrument_type": "state_opioid_recovery_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "opening_date": "2026-12-14",
+      "closing_date": "2027-01-29",
+      "eligible_applicant_types": "Applicants eligible under the SCORF GPS grant guidelines.",
+      "project_fit": "Projects supporting opioid abatement, recovery, prevention, treatment, and related community response.",
+      "limitations": "Confirm current technical proposal requirements, eligible entities, award caps, and board approval schedule in the official grant manual.",
       "last_checked_utc": "2026-12-25"
     }
   ],
