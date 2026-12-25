@@ -2893,7 +2893,7 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT repository workflow",
       "action": "implemented_permanent_source_ledger_integrity_validator",
-      "commit": "b7fdb97c09ea304f94b0c7ce351f467f5725b1dd",
+      "commit": "0474b999d80f6b45ffc4ec38ba5b71e1585746c9",
       "summary": "Added scripts/validate_source_ledger.py, importable scripts package, tests/test_source_ledger.py, and a CI step. The validator checks the 50-state registry, duplicate source IDs and canonical URLs, source relationship integrity, geocoded candidate coordinates, pending candidates without fabricated scores, funding opportunity source references/IDs, and audit event IDs, commit SHAs, and timestamps. It can be run locally with `python scripts/validate_source_ledger.py`."
     },
     {
@@ -2901,8 +2901,17 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT data-integrity workflow",
       "action": "repaired_duplicate_audit_event_identifiers",
-      "commit": "0474b999d80f6b45ffc4ec38ba5b71e1585746c9",
+      "commit": "cb6cd13d0b46bf9d4844052a0550c8c24b2302e8",
       "summary": "The new CI validator correctly detected two duplicated audit event IDs (016 and 017) that had been reused by separate earlier changes. Preserved all four audit records and assigned unique IDs 057 and 058 to the later framework events. No audit record was deleted or overwritten."
+    },
+    {
+      "event_id": "audit.2026-12-25.060",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "GitHub Actions CI",
+      "action": "verified_permanent_ledger_validator_and_candidate_registry",
+      "commit": "cb6cd13d0b46bf9d4844052a0550c8c24b2302e8",
+      "workflow_run_id": 51858037521,
+      "summary": "CI run 51858037521 completed successfully. Ruff, mypy, seed validation, permanent source-ledger integrity validation, 85 pytest tests, USA portal JavaScript syntax, secret scan, Alembic migration smoke test, seed idempotence, and Docker build (no push) all passed. Ledger validator reported sources=153, states=50, business_locations=19, funding_opportunities=46, audit_events=59."
     }
   ],
   "entity_discoveries": [
