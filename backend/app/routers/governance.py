@@ -20,6 +20,8 @@ from ..models import (
     AuditEvent,
     CoverageSurvey,
     CoverageSurveyReview,
+    CrisisStory,
+    CrisisStoryReview,
     ProviderReview,
     ProviderSubmission,
     Tenant,
@@ -123,6 +125,78 @@ class CoverageSurveyReviewCreate(BaseModel):
     decision: Literal["approve_gap", "reject_gap", "request_revision"]
     evidence_urls: list[AnyHttpUrl] = Field(min_length=1, max_length=50)
     rationale: str = Field(min_length=20, max_length=5000)
+
+
+class CrisisStoryImportItem(BaseModel):
+    story_id: str = Field(pattern=r"^[0-9a-f]{24}$")
+    source_url: AnyHttpUrl
+    publisher_domain: str = Field(min_length=3, max_length=255)
+    headline: str = Field(min_length=5, max_length=1000)
+    published_at_utc: str | None = Field(default=None, max_length=32)
+    region: Literal["Northeast", "Midwest", "South", "West"]
+    search_theme: Literal["hard_story", "positive_opportunity"]
+    query_state_codes: list[str] = Field(min_length=1, max_length=16)
+    geographic_attribution: Literal["regional_query_match_only"]
+    last_seen_at_utc: str = Field(min_length=20, max_length=32)
+    query_matches: list[dict[str, str]] = Field(default_factory=list, max_length=20)
+
+    @model_validator(mode="after")
+    def validate_state_codes(self) -> "CrisisStoryImportItem":
+        if any(code not in STATE_FIPS_BY_CODE for code in self.query_state_codes):
+            raise ValueError("query_state_codes contains an unknown state code")
+        return self
+
+
+class CrisisStoryImportBatch(BaseModel):
+    stories: list[CrisisStoryImportItem] = Field(min_length=1, max_length=250)
+
+
+class DimensionAssessment(BaseModel):
+    impact_level: Literal["none", "low", "moderate", "high", "critical", "unknown"]
+    evidence: str = Field(min_length=20, max_length=5000)
+
+
+class PositiveCounterweight(BaseModel):
+    description: str = Field(min_length=10, max_length=1000)
+    source_url: AnyHttpUrl
+
+
+class CrisisStoryReviewCreate(BaseModel):
+    decision: Literal["approve", "reject", "request_revision"]
+    impact_dimensions: dict[str, DimensionAssessment]
+    planning_horizons: dict[str, str]
+    positive_counterweights: list[PositiveCounterweight] = Field(default_factory=list, max_length=50)
+    positive_counterweight_scan_completed: bool
+    forgiveness_principle_acknowledged: bool
+    accountability_context: str = Field(min_length=20, max_length=5000)
+    evidence_urls: list[AnyHttpUrl] = Field(min_length=1, max_length=50)
+    rationale: str = Field(min_length=20, max_length=5000)
+
+    @model_validator(mode="after")
+    def validate_editorial_requirements(self) -> "CrisisStoryReviewCreate":
+        expected_dimensions = {
+            "financial",
+            "psychological_emotional",
+            "physical",
+            "vocational",
+            "spiritual",
+        }
+        expected_horizons = {
+            "immediate_24_72h",
+            "long_term",
+            "generational_echo",
+        }
+        if set(self.impact_dimensions) != expected_dimensions:
+            raise ValueError("all five iCARE impact dimensions must be assessed exactly once")
+        if set(self.planning_horizons) != expected_horizons:
+            raise ValueError("all three planning horizons must be assessed exactly once")
+        if any(len(note.strip()) < 20 for note in self.planning_horizons.values()):
+            raise ValueError("each planning horizon requires at least 20 characters of analysis")
+        if not self.positive_counterweight_scan_completed:
+            raise ValueError("the positive counterweight scan must be completed")
+        if not self.forgiveness_principle_acknowledged:
+            raise ValueError("the forgiveness principle must be acknowledged")
+        return self
 
 
 class ReviewerContext(BaseModel):
@@ -744,4 +818,298 @@ def list_approved_coverage_gaps(
             CoverageSurveyReview.decision == "approve_gap",
         ).count()
         items.append(_survey_payload(row, count))
+    return {"items": items, "total": total, "limit": limit, "offset": offset}
+
+
+
+def _crisis_story_payload(
+    row: CrisisStory,
+    reviews: list[CrisisStoryReview] | None = None,
+) -> dict[str, object]:
+    payload: dict[str, object] = {
+        "story_id": row.id,
+        "source_url": row.source_url,
+        "publisher_domain": row.publisher_domain,
+        "headline": row.headline,
+        "published_at_utc": row.published_at_utc,
+        "region": row.region,
+        "search_theme": row.search_theme,
+        "query_state_codes": json.loads(row.query_state_codes_json),
+        "geographic_attribution": row.geographic_attribution,
+        "last_seen_at_utc": row.last_seen_at_utc,
+        "query_matches": json.loads(row.query_matches_json),
+        "editorial_status": row.editorial_status,
+        "published_at": row.published_at.isoformat() if row.published_at else None,
+    }
+    if reviews is not None:
+        payload["review_count"] = len(reviews)
+        payload["editorial_reviews"] = [
+            {
+                "reviewer_id": review.reviewer_id,
+                "decision": review.decision,
+                "impact_dimensions": json.loads(review.impact_dimensions_json),
+                "planning_horizons": json.loads(review.planning_horizons_json),
+                "positive_counterweights": json.loads(review.positive_counterweights_json),
+                "positive_counterweight_scan_completed": (
+                    review.positive_counterweight_scan_completed
+                ),
+                "forgiveness_principle_acknowledged": (
+                    review.forgiveness_principle_acknowledged
+                ),
+                "accountability_context": review.accountability_context,
+                "evidence_urls": json.loads(review.evidence_urls_json),
+                "rationale": review.rationale,
+                "reviewed_at": review.created_at.isoformat(),
+            }
+            for review in reviews
+        ]
+    return payload
+
+
+@router.post("/api/admin/crisis-watch/import")
+def import_crisis_watch_stories(
+    payload: CrisisStoryImportBatch,
+    x_admin_token: str | None = Header(default=None),
+    db: Session = Depends(get_db),
+) -> dict[str, object]:
+    _require_admin(x_admin_token)
+    tenant = _public_tenant(db)
+    created = 0
+    updated = 0
+    for item in payload.stories:
+        source_url = str(item.source_url)
+        row = db.query(CrisisStory).filter(CrisisStory.id == item.story_id).first()
+        source_match = (
+            db.query(CrisisStory)
+            .filter(CrisisStory.source_url == source_url)
+            .first()
+        )
+        if source_match is not None and source_match.id != item.story_id:
+            raise HTTPException(
+                status_code=409,
+                detail="source URL already belongs to a different stable story ID",
+            )
+        if row is not None and row.source_url != source_url:
+            raise HTTPException(
+                status_code=409,
+                detail="story ID already belongs to a different source URL",
+            )
+        incoming_matches = item.query_matches
+        if row is None:
+            row = CrisisStory(
+                id=item.story_id,
+                tenant_id=tenant.id,
+                source_url=source_url,
+                publisher_domain=item.publisher_domain.lower(),
+                headline=item.headline,
+                published_at_utc=item.published_at_utc,
+                region=item.region,
+                search_theme=item.search_theme,
+                query_state_codes_json=json.dumps(item.query_state_codes),
+                geographic_attribution=item.geographic_attribution,
+                last_seen_at_utc=item.last_seen_at_utc,
+                query_matches_json=json.dumps(incoming_matches, ensure_ascii=False),
+                editorial_status="pending_editorial_review",
+            )
+            db.add(row)
+            created += 1
+        else:
+            matches = json.loads(row.query_matches_json)
+            for match in incoming_matches:
+                if match not in matches:
+                    matches.append(match)
+            row.query_matches_json = json.dumps(matches, ensure_ascii=False)
+            row.last_seen_at_utc = item.last_seen_at_utc
+            updated += 1
+    db.flush()
+    _audit(
+        db,
+        tenant.id,
+        "admin",
+        "crisis_watch_articles_imported",
+        "crisis_watch_batch",
+        str(uuid4()),
+        {"created": created, "updated": updated, "received": len(payload.stories)},
+    )
+    db.commit()
+    return {"created": created, "updated": updated, "received": len(payload.stories)}
+
+
+@router.get("/api/crisis-watch/inbox")
+def list_crisis_watch_inbox(
+    authorization: str | None = Header(default=None),
+    limit: int = Query(default=50, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+    db: Session = Depends(get_db),
+) -> dict[str, object]:
+    context = _reviewer_context(authorization, db)
+    _require_role(context, {"editor"})
+    query = db.query(CrisisStory).filter(
+        CrisisStory.tenant_id == context.tenant_id,
+        CrisisStory.editorial_status.in_(
+            [
+                "pending_editorial_review",
+                "awaiting_independent_review",
+                "revision_requested",
+            ]
+        ),
+    )
+    total = query.count()
+    rows = (
+        query.order_by(CrisisStory.last_seen_at_utc.desc())
+        .limit(limit)
+        .offset(offset)
+        .all()
+    )
+    items = []
+    for row in rows:
+        count = db.query(CrisisStoryReview).filter(
+            CrisisStoryReview.story_id == row.id,
+            CrisisStoryReview.tenant_id == context.tenant_id,
+        ).count()
+        items.append({**_crisis_story_payload(row), "review_count": count})
+    return {"items": items, "total": total, "limit": limit, "offset": offset}
+
+
+@router.post("/api/crisis-watch/stories/{story_id}/reviews")
+def review_crisis_watch_story(
+    story_id: str,
+    payload: CrisisStoryReviewCreate,
+    authorization: str | None = Header(default=None),
+    db: Session = Depends(get_db),
+) -> dict[str, object]:
+    context = _reviewer_context(authorization, db)
+    _require_role(context, {"editor"})
+    row = db.query(CrisisStory).filter(
+        CrisisStory.id == story_id,
+        CrisisStory.tenant_id == context.tenant_id,
+    ).first()
+    if row is None:
+        raise HTTPException(status_code=404, detail="Crisis Watch story not found")
+    if row.editorial_status in {"published", "rejected"}:
+        raise HTTPException(status_code=409, detail="Crisis Watch story is finalized")
+
+    review = CrisisStoryReview(
+        tenant_id=context.tenant_id,
+        story_id=row.id,
+        reviewer_id=context.reviewer_id,
+        decision=payload.decision,
+        impact_dimensions_json=json.dumps(
+            {
+                key: value.model_dump()
+                for key, value in payload.impact_dimensions.items()
+            },
+            ensure_ascii=False,
+            sort_keys=True,
+        ),
+        planning_horizons_json=json.dumps(
+            payload.planning_horizons,
+            ensure_ascii=False,
+            sort_keys=True,
+        ),
+        positive_counterweights_json=json.dumps(
+            [
+                {
+                    "description": item.description,
+                    "source_url": str(item.source_url),
+                }
+                for item in payload.positive_counterweights
+            ],
+            ensure_ascii=False,
+        ),
+        positive_counterweight_scan_completed=(
+            payload.positive_counterweight_scan_completed
+        ),
+        forgiveness_principle_acknowledged=(
+            payload.forgiveness_principle_acknowledged
+        ),
+        accountability_context=payload.accountability_context.strip(),
+        evidence_urls_json=json.dumps(
+            [str(url) for url in payload.evidence_urls],
+            ensure_ascii=False,
+        ),
+        rationale=payload.rationale.strip(),
+    )
+    db.add(review)
+    try:
+        db.flush()
+    except IntegrityError as exc:
+        db.rollback()
+        raise HTTPException(
+            status_code=409,
+            detail="editor has already reviewed this Crisis Watch story",
+        ) from exc
+
+    approvals = db.query(CrisisStoryReview).filter(
+        CrisisStoryReview.story_id == row.id,
+        CrisisStoryReview.tenant_id == context.tenant_id,
+        CrisisStoryReview.decision == "approve",
+    ).count()
+    rejections = db.query(CrisisStoryReview).filter(
+        CrisisStoryReview.story_id == row.id,
+        CrisisStoryReview.tenant_id == context.tenant_id,
+        CrisisStoryReview.decision == "reject",
+    ).count()
+    if rejections:
+        row.editorial_status = "rejected"
+        row.published_at = None
+    elif approvals >= 2:
+        row.editorial_status = "published"
+        row.published_at = _now()
+    elif payload.decision == "request_revision":
+        row.editorial_status = "revision_requested"
+    else:
+        row.editorial_status = "awaiting_independent_review"
+
+    _audit(
+        db,
+        context.tenant_id,
+        context.reviewer_id,
+        "crisis_watch_editorial_review_recorded",
+        "crisis_story",
+        row.id,
+        {"decision": payload.decision, "editorial_status": row.editorial_status},
+    )
+    db.commit()
+    return {
+        "story_id": row.id,
+        "editorial_status": row.editorial_status,
+        "review_count": approvals + rejections,
+        "published_at": row.published_at.isoformat() if row.published_at else None,
+    }
+
+
+@router.get("/api/crisis-watch/stories")
+def list_published_crisis_watch_stories(
+    region: str | None = Query(default=None, max_length=24),
+    limit: int = Query(default=50, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+    db: Session = Depends(get_db),
+) -> dict[str, object]:
+    query = db.query(CrisisStory).filter(
+        CrisisStory.tenant_id == "public",
+        CrisisStory.editorial_status == "published",
+    )
+    if region:
+        query = query.filter(CrisisStory.region == region)
+    total = query.count()
+    rows = (
+        query.order_by(CrisisStory.published_at.desc())
+        .limit(limit)
+        .offset(offset)
+        .all()
+    )
+    items = []
+    for row in rows:
+        reviews = (
+            db.query(CrisisStoryReview)
+            .filter(
+                CrisisStoryReview.story_id == row.id,
+                CrisisStoryReview.tenant_id == "public",
+                CrisisStoryReview.decision == "approve",
+            )
+            .order_by(CrisisStoryReview.created_at)
+            .all()
+        )
+        items.append(_crisis_story_payload(row, reviews))
     return {"items": items, "total": total, "limit": limit, "offset": offset}
