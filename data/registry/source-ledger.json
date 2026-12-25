@@ -1476,6 +1476,163 @@
       "last_checked_utc": "2026-12-25",
       "verification_status": "official_source_confirmed_discovery_resource",
       "related_source_ids": []
+    },
+    {
+      "source_id": "state.AR.commerce.community-assistance",
+      "title": "Arkansas Community Assistance Grant Program",
+      "publisher": "Arkansas Department of Commerce / Arkansas Economic Development Commission",
+      "jurisdiction": "AR",
+      "source_class": "state_community_development_matching_grant",
+      "canonical_url": "https://commerce.arkansas.gov/applications-open-for-2026-community-assistance-grant-program-on-july-1/",
+      "access_method": "Official program announcement and AEDC application link",
+      "coverage": "Community and nonprofit projects addressing economic opportunity, poverty reduction, self-sufficiency, and community revitalization; priorities include childhood food insecurity, unemployment, education, victim services, housing, nutrition, and emergency services.",
+      "limitations": "FY2027 application window ran July 1 through August 15, 2026 and is closed. Program offered a 20% match and up to $1.5 million per applicant per fiscal year; confirm next cycle.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_closed_cycle",
+      "related_source_ids": [
+        "state.AR.education.grants"
+      ]
+    },
+    {
+      "source_id": "state.AR.education.grants",
+      "title": "Arkansas Department of Education Grant Opportunities",
+      "publisher": "Arkansas Department of Education, Division of Elementary and Secondary Education",
+      "jurisdiction": "AR",
+      "source_class": "state_agency_grant_discovery_directory",
+      "canonical_url": "https://dese.ade.arkansas.gov/Offices/communications/grant-opportunities",
+      "access_method": "Official agency grant and resource opportunity list; links to Commissioner's Memos",
+      "coverage": "Grant opportunities for Arkansas districts, schools, educators, and external education-related funding sources.",
+      "limitations": "Education agency-specific, not a statewide grant directory; current solicitations are found through Commissioner Memos and individual program contacts.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.HI.dhhl.grants",
+      "title": "Hawaii Department of Hawaiian Home Lands Grants",
+      "publisher": "Hawaii Department of Hawaiian Home Lands",
+      "jurisdiction": "HI",
+      "source_class": "state_agency_community_development_grant",
+      "canonical_url": "https://dhhl.hawaii.gov/grants/",
+      "access_method": "Official annual grant RFPs and Hawaii Awards & Notices Data System postings",
+      "coverage": "Annual grants to nonprofit organizations whose purpose benefits Native Hawaiians under the Native Hawaiian Development Program Plan.",
+      "limitations": "FY2027 RFP deadlines listed for November 25 and December 1, 2026 have passed. Official postings and addenda are on the HANDS system; applicant and project requirements are program-specific.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_closed_cycle",
+      "related_source_ids": [
+        "state.HI.hands.procurement"
+      ]
+    },
+    {
+      "source_id": "state.HI.ohs.grants",
+      "title": "Hawaii Office of Homeland Security Grants Branch",
+      "publisher": "Hawaii Department of Law Enforcement, Office of Homeland Security",
+      "jurisdiction": "HI",
+      "source_class": "state_administered_federal_security_grant_directory",
+      "canonical_url": "https://law.hawaii.gov/ohs/grants/",
+      "access_method": "Official state administrative agency grant information and pass-through process",
+      "coverage": "Federal DHS/FEMA preparedness, security, resilience, Homeland Security Grant Program, State and Local Cybersecurity Grant Program, and Nonprofit Security Grant Program.",
+      "limitations": "The office applies for and administers federal funds as state administrative agency; eligible subapplicants and application windows vary by program.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.HI.hands.procurement"
+      ]
+    },
+    {
+      "source_id": "state.HI.ocs.grants-in-aid",
+      "title": "Hawaii Office of Community Services Grants-in-Aid",
+      "publisher": "Hawaii Department of Labor and Industrial Relations, Office of Community Services",
+      "jurisdiction": "HI",
+      "source_class": "state_legislative_grant_program",
+      "canonical_url": "https://labor.hawaii.gov/ocs/service-programs-index/gia/",
+      "access_method": "Official operating and capital improvement grant guidance",
+      "coverage": "Hawaii Legislature Grants-in-Aid appropriations for organization program expenses and capital improvement projects.",
+      "limitations": "Page applies only to grants assigned to OCS program ID LBR 903; the Legislature determines awardees, award amount, use, and administering department. Last updated August 2025.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_program_reference_stale_page",
+      "related_source_ids": [
+        "state.HI.hands.procurement"
+      ]
+    },
+    {
+      "source_id": "state.HI.hands.procurement",
+      "title": "Hawaii Awards & Notices Data System (HANDS)",
+      "publisher": "Hawaii State Procurement Office",
+      "jurisdiction": "HI",
+      "source_class": "statewide_public_notice_and_procurement_portal",
+      "canonical_url": "https://hands.ehawaii.gov/hands/",
+      "access_method": "Public search for state procurement, RFP, grant, and award notices",
+      "coverage": "Official public postings and solicitation notices from Hawaii state agencies, including grant RFPs such as DHHL FY2027 grants.",
+      "limitations": "A notice search portal rather than a single grant eligibility catalog; follow each agency's solicitation and addenda.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.NE.ded.programs",
+      "title": "Nebraska Department of Economic Development Programs and Open Opportunities",
+      "publisher": "Nebraska Department of Economic Development",
+      "jurisdiction": "NE",
+      "source_class": "statewide_economic_development_grant_program_directory",
+      "canonical_url": "https://opportunity.nebraska.gov/",
+      "access_method": "Official program directory and open opportunity links",
+      "coverage": "More than 50 grant programs and initiatives for Nebraska communities, businesses, and residents, including CDBG, housing, and business innovation programs.",
+      "limitations": "Individual programs have separate applicant, geography, match, and deadline rules; use the specific program page and application system.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.NE.ded.sbir-sttr",
+        "state.NE.crime-commission.grants"
+      ]
+    },
+    {
+      "source_id": "state.NE.crime-commission.grants",
+      "title": "Nebraska Crime Commission Grant Announcements",
+      "publisher": "Nebraska Commission on Law Enforcement and Criminal Justice",
+      "jurisdiction": "NE",
+      "source_class": "state_administered_federal_and_state_public_safety_grant_directory",
+      "canonical_url": "https://ncc.nebraska.gov/grant-announcements",
+      "access_method": "Official grant announcements, RFAs, and Euna/AmpliFund application links",
+      "coverage": "Nebraska justice, crisis intervention, JAG, juvenile services, violence prevention, and related public safety grant programs.",
+      "limitations": "Program-specific eligible applicants and strict application deadlines; some FY2028 opportunities close December 30, 2026 at 5:00 p.m. Central with no extensions or email/paper submissions.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.NE.ded.programs"
+      ]
+    },
+    {
+      "source_id": "state.NE.ded.sbir-sttr",
+      "title": "Nebraska SBIR/STTR Matching Grant Program",
+      "publisher": "Nebraska Department of Economic Development",
+      "jurisdiction": "NE",
+      "source_class": "state_small_business_innovation_matching_grant",
+      "canonical_url": "https://opportunity.nebraska.gov/programs/business/sbir-sttr/",
+      "access_method": "Official program guide and Euna/AmpliFund application links",
+      "coverage": "Nebraska matching grants for qualifying for-profit small businesses that receive federal SBIR/STTR awards; Phase 0 proposal preparation, Phase I, and Phase II commercialization.",
+      "limitations": "Applicants must meet federal SBIR/STTR qualifications and conduct at least 51% of proposed activity in Nebraska. Fiscal-year applications run July 1 through June 30 or until funds are exhausted.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.NE.ded.programs"
+      ]
+    },
+    {
+      "source_id": "state.NE.ndot.grants",
+      "title": "Nebraska Department of Transportation Grant Portal",
+      "publisher": "Nebraska Department of Transportation",
+      "jurisdiction": "NE",
+      "source_class": "state_transportation_grant_discovery_portal",
+      "canonical_url": "https://ndotgrants.nebraska.gov/",
+      "access_method": "Official grant pairing, overview, and applicant guidance portal",
+      "coverage": "Transportation-related grant discovery and matching support for Nebraska applicants and projects.",
+      "limitations": "Specialized transportation funding portal; each listed program has separate eligibility and administering agency requirements.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.NE.ded.programs"
+      ]
     }
   ],
   "research_queue": [
@@ -1820,6 +1977,14 @@
       "action": "updated_restart_checkpoint_for_37_state_grant_source_coverage",
       "commit": "ef089d7b0baa60bd026cbe77fff87037eae55de5",
       "summary": "Updated durable checkpoint to 95 canonical source records, 37 states with state-specific grant/funding sources, and 24 dated opportunity snapshots. Mississippi, Montana, South Carolina, and Virginia were added; 13 states remain queued."
+    },
+    {
+      "event_id": "audit.2026-12-25.037",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_AR_HI_NE_state_grant_sources_and_nebraska_opportunities",
+      "commit": "399a8d83fabfc5b7eda7cbf34da58acd2b6138b7",
+      "summary": "Added Arkansas Commerce Community Assistance and ADE education grant sources; Hawaii DHHL, Office of Homeland Security, Office of Community Services, and HANDS procurement/notice sources; Nebraska DED program directory, Crime Commission grant announcements, SBIR/STTR, and NDOT grant portal. Added Nebraska FY2028 Byrne SCIP and Byrne JAG deadlines December 30, 2026 and Nebraska SBIR/STTR FY2027 through June 30, 2027. Arkansas FY2027 Community Assistance Grant cycle is explicitly recorded as closed (August 15, 2026); Hawaii FY2027 DHHL cycles are closed."
     }
   ],
   "entity_discoveries": [
@@ -2069,8 +2234,11 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.AR.commerce.community-assistance",
+        "state.AR.education.grants"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -2164,8 +2332,13 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.HI.dhhl.grants",
+        "state.HI.ohs.grants",
+        "state.HI.ocs.grants-in-aid",
+        "state.HI.hands.procurement"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -2394,8 +2567,13 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.NE.ded.programs",
+        "state.NE.crime-commission.grants",
+        "state.NE.ded.sbir-sttr",
+        "state.NE.ndot.grants"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -3168,6 +3346,64 @@
       "eligible_applicant_types": "Applicants eligible under the SCORF GPS grant guidelines.",
       "project_fit": "Projects supporting opioid abatement, recovery, prevention, treatment, and related community response.",
       "limitations": "Confirm current technical proposal requirements, eligible entities, award caps, and board approval schedule in the official grant manual.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.NE.SFY2028.Byrne-SCIP",
+      "source_id": "state.NE.crime-commission.grants",
+      "title": "Nebraska SFY2028 Byrne State Crisis Intervention Program",
+      "funding_agency": "Nebraska Commission on Law Enforcement and Criminal Justice",
+      "official_opportunity_url": "https://ncc.nebraska.gov/grant-announcements",
+      "application_url": "https://ne.amplifund.com/Public/Opportunities/Details/d1144e51-0640-4cb0-b1f9-c7dee3e2b8a5",
+      "instrument_type": "federal_pass_through_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2026-12-30",
+      "closing_time_local": "17:00",
+      "time_zone": "America/Chicago",
+      "eligible_applicant_types": "Eligible applicants specified in the Nebraska SCIP RFA.",
+      "project_fit": "State crisis intervention and eligible public-safety-related projects under the Byrne SCIP program.",
+      "limitations": "No extensions, email submissions, or paper applications. Must apply through the Euna/AmpliFund portal and follow the current RFA.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.NE.SFY2028.Byrne-JAG",
+      "source_id": "state.NE.crime-commission.grants",
+      "title": "Nebraska SFY2028 Byrne Justice Assistance Grant",
+      "funding_agency": "Nebraska Commission on Law Enforcement and Criminal Justice",
+      "official_opportunity_url": "https://ncc.nebraska.gov/grant-announcements",
+      "application_url": "https://ne.amplifund.com/Public/Opportunities/Details/4b6a7e2b-0e8d-4d79-9e29-1ae801bf8e9c",
+      "instrument_type": "federal_pass_through_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2026-12-30",
+      "closing_time_local": "17:00",
+      "time_zone": "America/Chicago",
+      "eligible_applicant_types": "Eligible applicants specified in the Nebraska Byrne JAG RFA.",
+      "project_fit": "Justice assistance projects under the Byrne JAG program.",
+      "limitations": "No extensions, email submissions, or paper applications. Must apply through the Euna/AmpliFund portal and follow the current RFA.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.NE.SBIR-STTR.FY2027",
+      "source_id": "state.NE.ded.sbir-sttr",
+      "title": "Nebraska SBIR/STTR Matching Grant Program — FY2027",
+      "funding_agency": "Nebraska Department of Economic Development",
+      "official_opportunity_url": "https://opportunity.nebraska.gov/programs/business/sbir-sttr/",
+      "instrument_type": "state_matching_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_fiscal_year_application",
+      "opening_date": "2026-07-07",
+      "closing_date": "2027-06-30",
+      "closing_time_local": "23:55",
+      "time_zone": "America/Chicago",
+      "total_funding_available_usd": 6000000,
+      "eligible_applicant_types": [
+        "qualifying for-profit small businesses"
+      ],
+      "geographic_rule": "At least 51% of the proposed activities must be conducted in Nebraska; federal SBIR/STTR qualifications apply.",
+      "project_fit": "Phase 0 proposal preparation, Phase I research, and Phase II commercialization matching support for federal SBIR/STTR awardees.",
+      "limitations": "Phase 0 reimbursement up to $5,000; Phase I match up to $150,000 or 65% of federal award; Phase II match up to $300,000 or 65% of federal award. Subject to annual budget and funds available.",
       "last_checked_utc": "2026-12-25"
     }
   ],
