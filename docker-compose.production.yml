@@ -1,0 +1,87 @@
+name: icare-godfirst
+
+services:
+  database:
+    image: postgis/postgis:16-3.5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: icare
+      POSTGRES_USER: icare
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD to a 64-character hex secret}
+    volumes:
+      - icare-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U icare -d icare"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    networks:
+      - backend
+    security_opt:
+      - no-new-privileges:true
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: icare-godfirst-api:production
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql+psycopg2://icare:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@database:5432/icare
+      ADMIN_TOKEN: ${ADMIN_TOKEN:?Set ADMIN_TOKEN to a high-entropy secret}
+      CORS_ORIGINS: https://${DOMAIN:?Set DOMAIN to the public DNS name}
+      NWS_USER_AGENT: ${NWS_USER_AGENT:?Set NWS_USER_AGENT with an operational contact}
+      LIVE_CACHE_TTL_SECONDS: "600"
+    depends_on:
+      database:
+        condition: service_healthy
+    expose:
+      - "8000"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=4)"
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+    networks:
+      - backend
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m,mode=1777
+
+  proxy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      DOMAIN: ${DOMAIN:?Set DOMAIN to the public DNS name}
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    networks:
+      - backend
+    security_opt:
+      - no-new-privileges:true
+
+networks:
+  backend:
+    driver: bridge
+
+volumes:
+  icare-postgres:
+  caddy-data:
+  caddy-config:
