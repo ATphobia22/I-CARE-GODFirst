@@ -1,0 +1,20 @@
+[
+  {
+    "geoid": "10001",
+    "state_fips": "10",
+    "county_fips": "001",
+    "name": "Kent County"
+  },
+  {
+    "geoid": "10003",
+    "state_fips": "10",
+    "county_fips": "003",
+    "name": "New Castle County"
+  },
+  {
+    "geoid": "10005",
+    "state_fips": "10",
+    "county_fips": "005",
+    "name": "Sussex County"
+  }
+]

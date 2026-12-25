@@ -1,0 +1,39 @@
+[
+  {
+    "name": "U.S. Census Bureau TIGERweb \u2014 Delaware counties",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_de.html",
+    "purpose": "Official BAS27 GEOIDs for 3 Delaware county-equivalents.",
+    "source_type": "federal_primary",
+    "as_of": "2026-11-30"
+  },
+  {
+    "name": "Delaware 211",
+    "url": "https://delaware211.org/",
+    "purpose": "Dial 211 for community resources. Free confidential referral. Confirm local coverage.",
+    "source_type": "state_resource"
+  },
+  {
+    "name": "USDA Rural Development \u2014 Community Facilities",
+    "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
+    "purpose": "Federal loans/grants for essential community facilities in rural areas.",
+    "source_type": "federal_primary"
+  },
+  {
+    "name": "Grants.gov",
+    "url": "https://www.grants.gov/",
+    "purpose": "Official federal opportunity search.",
+    "source_type": "federal_primary"
+  },
+  {
+    "name": "988 Suicide & Crisis Lifeline",
+    "url": "https://988lifeline.org/",
+    "purpose": "24/7 free confidential support.",
+    "source_type": "federal_resource"
+  },
+  {
+    "name": "United Way 211 National Locator",
+    "url": "https://www.211.org/",
+    "purpose": "National entry to find local 211.",
+    "source_type": "national_resource"
+  }
+]
