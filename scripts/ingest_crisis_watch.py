@@ -162,6 +162,7 @@ def ingest_articles(
     articles: list[tuple[dict[str, Any], str, str, list[str]]],
     now: datetime | None = None,
     failed_queries: list[dict[str, str]] | None = None,
+    query_count: int | None = None,
 ) -> dict[str, Any]:
     """Persist new unique articles and append a durable ingestion-run record."""
     collected_at = now or datetime.now(timezone.utc)
@@ -191,6 +192,14 @@ def ingest_articles(
         story_id = str(candidate["story_id"])
         story_path = stories_dir / f"{story_id}.json"
         if story_id in seen_ids:
+            existing = json.loads(story_path.read_text(encoding="utf-8"))
+            matches = existing.get("query_matches", [])
+            match = candidate["query_matches"][0]
+            if match not in matches:
+                matches.append(match)
+            existing["query_matches"] = matches
+            existing["last_seen_at_utc"] = candidate["last_seen_at_utc"]
+            _write_json(story_path, existing)
             duplicate_count += 1
             continue
         seen_ids.add(story_id)
@@ -220,7 +229,7 @@ def ingest_articles(
         "generated_at_utc": collected_at.isoformat().replace("+00:00", "Z"),
         "source_provider": "GDELT DOC 2.0 API",
         "status": status,
-        "query_count": len(articles) if not failed_queries else None,
+        "query_count": query_count,
         "article_matches_processed": len(articles),
         "new_story_count": len(new_ids),
         "duplicate_match_count": duplicate_count,
@@ -332,6 +341,7 @@ def run_daily_ingestion(
         batches,
         now=collected_at,
         failed_queries=failed_queries,
+        query_count=successful_queries,
     )
     result["query_count"] = successful_queries
     result["failed_query_count"] = len(failed_queries)
