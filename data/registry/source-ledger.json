@@ -752,7 +752,7 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT geospatial research workflow",
       "action": "geocoded_12_historical_lighthouse_business_candidates",
-      "commit": "c25aa005b2d68955c063a28acaf40aa7c12c8871",
+      "commit": "1948c8555f0fcfdf42edfc1149d77a84df0265f0",
       "summary": "Resolved all 12 historical Lighthouse Test business candidate locations using Mapbox Search Box POI/address geocoding. Saved coordinates, Mapbox feature IDs, and precision class to the durable entity_discoveries ledger. Four results were rooftop address matches; remaining results are POI points. This is secondary geocoding only and does not establish current operating status or independent business verification. No Lighthouse scores were modified."
     },
     {
@@ -762,6 +762,22 @@
       "action": "established_GodFirst_positive_community_impact_operating_framework",
       "commit": "cf1a22839bd7216f96037593f4ecc6a13ed5ab35",
       "summary": "Created docs/positive-impact-framework.json as canonical schema 1.0.0. It formalizes the Christian Love·Grace·Mercy mission; Fortune 500-style operating model; five dimensions; separate Lighthouse score and net verdict; non-shaming public-offer assessment; resource taxonomy; verification lifecycle; distinction between listing/referral/service connection/confirmed need met; Crisis Watch three horizons and positive-counterweight scan; privacy and non-coercion safeguards; map layers; grant pipeline; and scripture theme references. Integrated the standard into README, Lighthouse/Crisis Watch domain guide, and project restart save state."
+    },
+    {
+      "event_id": "audit.2026-12-25.019",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "implemented_public_lighthouse_map",
+      "commit": "ff129866c6089b04083425bcaebc01879e5e3bf0",
+      "summary": "Added a responsive interactive Business Lighthouse Test map to frontend/usa.html and frontend/js/usa.js. It loads the public research ledger and typed scorecard API, joins records by explicit assessment_name, displays geocoded points with positive/negative verdict styling, supports state/verdict filters, and shows score vintage and location precision in popups. Uses MapLibre GL JS with OpenStreetMap tiles and attribution; did not embed the unrestricted Mapbox public token."
+    },
+    {
+      "event_id": "audit.2026-12-25.020",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "added_lighthouse_map_location_contract_test",
+      "commit": "c416ec5cdbadd9a944f0dcd7bf039d2a703167e1",
+      "summary": "Extended the research-ledger API test to require all 12 location candidates to have stable assessment_name, latitude, longitude, and Mapbox feature ID, and to reject session-scoped provider references from the durable response."
     }
   ],
   "entity_discoveries": [
