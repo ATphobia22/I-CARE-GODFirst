@@ -12,7 +12,8 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
-import httpx
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -280,7 +281,7 @@ def fetch_articles(
     max_records: int = 30,
     timeout: float = 35.0,
 ) -> list[dict[str, Any]]:
-    """Fetch one GDELT DOC article-list page with bounded retry on transient errors."""
+    """Fetch one GDELT DOC article-list page with bounded transient-error retry."""
     params = {
         "query": query,
         "mode": "ArtList",
@@ -289,24 +290,27 @@ def fetch_articles(
         "sort": "DateDesc",
         "timespan": "1d",
     }
+    request_url = f"{GDELT_API_URL}?{urlencode(params)}"
     last_error: Exception | None = None
     for attempt in range(3):
+        request = Request(
+            request_url,
+            headers={"Accept": "application/json", "User-Agent": USER_AGENT},
+        )
         try:
-            response = httpx.get(
-                GDELT_API_URL,
-                params=params,
-                headers={"Accept": "application/json", "User-Agent": USER_AGENT},
-                timeout=timeout,
-            )
-            if response.status_code == 429 or response.status_code >= 500:
-                response.raise_for_status()
-            response.raise_for_status()
-            payload = response.json()
+            with urlopen(request, timeout=timeout) as response:
+                payload = json.loads(response.read().decode("utf-8"))
             articles = payload.get("articles")
             if not isinstance(articles, list):
                 raise ValueError("GDELT response did not contain an articles array")
             return [article for article in articles if isinstance(article, dict)]
-        except (httpx.HTTPError, ValueError) as exc:
+        except HTTPError as exc:
+            last_error = exc
+            if exc.code != 429 and exc.code < 500:
+                break
+            if attempt < 2:
+                time.sleep(2 ** attempt)
+        except (URLError, TimeoutError, ValueError, json.JSONDecodeError) as exc:
             last_error = exc
             if attempt < 2:
                 time.sleep(2 ** attempt)
