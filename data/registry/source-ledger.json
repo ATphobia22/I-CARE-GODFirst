@@ -2575,7 +2575,7 @@
       "summary": "Resolved all 12 historical Lighthouse Test business candidate locations using Mapbox Search Box POI/address geocoding. Saved coordinates, Mapbox feature IDs, and precision class to the durable entity_discoveries ledger. Four results were rooftop address matches; remaining results are POI points. This is secondary geocoding only and does not establish current operating status or independent business verification. No Lighthouse scores were modified."
     },
     {
-      "event_id": "audit.2026-12-25.016",
+      "event_id": "audit.2026-12-25.057",
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT repository workflow",
       "action": "established_GodFirst_positive_community_impact_operating_framework",
@@ -2599,7 +2599,7 @@
       "summary": "Extended the research-ledger API test to require all 12 location candidates to have stable assessment_name, latitude, longitude, and Mapbox feature ID, and to reject session-scoped provider references from the durable response."
     },
     {
-      "event_id": "audit.2026-12-25.017",
+      "event_id": "audit.2026-12-25.058",
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT repository workflow",
       "action": "exposed_positive_impact_framework_through_read_only_api",
@@ -2895,6 +2895,14 @@
       "action": "implemented_permanent_source_ledger_integrity_validator",
       "commit": "b7fdb97c09ea304f94b0c7ce351f467f5725b1dd",
       "summary": "Added scripts/validate_source_ledger.py, importable scripts package, tests/test_source_ledger.py, and a CI step. The validator checks the 50-state registry, duplicate source IDs and canonical URLs, source relationship integrity, geocoded candidate coordinates, pending candidates without fabricated scores, funding opportunity source references/IDs, and audit event IDs, commit SHAs, and timestamps. It can be run locally with `python scripts/validate_source_ledger.py`."
+    },
+    {
+      "event_id": "audit.2026-12-25.059",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT data-integrity workflow",
+      "action": "repaired_duplicate_audit_event_identifiers",
+      "commit": "0474b999d80f6b45ffc4ec38ba5b71e1585746c9",
+      "summary": "The new CI validator correctly detected two duplicated audit event IDs (016 and 017) that had been reused by separate earlier changes. Preserved all four audit records and assigned unique IDs 057 and 058 to the later framework events. No audit record was deleted or overwritten."
     }
   ],
   "entity_discoveries": [
