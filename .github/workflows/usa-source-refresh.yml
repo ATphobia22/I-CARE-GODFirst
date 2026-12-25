@@ -65,27 +65,40 @@ jobs:
           import urllib.request
 
           headers = {"User-Agent": "i-CARE-USA-source-monitor/1.0"}
-          census_params = urllib.parse.urlencode({
-              "where": "STATE = '18'",
-              "outFields": "GEOID,STATE,COUNTY,NAME",
-              "returnGeometry": "false",
-              "f": "json",
-          })
-          census_url = (
-              "https://tigerweb.geo.census.gov/arcgis/rest/services/"
-              "TIGERweb/State_County/MapServer/1/query?" + census_params
-          )
-          census_request = urllib.request.Request(census_url, headers=headers)
-          with urllib.request.urlopen(census_request, timeout=30) as response:
-              census = json.load(response)
-          features = census.get("features", [])
-          if census.get("error") or len(features) != 92:
-              raise SystemExit(f"Census TIGERweb: expected 92 Indiana counties, received {len(features)}")
-          for feature in features:
-              attributes = feature.get("attributes", {})
-              if not str(attributes.get("GEOID", "")).startswith("18"):
-                  raise SystemExit("Census TIGERweb returned a county outside Indiana FIPS 18")
-          print(json.dumps({"source": "Census TIGERweb", "status": "ok", "indiana_counties": len(features)}))
+          county_counts = {"17": 102, "18": 92, "21": 120, "39": 88}
+          checked_counties = {}
+          for state_fips, expected_count in county_counts.items():
+              census_params = urllib.parse.urlencode({
+                  "where": "STATE = '" + state_fips + "'",
+                  "outFields": "GEOID,STATE,COUNTY,NAME",
+                  "returnGeometry": "false",
+                  "f": "json",
+              })
+              census_url = (
+                  "https://tigerweb.geo.census.gov/arcgis/rest/services/"
+                  "TIGERweb/State_County/MapServer/1/query?" + census_params
+              )
+              census_request = urllib.request.Request(census_url, headers=headers)
+              with urllib.request.urlopen(census_request, timeout=30) as response:
+                  census = json.load(response)
+              features = census.get("features", [])
+              if census.get("error") or len(features) != expected_count:
+                  raise SystemExit(
+                      f"Census TIGERweb FIPS {state_fips}: expected "
+                      f"{expected_count} counties, received {len(features)}"
+                  )
+              for feature in features:
+                  attributes = feature.get("attributes", {})
+                  if not str(attributes.get("GEOID", "")).startswith(state_fips):
+                      raise SystemExit(
+                          f"Census TIGERweb returned a county outside state FIPS {state_fips}"
+                      )
+              checked_counties[state_fips] = len(features)
+          print(json.dumps({
+              "source": "Census TIGERweb",
+              "status": "ok",
+              "curated_state_counties": checked_counties,
+          }))
 
           state_fips = [
               "01", "02", "04", "05", "06", "08", "09", "10", "12", "13",
