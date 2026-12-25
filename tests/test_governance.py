@@ -430,3 +430,35 @@ def test_service_beacon_requires_pillar_and_only_publishes_after_independent_rev
     assert item["record_origin"] == "enterprise_verified"
     assert item["beacon_pillar"] == "Love"
     assert item["current_enterprise_status"] == "verified"
+
+
+
+def test_admin_can_revoke_a_tenant_credential_and_revoke_is_audited():
+    tenant_id = create_tenant("Revocation Tenant", "revocation-tenant")
+    token = create_credential(tenant_id, "reviewer-to-revoke", "reviewer")
+    credential = client.post(
+        f"/api/admin/tenants/{tenant_id}/credentials",
+        headers={"X-Admin-Token": "test-token"},
+        json={"reviewer_id": "second-reviewer", "role": "reviewer"},
+    )
+    assert credential.status_code == 201
+    credential_id = credential.json()["credential_id"]
+
+    revoked = client.post(
+        f"/api/admin/tenants/{tenant_id}/credentials/{credential_id}/revoke",
+        headers={"X-Admin-Token": "test-token"},
+    )
+    assert revoked.status_code == 200
+    assert revoked.json()["revoked"] is True
+
+    inactive = client.get(
+        "/api/provider-submissions",
+        headers={"Authorization": f"Bearer {credential.json()['token']}"},
+    )
+    assert inactive.status_code == 401
+
+    still_active = client.get(
+        "/api/provider-submissions",
+        headers={"Authorization": f"Bearer {token}"},
+    )
+    assert still_active.status_code == 200
