@@ -386,7 +386,9 @@ def main() -> int:
             return 1
         if _canonical_registry_for_comparison(
             current_registry
-        ) != _canonical_registry_for_comparison(registry):
+        ) != _canonical_registry_for_comparison(
+            registry
+        ):
             print(
                 "Love Grace Mercy registry content is stale; rebuild it with "
                 "scripts/build_lgm_registry.py.",
