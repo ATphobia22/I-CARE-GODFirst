@@ -1,0 +1,80 @@
+[
+  {
+    "name": "U.S. Census Bureau TIGERweb — Ohio counties",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_oh.html",
+    "purpose": "Official 2026 BAS27 county names, county FIPS, and five-digit GEOIDs.",
+    "source_type": "federal_primary",
+    "refresh": "Annual/current Census vintage; verified source date 2026-11-30.",
+    "as_of": "2026-11-30"
+  },
+  {
+    "name": "Ohio Open Data — DataOhio Portal",
+    "url": "https://data.ohio.gov/",
+    "purpose": "Statewide data catalog aggregating public datasets from Ohio agencies and entities, including health, public safety, and government operations.",
+    "source_type": "state_primary",
+    "refresh": "Dataset-level refresh dates govern; some catalog records are restricted and require access approval."
+  },
+  {
+    "name": "Ohio Geographically Referenced Information Program — OGRIP",
+    "url": "https://das.ohio.gov/technology-and-strategy/data-and-efficiency/ogrip",
+    "purpose": "Official GIS coordination program supporting state and local government mapping, standards, geodata downloads, address points, roads, imagery, elevation, and LiDAR.",
+    "source_type": "state_primary",
+    "refresh": "Public geospatial datasets and REST services have source-specific metadata and publication dates."
+  },
+  {
+    "name": "Ohio Geospatial Open Data — GEOhio",
+    "url": "https://das.ohio.gov/technology-and-strategy/OGRIP/data_services",
+    "purpose": "Public geospatial data catalog and REST service endpoints for state and local GIS layers; public download datasets are listed as having no use restrictions.",
+    "source_type": "state_primary",
+    "refresh": "Inspect each hosted service's metadata, owner, spatial reference, and update date."
+  },
+  {
+    "name": "Ohio Department of Health — Find Local Health Departments",
+    "url": "https://odh.ohio.gov/find-local-health-departments",
+    "purpose": "Official directory and map for city and county local health districts, with address-based lookup and full district listings.",
+    "source_type": "state_primary",
+    "refresh": "ODH-maintained directory; confirm individual department contacts and current operating status."
+  },
+  {
+    "name": "Ohio Department of Health — Explore Data and Statistics",
+    "url": "https://odh.ohio.gov/explore-data-and-stats",
+    "purpose": "Official public health applications and reports, including county-level health indicators, healthcare access, population health, and licensed facilities/services search.",
+    "source_type": "state_primary",
+    "refresh": "Each dashboard or report has its own update date and data dictionary."
+  },
+  {
+    "name": "Ohio Department of Health — OneSource Dataset",
+    "url": "https://data.ohio.gov/wps/portal/gov/data/view/ohio-department-of-health-onesource",
+    "purpose": "Searchable healthcare and public-health organization dataset covering hospitals, nursing homes, pharmacies, local health departments, behavioral health, EMS, laboratories, and other licensed or regulated organizations.",
+    "source_type": "state_primary_restricted",
+    "refresh": "DataOhio lists daily refresh frequency, but the dataset requires login and access approval; this package does not bypass or claim restricted access."
+  },
+  {
+    "name": "Ohio 211 — Statewide Community Resource Directory and Data Dashboard",
+    "url": "https://ohio211.org/data",
+    "purpose": "Statewide 24/7 community referral system now serving all 88 counties; public dashboard reports aggregated contact volume, needs, referrals, and unmet needs.",
+    "source_type": "state_resource",
+    "refresh": "Dashboard data are aggregated to protect caller privacy; no individual caller records or provider API access is claimed."
+  },
+  {
+    "name": "Ohio Emergency Management Agency — County Emergency Management",
+    "url": "https://ema.ohio.gov/",
+    "purpose": "Official statewide disaster preparedness, alerts, recovery assistance, and links to county emergency management agencies.",
+    "source_type": "state_primary",
+    "refresh": "Agency announcements and county contact pages are maintained by Ohio EMA; this is a reference catalog, not a live incident API."
+  },
+  {
+    "name": "Ohio Geospatial — State Owned Real Property",
+    "url": "https://das.ohio.gov/technology-and-strategy/data-and-efficiency/ogrip/projects/sorp",
+    "purpose": "Public interactive map and downloadable spreadsheet of state-owned real property, compiled from state agency GIS submissions.",
+    "source_type": "state_primary",
+    "refresh": "Agency submissions and map publication dates govern; property ownership is not proof of public service availability."
+  },
+  {
+    "name": "Ohio NG9-1-1 Program Office — GIS FAQ",
+    "url": "https://dam.assets.ohio.gov/image/upload/das.ohio.gov/OH_NG911_FAQ_Guide_2025.pdf",
+    "purpose": "Official GIS governance reference for emergency-call routing, PSAP jurisdiction, county GIS data ownership, and boundary alignment responsibilities.",
+    "source_type": "state_primary",
+    "refresh": "Versioned guidance; the 2025 FAQ was updated April 1, 2026. County GIS accuracy remains locally governed."
+  }
+]
