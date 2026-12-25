@@ -38,6 +38,11 @@
 - The 12 business scorecards are stored in `data/seed/businesses.json`; the source snapshot is November 2026 and does not include per-business source URLs. Current operating status and independent verification are not established by that file.
 - API already exposes `/api/businesses`, `/api/beacons`, `/api/directories`, `/api/grants`, `/api/usa/sources`, `/api/impact/framework`, `/api/lighthouse/assessments`, and live Grants.gov discovery.
 
+## Funding registry in the national portal
+
+- `frontend/usa.html` now renders the eight dated state, regional, and federal opportunity snapshots from `GET /api/usa/research/ledger`, including instrument type, dates, amount, applicant scope, limitations, and official links.
+- The source panel now merges national federal/resource directories, the selected state's registered sources, and any applicable regional sources; canonical URLs are deduplicated before rendering.
+
 ## Lighthouse map delivery
 
 - The national portal now includes an interactive Business Lighthouse Test map at `frontend/usa.html`.
