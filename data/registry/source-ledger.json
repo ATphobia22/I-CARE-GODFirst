@@ -2878,6 +2878,23 @@
       "action": "repaired_two_stale_source_relationship_ids",
       "commit": "ef6da3e3827d6e684b4995b53330e0cdab6625b8",
       "summary": "A reference integrity sweep found two stale related_source_ids: New Mexico DHSEM pointed to state.NM.water.supply instead of state.NM.water.strategic-supply, and USDA Local Food Directory pointed to national.feeding-america.food-bank-locator instead of national.feeding-america.food-bank-finder. Both references were corrected to canonical source IDs."
+    },
+    {
+      "event_id": "audit.2026-12-25.051",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "GitHub Actions CI",
+      "action": "verified_unscored_candidate_map_and_lighthouse_tests",
+      "commit": "0ca461b8d5849faa3007711d0311ce49701931a9",
+      "workflow_run_id": 51857261802,
+      "summary": "CI run 51857261802 completed successfully: Ruff, mypy, seed validation, 78 pytest tests, Alembic migration smoke test, seed idempotence and business jurisdiction assertions, USA portal JavaScript syntax, secret scan, and Docker build (no push) all passed. This revision includes the 19-location map with 12 historical scorecards and seven unscored candidates."
+    },
+    {
+      "event_id": "audit.2026-12-25.056",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "implemented_permanent_source_ledger_integrity_validator",
+      "commit": "b7fdb97c09ea304f94b0c7ce351f467f5725b1dd",
+      "summary": "Added scripts/validate_source_ledger.py, importable scripts package, tests/test_source_ledger.py, and a CI step. The validator checks the 50-state registry, duplicate source IDs and canonical URLs, source relationship integrity, geocoded candidate coordinates, pending candidates without fabricated scores, funding opportunity source references/IDs, and audit event IDs, commit SHAs, and timestamps. It can be run locally with `python scripts/validate_source_ledger.py`."
     }
   ],
   "entity_discoveries": [
