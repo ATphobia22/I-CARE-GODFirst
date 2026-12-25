@@ -1,0 +1,94 @@
+[
+  {
+    "name": "U.S. Census Bureau TIGERweb — Michigan counties",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_mi.html",
+    "purpose": "Official 2026 BAS27 county names, county FIPS, and five-digit GEOIDs.",
+    "source_type": "federal_primary",
+    "refresh": "Annual/current Census vintage; verified source date 2026-11-30.",
+    "as_of": "2026-11-30"
+  },
+  {
+    "name": "Michigan Open Data Portal",
+    "url": "https://data.michigan.gov/",
+    "purpose": "Official state open-data catalog covering boundaries, demographics, economy, education, environment, health, public safety, recreation, transportation, and water.",
+    "source_type": "state_primary",
+    "refresh": "The portal announced a new service-provider transition in December 2026; dataset URLs and API connections may need updating. Inspect the current catalog and each dataset's metadata."
+  },
+  {
+    "name": "State of Michigan GIS Open Data Portal",
+    "url": "https://gis-michigan.opendata.arcgis.com/",
+    "purpose": "Public geospatial catalog for Michigan Geographic Framework, boundaries, demographics, hydrography, geology, environment, elevation, transportation, and public-health layers; downloads include GIS and API formats.",
+    "source_type": "state_primary",
+    "refresh": "Dataset-level metadata and source-agency update dates govern freshness."
+  },
+  {
+    "name": "Michigan Geographic Framework — Boundaries and MGF Data Hub",
+    "url": "https://www.michigan.gov/dtmb/services/maps/mgf-data-hub/boundaries-and-mgf",
+    "purpose": "Official statewide basemap and geospatial repository. County boundaries are maintained by DTMB Center for Shared Solutions; minor civil division and city layers are also available.",
+    "source_type": "state_primary",
+    "refresh": "County boundaries are maintained by CSS; MCD updates occur throughout the year and are released annually, sometimes more frequently."
+  },
+  {
+    "name": "Michigan Community Health Information",
+    "url": "https://www.michigan.gov/en/mdhhs/inside-mdhhs/statisticsreports/community-health-information",
+    "purpose": "Official county and local-health-department statistics for natality, mortality, hospitalizations, cancer incidence, and related health indicators.",
+    "source_type": "state_primary",
+    "refresh": "Use each topic's reporting period and data notes; aggregated health statistics are not provider inventories."
+  },
+  {
+    "name": "Michigan 211 — Statewide Resource Directory",
+    "url": "https://mi211.org/",
+    "purpose": "Public 24/7 resource search and referral service connecting residents with community-based health and human-services organizations across Michigan.",
+    "source_type": "state_resource",
+    "refresh": "Michigan 211 is coordinated through regional contact centers and provider profile updates; no provider API or bulk data license is claimed by this package."
+  },
+  {
+    "name": "Michigan Department of Health and Human Services — Community Resources",
+    "url": "https://www.michigan.gov/en/mihp/families/education-and-information-for-parents/community-resources",
+    "purpose": "Official state resource page linking Michigan 211, substance-use treatment locator, local mental-health services, FQHCs, migrant health centers, DHHS offices, and other family/community supports.",
+    "source_type": "state_primary",
+    "refresh": "Destination services are maintained by their respective agencies and partners; verify each link and provider record."
+  },
+  {
+    "name": "Michigan GIS Open Data — Licensed Facility Datasets",
+    "url": "https://gis-michigan.opendata.arcgis.com/",
+    "purpose": "Public GIS portal contains geocoded licensed-facility datasets, including public-health and human-services categories with location and facility-type attributes.",
+    "source_type": "state_primary",
+    "refresh": "Dataset pages provide download/API options; not yet integrated into i-CARE and not independently verified as current operating locations."
+  },
+  {
+    "name": "Michigan State Police — Local Emergency Management Programs",
+    "url": "https://www.michigan.gov/en/msp/Divisions/emhsd/local-emergency-management-programs",
+    "purpose": "Official directory and program reference for county emergency-management coordinators; Michigan law requires each county to appoint a coordinator.",
+    "source_type": "state_primary",
+    "refresh": "Agency directory and local contact data are maintained by MSP/EMHSD; verify contacts before operational use."
+  },
+  {
+    "name": "Michigan State Police — EMHSD Coverage and Contact Map",
+    "url": "https://www.michigan.gov/msp/divisions/emhsd/emhsd-coverage-and-contact-map",
+    "purpose": "Interactive county map for finding the assigned Emergency Management and Homeland Security Division district coordinator and contact information.",
+    "source_type": "state_primary",
+    "refresh": "Agency-maintained map; not a live incident status feed."
+  },
+  {
+    "name": "Michigan State Police — Emergency Management Online Tools",
+    "url": "https://www.michigan.gov/msp/divisions/emhsd/programs-and-publications/online-tools",
+    "purpose": "Official resilience planning tools, including RAPT and the Michigan Risk Index, for community resilience indicators, infrastructure, historic disasters, and hazard-risk visualization.",
+    "source_type": "state_primary",
+    "refresh": "Planning tool and model vintages vary; risk scores are not real-time incident alerts."
+  },
+  {
+    "name": "Michigan EGLE — Environmental GIS and Open Data",
+    "url": "https://www.michigan.gov/en/egle/about/organization/geologic-resources-management/resources-and-data",
+    "purpose": "Environmental and geologic geospatial datasets, including water wells, oil and gas wells, bedrock geology, watershed boundaries, hydrology, and related environmental layers.",
+    "source_type": "state_primary",
+    "refresh": "Dataset/service metadata and environmental program publication dates govern freshness."
+  },
+  {
+    "name": "Michigan Public Service Commission — 211 Information Services",
+    "url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/info/tips/telecom/211-Information-Services.pdf",
+    "purpose": "Official state reference explaining statewide 211 availability, referral categories, and contact methods.",
+    "source_type": "state_primary",
+    "refresh": "The cited information sheet was updated 2025-03-10; confirm the live Michigan 211 site for current contact details."
+  }
+]
