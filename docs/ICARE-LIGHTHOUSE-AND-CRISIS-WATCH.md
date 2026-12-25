@@ -70,6 +70,8 @@ The source material does not provide a numerical Crisis Watch scoring rubric. Do
 - Record source URL, publisher, access date, evidence excerpt, geographic scope, record-level confidence, reviewer, and review history.
 - Do not infer operating status, access, eligibility, coordinates, service area, ownership, or grant availability.
 
+The national portal's `frontend/usa.html` now renders the historical 12-business Lighthouse Test map by joining the typed assessment API to the geocoded entity-discovery records in the research ledger. The map filters by state and positive/negative net verdict. It displays the scorecard vintage and secondary geocoding precision so the map does not imply independent verification.
+
 ## Map behavior
 
 The iCARE map should distinguish:
