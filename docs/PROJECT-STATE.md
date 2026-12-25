@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-25  
 **Repository:** https://github.com/ATphobia22/I-CARE-GODFirst  
-**Baseline main SHA before this update:** `520a14f5e0e55c5b01846d000f0253c3c170d2db`
+**Latest recorded main SHA:** `57c03dabfd75f0e673388e3dd98ba7bd4560345b`
 
 ## Read first on every restart
 
@@ -44,6 +44,12 @@
 - The map joins `GET /api/lighthouse/assessments` with `GET /api/usa/research/ledger`; it renders the 12 historical scorecards and their location candidates, with positive/negative verdict filters and state filtering.
 - All 12 candidates have coordinates and Mapbox feature IDs in the source ledger. Four are rooftop-address geocodes; the others are POI geocodes. This is secondary location resolution only; provider identity/current operation still needs independent verification.
 - The browser map uses MapLibre GL JS with OpenStreetMap raster tiles and visible OpenStreetMap attribution. It does not embed the account's unrestricted Mapbox public token.
+
+## Positive impact API
+
+- `GET /api/impact/framework` serves the canonical `docs/positive-impact-framework.json` policy. It validates the framework ID, schema version, and exact five-dimension taxonomy before returning the document.
+- API contract test: `test_positive_impact_framework_is_served_from_canonical_policy` in `tests/test_api.py`.
+- Current CI is running for the route, test, and audit-ledger commits. Do not report it green until the latest run completes.
 
 ## Newly implemented Lighthouse API foundation
 
