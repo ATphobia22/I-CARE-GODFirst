@@ -166,6 +166,7 @@ managed service in the path.
 | `GET /health` | `{"status":"ok",...}` — no DB touch |
 | `GET /ready` | DB ping + per-table counts |
 | `GET /metrics` | request/error counters, live-upstream stats |
+| `GET /api/lighthouse/assessments` | Historical five-dimension public-offer assessments, separate Lighthouse score, net verdict, jurisdiction, and explicit unverified/incomplete status |
 | `GET /api/beacons` | `q, county, category, limit, offset` |
 | `GET /api/beacons/{id}` | 404 envelope when missing |
 | `GET /api/directories` | `q, county, verified, verified_only, in_icare, ...` + facets |
