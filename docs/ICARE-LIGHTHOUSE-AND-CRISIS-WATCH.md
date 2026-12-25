@@ -11,6 +11,16 @@ The existing family snapshot contains two related but distinct concepts:
 
 Do not collapse these into a single category. A service beacon is a resource listing; a Lighthouse Test is an assessment. A single organization may eventually have both records, linked by stable entity ID, but neither record substitutes for the other.
 
+## GodFirst positive community impact operating standard
+
+The complete, machine-readable operating framework is `docs/positive-impact-framework.json`. It is the canonical policy for the Christian mission, enterprise operating model, five dimensions, Love · Grace · Mercy resource taxonomy, needs-met lifecycle, Crisis Watch horizons, positive-counterweight scan, privacy safeguards, and impact reporting.
+
+The platform is designed to operate with Fortune 500 discipline: canonical organization records, deduplication, evidence provenance, independent verification, role-based controls, service and outcome measures, issue resolution, continuous improvement, and auditable decision history. The standard is applied to businesses, nonprofits, churches, public agencies, schools, and community programs—not just commercial businesses.
+
+The goal is not merely to map places that exist. It is to distinguish a resource being listed from a person being connected to help, and from a need being confirmed as met. The lifecycle is `need_identified → resource_discovered → eligibility_confirmed → referral_offered → referral_accepted_with_consent → service_connected → need_partially_met | need_met_confirmed`, with follow-up and unable-to-connect outcomes. A map pin or referral alone never counts as a need met.
+
+The five dimensions are used as a common lens for public-offer and community-impact assessment. Psychological / Emotional is about dignity, belonging, trust, hope, safety, and social connection; it is not a clinical mental-health score. Spiritual impact includes voluntary faith, prayer, pastoral care, meaning, service, and community connection; essential help must never be conditional on religious participation. Every negative assessment must be evidence-based, non-shaming, open to correction, and paired with constructive alternatives and improvement opportunities.
+
 ## Lighthouse Test contract
 
 Every assessment uses exactly these five dimensions on the source snapshot's 0–100 scale:
