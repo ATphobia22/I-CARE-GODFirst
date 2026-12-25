@@ -22,7 +22,7 @@ adapters for official national geography and federal grant discovery.
 
 ## Auto-update model
 
-The GitHub Actions workflow runs daily and on demand. It validates the codebase and checks availability of the Census TIGERweb service and Grants.gov developer documentation. User-facing geography and opportunity data are fetched live and cached briefly by the API. This is deliberately not a static snapshot that can silently become stale.
+The GitHub Actions workflow runs daily and on demand. It validates the codebase, fetches each published state package's official Census TIGERweb county page, validates state/county FIPS and record counts, and commits only changed county snapshots to `main`. The refresh worker rejects non-Census hosts, malformed GEOIDs, duplicate counties, unexpected counts, and regressed source dates. The API also exposes live Census geography and live Grants.gov opportunity search, with short-lived caches. Indiana is the first published state package; additional states are added one state branch at a time. Facility and service coverage data are not inferred from county geography.
 
 ## Production deployment
 
