@@ -6,6 +6,7 @@ import hashlib
 import json
 import secrets
 from datetime import date, datetime, timezone
+from pathlib import Path
 from typing import Literal
 from uuid import uuid4
 
@@ -1151,7 +1152,10 @@ def list_love_grace_mercy_registry(
         / "love-grace-mercy.json"
     )
     if not registry_path.exists():
-        raise HTTPException(status_code=503, detail="legacy Love Grace Mercy registry is unavailable")
+        raise HTTPException(
+            status_code=503,
+            detail="legacy Love Grace Mercy registry is unavailable",
+        )
     legacy_registry = json.loads(registry_path.read_text(encoding="utf-8"))
     combined: list[dict[str, object]] = []
     if include_legacy:
