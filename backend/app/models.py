@@ -5,7 +5,16 @@ from __future__ import annotations
 from datetime import datetime, timezone
 from uuid import uuid4
 
-from sqlalchemy import Boolean, DateTime, Float, ForeignKey, Integer, String, Text, UniqueConstraint
+from sqlalchemy import (
+    Boolean,
+    DateTime,
+    Float,
+    ForeignKey,
+    Integer,
+    String,
+    Text,
+    UniqueConstraint,
+)
 from sqlalchemy.orm import Mapped, mapped_column
 
 from .db import Base
@@ -189,7 +198,9 @@ class ProviderSubmission(Base):
     public_facility: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
     opt_in_public_listing: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
     contact_email: Mapped[str | None] = mapped_column(String(254))
-    status: Mapped[str] = mapped_column(String(40), nullable=False, default="pending_review", index=True)
+    status: Mapped[str] = mapped_column(
+        String(40), nullable=False, default="pending_review", index=True
+    )
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), nullable=False, default=lambda: datetime.now(timezone.utc)
     )
@@ -203,14 +214,19 @@ class ProviderReview(Base):
     """Append-only independent review; one reviewer can review a submission once."""
 
     __tablename__ = "provider_reviews"
-    __table_args__ = (UniqueConstraint("submission_id", "reviewer_id", name="uq_provider_reviewer"),)
+    __table_args__ = (
+        UniqueConstraint("submission_id", "reviewer_id", name="uq_provider_reviewer"),
+    )
 
     id: Mapped[str] = mapped_column(String(36), primary_key=True, default=lambda: str(uuid4()))
     tenant_id: Mapped[str] = mapped_column(
         String(36), ForeignKey("tenants.id", ondelete="CASCADE"), nullable=False, index=True
     )
     submission_id: Mapped[str] = mapped_column(
-        String(36), ForeignKey("provider_submissions.id", ondelete="CASCADE"), nullable=False, index=True
+        String(36),
+        ForeignKey("provider_submissions.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True,
     )
     reviewer_id: Mapped[str] = mapped_column(String(120), nullable=False)
     decision: Mapped[str] = mapped_column(String(32), nullable=False)
@@ -240,7 +256,9 @@ class CoverageSurvey(Base):
     limitations: Mapped[str] = mapped_column(Text, nullable=False)
     survey_period_start: Mapped[str] = mapped_column(String(10), nullable=False)
     survey_period_end: Mapped[str] = mapped_column(String(10), nullable=False)
-    status: Mapped[str] = mapped_column(String(40), nullable=False, default="survey_submitted", index=True)
+    status: Mapped[str] = mapped_column(
+        String(40), nullable=False, default="survey_submitted", index=True
+    )
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), nullable=False, default=lambda: datetime.now(timezone.utc)
     )
@@ -258,7 +276,10 @@ class CoverageSurveyReview(Base):
         String(36), ForeignKey("tenants.id", ondelete="CASCADE"), nullable=False, index=True
     )
     survey_id: Mapped[str] = mapped_column(
-        String(36), ForeignKey("coverage_surveys.id", ondelete="CASCADE"), nullable=False, index=True
+        String(36),
+        ForeignKey("coverage_surveys.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True,
     )
     reviewer_id: Mapped[str] = mapped_column(String(120), nullable=False)
     decision: Mapped[str] = mapped_column(String(32), nullable=False)
