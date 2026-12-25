@@ -337,6 +337,7 @@ def main() -> int:
 
         # --- businesses (upsert name) ---
         rows = load_rows(seed_dir / "businesses.json")
+        business_as_of = load_provenance(seed_dir / "businesses.json").get("as_of")
         for i, raw in enumerate(rows):
             if not raw.get("name"):
                 raise ValueError(f"businesses.json[{i}]: missing name")
@@ -347,18 +348,32 @@ def main() -> int:
             if isinstance(dims, dict) and raw.get("lighthouse_score") is not None:
                 dims = {**dims, "lighthouse_score": raw["lighthouse_score"]}
             town = raw.get("town")
-            if not town and isinstance(raw.get("location"), str):
-                town = raw["location"].split(",")[0].strip()
+            state = raw.get("state")
+            if isinstance(raw.get("location"), str):
+                location_parts = [part.strip() for part in raw["location"].split(",")]
+                if not town and location_parts:
+                    town = location_parts[0]
+                if not state and len(location_parts) > 1:
+                    state_parts = location_parts[1].split()
+                    state = state_parts[0].upper() if state_parts else None
+            if state is not None and (
+                not isinstance(state, str) or len(state) != 2 or not state.isalpha()
+            ):
+                raise ValueError(f"businesses.json[{i}]: state must be a two-letter postal code")
             vals = {
                 "name": raw["name"],
                 "kind": raw.get("kind"),
                 "orientation": raw.get("orientation") or raw.get("outlook"),
                 "town": town,
+                "state": state.upper() if state else None,
                 "offers": raw.get("offers"),
                 "dims_json": _as_json(dims),
                 "lighthouse": bool(raw.get("lighthouse", False)),
                 "avg": raw.get("avg") if raw.get("avg") is not None else raw.get("avg_score"),
                 "verdict": raw.get("verdict"),
+                "assessment_as_of": raw.get("assessment_as_of") or business_as_of,
+                "verification_status": raw.get("verification_status")
+                or "historical_snapshot_unverified",
             }
             if existing:
                 for k, v in vals.items():
