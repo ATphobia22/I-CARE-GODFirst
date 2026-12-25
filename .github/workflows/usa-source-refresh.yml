@@ -1,0 +1,51 @@
+name: i-CARE USA national source refresh
+
+on:
+  schedule:
+    - cron: "17 10 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, "feat/icare-godfirst-usa-national"]
+    paths:
+      - "backend/app/routers/usa.py"
+      - "backend/app/main.py"
+      - "tests/test_usa.py"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: icare-usa-source-check
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install --upgrade pip && pip install -r requirements.txt
+      - run: ruff check .
+      - run: mypy backend
+      - run: python scripts/validate-seed.py
+      - run: python -m pytest tests/ -q
+      - name: Check official source availability
+        run: |
+          python - <<'PY'
+          import json
+          import urllib.request
+          checks = {
+              "census_tigerweb": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer?f=pjson",
+              "grants_gov": "https://www.grants.gov/api/api-guide",
+          }
+          for name, url in checks.items():
+              request = urllib.request.Request(url, headers={"User-Agent": "i-CARE-USA-source-monitor/1.0"})
+              with urllib.request.urlopen(request, timeout=25) as response:
+                  if response.status != 200:
+                      raise SystemExit(f"{name}: HTTP {response.status}")
+                  print(json.dumps({"source": name, "status": response.status}))
+          PY
