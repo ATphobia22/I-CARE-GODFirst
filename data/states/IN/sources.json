@@ -48,5 +48,19 @@
     "purpose": "Official public safety, emergency management, fire/EMS and related data/statistics reference.",
     "source_type": "state_primary",
     "refresh": "Agency publication schedule; inspect dataset-level dates."
+  },
+  {
+    "name": "Indiana Management Performance Hub — Data Catalog",
+    "url": "https://www.in.gov/mph/mph-data-catalog/",
+    "purpose": "Official metadata catalog for datasets available through the Indiana Data Hub and datasets that may be requested through MPH.",
+    "source_type": "state_primary",
+    "refresh": "Catalog is updated as datasets are added; inspect individual dataset metadata and access conditions."
+  },
+  {
+    "name": "Indiana Transparency Portal — Federal Funding Expenditures",
+    "url": "https://www.in.gov/itp/FAQs/",
+    "purpose": "Official state transparency portal information for federal funding expenditure data, including agency, program, category, and account views.",
+    "source_type": "state_primary",
+    "refresh": "Portal publishes its own reporting periods and dataset downloads; not a forward-looking grant-opportunity feed."
   }
 ]
