@@ -30,6 +30,8 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
+from sqlalchemy import text
+
 # Allow running from the repo root without an installed package.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
@@ -426,6 +428,17 @@ def main() -> int:
         counts["proposals"] = len(rows)
 
         session.commit()
+        if engine.dialect.name == "postgresql":
+            session.execute(
+                text(
+                    "INSERT INTO beacon_geographies (beacon_id, location) "
+                    "SELECT id, ST_SetSRID(ST_MakePoint(lng, lat), 4326)::geography "
+                    "FROM beacons WHERE lat IS NOT NULL AND lng IS NOT NULL "
+                    "ON CONFLICT (beacon_id) DO UPDATE "
+                    "SET location = EXCLUDED.location, updated_at = now()"
+                )
+            )
+            session.commit()
     except Exception:
         session.rollback()
         raise
