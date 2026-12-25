@@ -1,0 +1,434 @@
+[
+  {
+    "geoid": "55001",
+    "state_fips": "55",
+    "county_fips": "001",
+    "name": "Adams County"
+  },
+  {
+    "geoid": "55003",
+    "state_fips": "55",
+    "county_fips": "003",
+    "name": "Ashland County"
+  },
+  {
+    "geoid": "55005",
+    "state_fips": "55",
+    "county_fips": "005",
+    "name": "Barron County"
+  },
+  {
+    "geoid": "55007",
+    "state_fips": "55",
+    "county_fips": "007",
+    "name": "Bayfield County"
+  },
+  {
+    "geoid": "55009",
+    "state_fips": "55",
+    "county_fips": "009",
+    "name": "Brown County"
+  },
+  {
+    "geoid": "55011",
+    "state_fips": "55",
+    "county_fips": "011",
+    "name": "Buffalo County"
+  },
+  {
+    "geoid": "55013",
+    "state_fips": "55",
+    "county_fips": "013",
+    "name": "Burnett County"
+  },
+  {
+    "geoid": "55015",
+    "state_fips": "55",
+    "county_fips": "015",
+    "name": "Calumet County"
+  },
+  {
+    "geoid": "55017",
+    "state_fips": "55",
+    "county_fips": "017",
+    "name": "Chippewa County"
+  },
+  {
+    "geoid": "55019",
+    "state_fips": "55",
+    "county_fips": "019",
+    "name": "Clark County"
+  },
+  {
+    "geoid": "55021",
+    "state_fips": "55",
+    "county_fips": "021",
+    "name": "Columbia County"
+  },
+  {
+    "geoid": "55023",
+    "state_fips": "55",
+    "county_fips": "023",
+    "name": "Crawford County"
+  },
+  {
+    "geoid": "55025",
+    "state_fips": "55",
+    "county_fips": "025",
+    "name": "Dane County"
+  },
+  {
+    "geoid": "55027",
+    "state_fips": "55",
+    "county_fips": "027",
+    "name": "Dodge County"
+  },
+  {
+    "geoid": "55029",
+    "state_fips": "55",
+    "county_fips": "029",
+    "name": "Door County"
+  },
+  {
+    "geoid": "55031",
+    "state_fips": "55",
+    "county_fips": "031",
+    "name": "Douglas County"
+  },
+  {
+    "geoid": "55033",
+    "state_fips": "55",
+    "county_fips": "033",
+    "name": "Dunn County"
+  },
+  {
+    "geoid": "55035",
+    "state_fips": "55",
+    "county_fips": "035",
+    "name": "Eau Claire County"
+  },
+  {
+    "geoid": "55037",
+    "state_fips": "55",
+    "county_fips": "037",
+    "name": "Florence County"
+  },
+  {
+    "geoid": "55039",
+    "state_fips": "55",
+    "county_fips": "039",
+    "name": "Fond du Lac County"
+  },
+  {
+    "geoid": "55041",
+    "state_fips": "55",
+    "county_fips": "041",
+    "name": "Forest County"
+  },
+  {
+    "geoid": "55043",
+    "state_fips": "55",
+    "county_fips": "043",
+    "name": "Grant County"
+  },
+  {
+    "geoid": "55045",
+    "state_fips": "55",
+    "county_fips": "045",
+    "name": "Green County"
+  },
+  {
+    "geoid": "55047",
+    "state_fips": "55",
+    "county_fips": "047",
+    "name": "Green Lake County"
+  },
+  {
+    "geoid": "55049",
+    "state_fips": "55",
+    "county_fips": "049",
+    "name": "Iowa County"
+  },
+  {
+    "geoid": "55051",
+    "state_fips": "55",
+    "county_fips": "051",
+    "name": "Iron County"
+  },
+  {
+    "geoid": "55053",
+    "state_fips": "55",
+    "county_fips": "053",
+    "name": "Jackson County"
+  },
+  {
+    "geoid": "55055",
+    "state_fips": "55",
+    "county_fips": "055",
+    "name": "Jefferson County"
+  },
+  {
+    "geoid": "55057",
+    "state_fips": "55",
+    "county_fips": "057",
+    "name": "Juneau County"
+  },
+  {
+    "geoid": "55059",
+    "state_fips": "55",
+    "county_fips": "059",
+    "name": "Kenosha County"
+  },
+  {
+    "geoid": "55061",
+    "state_fips": "55",
+    "county_fips": "061",
+    "name": "Kewaunee County"
+  },
+  {
+    "geoid": "55063",
+    "state_fips": "55",
+    "county_fips": "063",
+    "name": "La Crosse County"
+  },
+  {
+    "geoid": "55065",
+    "state_fips": "55",
+    "county_fips": "065",
+    "name": "Lafayette County"
+  },
+  {
+    "geoid": "55067",
+    "state_fips": "55",
+    "county_fips": "067",
+    "name": "Langlade County"
+  },
+  {
+    "geoid": "55069",
+    "state_fips": "55",
+    "county_fips": "069",
+    "name": "Lincoln County"
+  },
+  {
+    "geoid": "55071",
+    "state_fips": "55",
+    "county_fips": "071",
+    "name": "Manitowoc County"
+  },
+  {
+    "geoid": "55073",
+    "state_fips": "55",
+    "county_fips": "073",
+    "name": "Marathon County"
+  },
+  {
+    "geoid": "55075",
+    "state_fips": "55",
+    "county_fips": "075",
+    "name": "Marinette County"
+  },
+  {
+    "geoid": "55077",
+    "state_fips": "55",
+    "county_fips": "077",
+    "name": "Marquette County"
+  },
+  {
+    "geoid": "55078",
+    "state_fips": "55",
+    "county_fips": "078",
+    "name": "Menominee County"
+  },
+  {
+    "geoid": "55079",
+    "state_fips": "55",
+    "county_fips": "079",
+    "name": "Milwaukee County"
+  },
+  {
+    "geoid": "55081",
+    "state_fips": "55",
+    "county_fips": "081",
+    "name": "Monroe County"
+  },
+  {
+    "geoid": "55083",
+    "state_fips": "55",
+    "county_fips": "083",
+    "name": "Oconto County"
+  },
+  {
+    "geoid": "55085",
+    "state_fips": "55",
+    "county_fips": "085",
+    "name": "Oneida County"
+  },
+  {
+    "geoid": "55087",
+    "state_fips": "55",
+    "county_fips": "087",
+    "name": "Outagamie County"
+  },
+  {
+    "geoid": "55089",
+    "state_fips": "55",
+    "county_fips": "089",
+    "name": "Ozaukee County"
+  },
+  {
+    "geoid": "55091",
+    "state_fips": "55",
+    "county_fips": "091",
+    "name": "Pepin County"
+  },
+  {
+    "geoid": "55093",
+    "state_fips": "55",
+    "county_fips": "093",
+    "name": "Pierce County"
+  },
+  {
+    "geoid": "55095",
+    "state_fips": "55",
+    "county_fips": "095",
+    "name": "Polk County"
+  },
+  {
+    "geoid": "55097",
+    "state_fips": "55",
+    "county_fips": "097",
+    "name": "Portage County"
+  },
+  {
+    "geoid": "55099",
+    "state_fips": "55",
+    "county_fips": "099",
+    "name": "Price County"
+  },
+  {
+    "geoid": "55101",
+    "state_fips": "55",
+    "county_fips": "101",
+    "name": "Racine County"
+  },
+  {
+    "geoid": "55103",
+    "state_fips": "55",
+    "county_fips": "103",
+    "name": "Richland County"
+  },
+  {
+    "geoid": "55105",
+    "state_fips": "55",
+    "county_fips": "105",
+    "name": "Rock County"
+  },
+  {
+    "geoid": "55107",
+    "state_fips": "55",
+    "county_fips": "107",
+    "name": "Rusk County"
+  },
+  {
+    "geoid": "55109",
+    "state_fips": "55",
+    "county_fips": "109",
+    "name": "St. Croix County"
+  },
+  {
+    "geoid": "55111",
+    "state_fips": "55",
+    "county_fips": "111",
+    "name": "Sauk County"
+  },
+  {
+    "geoid": "55113",
+    "state_fips": "55",
+    "county_fips": "113",
+    "name": "Sawyer County"
+  },
+  {
+    "geoid": "55115",
+    "state_fips": "55",
+    "county_fips": "115",
+    "name": "Shawano County"
+  },
+  {
+    "geoid": "55117",
+    "state_fips": "55",
+    "county_fips": "117",
+    "name": "Sheboygan County"
+  },
+  {
+    "geoid": "55119",
+    "state_fips": "55",
+    "county_fips": "119",
+    "name": "Taylor County"
+  },
+  {
+    "geoid": "55121",
+    "state_fips": "55",
+    "county_fips": "121",
+    "name": "Trempealeau County"
+  },
+  {
+    "geoid": "55123",
+    "state_fips": "55",
+    "county_fips": "123",
+    "name": "Vernon County"
+  },
+  {
+    "geoid": "55125",
+    "state_fips": "55",
+    "county_fips": "125",
+    "name": "Vilas County"
+  },
+  {
+    "geoid": "55127",
+    "state_fips": "55",
+    "county_fips": "127",
+    "name": "Walworth County"
+  },
+  {
+    "geoid": "55129",
+    "state_fips": "55",
+    "county_fips": "129",
+    "name": "Washburn County"
+  },
+  {
+    "geoid": "55131",
+    "state_fips": "55",
+    "county_fips": "131",
+    "name": "Washington County"
+  },
+  {
+    "geoid": "55133",
+    "state_fips": "55",
+    "county_fips": "133",
+    "name": "Waukesha County"
+  },
+  {
+    "geoid": "55135",
+    "state_fips": "55",
+    "county_fips": "135",
+    "name": "Waupaca County"
+  },
+  {
+    "geoid": "55137",
+    "state_fips": "55",
+    "county_fips": "137",
+    "name": "Waushara County"
+  },
+  {
+    "geoid": "55139",
+    "state_fips": "55",
+    "county_fips": "139",
+    "name": "Winnebago County"
+  },
+  {
+    "geoid": "55141",
+    "state_fips": "55",
+    "county_fips": "141",
+    "name": "Wood County"
+  }
+]
