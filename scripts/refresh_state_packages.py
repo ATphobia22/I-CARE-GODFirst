@@ -142,7 +142,8 @@ def refresh_state_packages(root: Path, write: bool = False) -> int:
     changed = 0
     state_files = sorted(root.glob("*/state.json"))
     if not state_files:
-        raise RuntimeError(f"no state packages found under {root}")
+        print(json.dumps({"status": "no_published_state_packages", "root": str(root)}))
+        return 0
 
     for state_file in state_files:
         state = json.loads(state_file.read_text(encoding="utf-8"))
