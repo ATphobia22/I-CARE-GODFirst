@@ -1,0 +1,11 @@
+[
+  {"geoid": "09110", "state_fips": "09", "county_fips": "110", "name": "Capitol Planning Region"},
+  {"geoid": "09120", "state_fips": "09", "county_fips": "120", "name": "Greater Bridgeport Planning Region"},
+  {"geoid": "09130", "state_fips": "09", "county_fips": "130", "name": "Lower Connecticut River Valley Planning Region"},
+  {"geoid": "09140", "state_fips": "09", "county_fips": "140", "name": "Naugatuck Valley Planning Region"},
+  {"geoid": "09150", "state_fips": "09", "county_fips": "150", "name": "Northeastern Connecticut Planning Region"},
+  {"geoid": "09160", "state_fips": "09", "county_fips": "160", "name": "Northwest Hills Planning Region"},
+  {"geoid": "09170", "state_fips": "09", "county_fips": "170", "name": "South Central Connecticut Planning Region"},
+  {"geoid": "09180", "state_fips": "09", "county_fips": "180", "name": "Southeastern Connecticut Planning Region"},
+  {"geoid": "09190", "state_fips": "09", "county_fips": "190", "name": "Western Connecticut Planning Region"}
+]
