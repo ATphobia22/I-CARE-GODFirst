@@ -1,0 +1,87 @@
+[
+  {
+    "name": "U.S. Census Bureau TIGERweb — Minnesota counties",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_mn.html",
+    "purpose": "Official 2026 BAS27 county names, county FIPS, and five-digit GEOIDs.",
+    "source_type": "federal_primary",
+    "refresh": "Annual/current Census vintage; verified source date 2026-11-30.",
+    "as_of": "2026-11-30"
+  },
+  {
+    "name": "Minnesota Geospatial Commons — Statewide GIS Catalog",
+    "url": "https://gis.data.mn.gov/",
+    "purpose": "Collaborative state geospatial catalog with data from state, regional, county, city, and other organizations across boundaries, environment, elevation, transportation, imagery, and other themes.",
+    "source_type": "state_primary",
+    "refresh": "Each resource owner publishes its own metadata and update date."
+  },
+  {
+    "name": "Minnesota Public Health Data Access Portal",
+    "url": "https://www.health.mn.gov/data/mndataportal/about",
+    "purpose": "MDH Environmental Public Health Tracking portal for public data on environmental risk factors, health outcomes, and other community risk indicators, with summary data at state, county, and sub-county levels.",
+    "source_type": "state_primary",
+    "refresh": "The portal is updated continually; some small-population county results are suppressed or aggregated to protect privacy."
+  },
+  {
+    "name": "Minnesota Department of Health — County-Level Health Indicators",
+    "url": "https://www.health.state.mn.us/communities/practice/assessplan/lph/countyindicators.html",
+    "purpose": "Official spreadsheet linking county-level health indicators from multiple data sources for local health department and community health board assessments.",
+    "source_type": "state_primary",
+    "refresh": "The spreadsheet is a curated indicator index, not an exhaustive list of measures; each underlying source has its own data year and methodology."
+  },
+  {
+    "name": "Minnesota State Demographic Center — Data by Place",
+    "url": "https://mn.gov/admin/demography/data-by-place/",
+    "purpose": "Official demographic, economic, and social data for counties, cities, townships, school districts, ZIP codes, and legislative districts, including population estimates, projections, and Census/ACS history.",
+    "source_type": "state_primary",
+    "refresh": "Population estimates, projections, and Census-derived datasets have separate reference years."
+  },
+  {
+    "name": "United Way 211 Minnesota — Statewide Community Resource Directory",
+    "url": "https://211unitedway.org/",
+    "purpose": "Free, confidential 24/7/365 health and human-services information and referral across Minnesota, with an online directory of more than 40,000 programs and services.",
+    "source_type": "state_resource",
+    "refresh": "The directory is continually updated; the resource service is confidential. No caller records, private client data, or provider API access are claimed."
+  },
+  {
+    "name": "Minnesota Department of Health — Local Public Health Directory and Community Health Boards",
+    "url": "https://www.health.state.mn.us/communities/practice/lph/index.html",
+    "purpose": "Official local public health agency and community health board structure, jurisdiction, and planning resources.",
+    "source_type": "state_primary",
+    "refresh": "Local public health jurisdictions may differ from county boundaries; validate each community health board's statutory jurisdiction before spatial joins."
+  },
+  {
+    "name": "Minnesota Department of Public Safety — HSEM Regional Program Coordinators",
+    "url": "https://assets.dps.mn.gov/files/hsem/HSEM-RPC-Map-03.26.2025.pdf",
+    "purpose": "Official six-region map identifying Homeland Security and Emergency Management regional program coordinators and the counties, tribal nations, and cities of first class assigned to each region.",
+    "source_type": "state_primary",
+    "refresh": "The cited map is dated March 26, 2025; confirm current coordinator contacts before operational use."
+  },
+  {
+    "name": "Minnesota Emergency Service Zones — Opt-in County GIS Compilation",
+    "url": "https://gis.data.mn.gov/maps/40c4aaacfc7249cba8cafacf07bc8d8c/about",
+    "purpose": "MnGeo compilation of Emergency Service Zone data supplied by counties that opted in to share openly; includes public GIS download and source metadata.",
+    "source_type": "state_primary_partial",
+    "refresh": "The dataset was published 2026-12-15 and included 60 counties at that time; it is not statewide-complete and must not be treated as all-county coverage."
+  },
+  {
+    "name": "Minnesota Department of Transportation — Maps and Roadway Data",
+    "url": "https://www.dot.state.mn.us/maps/",
+    "purpose": "Official state highway, county, municipality, township, route, construction, seasonal load-limit, reference-post, and roadway GIS maps/data.",
+    "source_type": "state_primary",
+    "refresh": "Interactive roadway data and cartographic products have separate update schedules; inspect route layer metadata."
+  },
+  {
+    "name": "Minnesota Department of Natural Resources — Data and Maps",
+    "url": "https://www.dnr.state.mn.us/maps/index.html",
+    "purpose": "Official public maps and geospatial resources for waters, wetlands, wildlife, state lands, recreation, forestry, and natural resources.",
+    "source_type": "state_primary",
+    "refresh": "Layer-specific metadata and imagery/data vintages govern freshness."
+  },
+  {
+    "name": "Minnesota Pollution Control Agency — Data and Reports",
+    "url": "https://www.pca.state.mn.us/air-water-land-climate/data-and-reports",
+    "purpose": "Official environmental data and reports for air, water, land, climate, waste, and related environmental conditions.",
+    "source_type": "state_primary",
+    "refresh": "Each environmental dataset has its own reporting period, quality controls, and update schedule."
+  }
+]
