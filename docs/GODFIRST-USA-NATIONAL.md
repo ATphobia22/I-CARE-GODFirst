@@ -9,6 +9,7 @@ adapters for official national geography and federal grant discovery.
 - `GET /api/usa/sources`: source registry and evidence policy.
 - `GET /api/usa/states`: live Census TIGERweb state features (exactly 50 states; DC and territories are excluded).
 - `GET /api/usa/counties?state_fips=18`: live county features for a two-digit state FIPS.
+- `GET /api/usa/state/IN/package`: validated, vintage-labelled Indiana state package (92 county GEOIDs plus official source catalog); returns 404 until a state package is published.
 - `GET /api/usa/funding/search?keyword=rural%20health`: live public Grants.gov opportunity search.
 - `POST /api/usa/cache/refresh`: invalidate national public-data cache; requires configured `ADMIN_TOKEN`.
 
