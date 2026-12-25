@@ -2264,8 +2264,16 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT research workflow",
       "action": "added_CO_FL_state_grant_sources_and_Florida_CDBG_opportunity",
-      "commit": "db743982b141c9fcc70a1087bfcff4afed3a2e45",
+      "commit": "818640f557e82c380eda0d97d648925cccd255a9",
       "summary": "Registered Colorado DOLA local-government Grants Portal and Formulaic Programs portal; FloridaCommerce incentives/grants, Small Cities CDBG, CSBG community action provider network, and Florida Department of State grants portal. Added Florida FFY2026 Small Cities CDBG open cycle (December 14, 2026–January 22, 2027) for eligible non-entitlement local governments."
+    },
+    {
+      "event_id": "audit.2026-12-25.041",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "updated_restart_checkpoint_for_44_state_grant_source_coverage",
+      "commit": "2bac99967dc750ce48a16a13db1e2d68ea399be3",
+      "summary": "Updated durable checkpoint to 121 canonical source records, 44 states with state-specific funding sources, and 31 dated opportunity snapshots. Colorado and Florida are now registered; six states remain queued."
     }
   ],
   "entity_discoveries": [
