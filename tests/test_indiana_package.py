@@ -32,6 +32,8 @@ def test_indiana_package_includes_authoritative_state_sources():
     assert "Indiana FSSA — Indiana 211" in source_names
     assert "Indiana Management Performance Hub — Data Catalog" in source_names
     assert "Indiana Transparency Portal — Federal Funding Expenditures" in source_names
+    assert "Indiana Counties Directory — County Information Map" in source_names
+    assert "Indiana Supreme Court — Directory of Courts and Clerks" in source_names
 
 
 def test_indiana_package_api_marks_snapshot_and_coverage_limitations():
