@@ -138,8 +138,10 @@ def main() -> int:
         for error in errors:
             print(f"- {error}", file=sys.stderr)
         return 1
-    stories = len(list((args.root / "stories").glob("*.json"))) if (args.root / "stories").exists() else 0
-    runs = len(list((args.root / "runs").glob("*.json"))) if (args.root / "runs").exists() else 0
+    stories_dir = args.root / "stories"
+    stories = len(list(stories_dir.glob("*.json"))) if stories_dir.exists() else 0
+    runs_dir = args.root / "runs"
+    runs = len(list(runs_dir.glob("*.json"))) if runs_dir.exists() else 0
     print(f"Crisis Watch validation passed: stories={stories}, runs={runs}.")
     return 0
 
