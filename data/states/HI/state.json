@@ -1,0 +1,11 @@
+{
+  "state_code": "HI",
+  "state_fips": "15",
+  "name": "Hawaii",
+  "vintage": "BAS27",
+  "as_of": "2026-11-30",
+  "county_count": 5,
+  "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_hi.html",
+  "data_status": "official_geographic_reference_snapshot",
+  "scope": "County names and five-digit Census GEOIDs only. No facilities, service availability, funding eligibility, or service gaps are inferred."
+}

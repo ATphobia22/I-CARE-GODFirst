@@ -1,0 +1,32 @@
+[
+  {
+    "geoid": "15001",
+    "state_fips": "15",
+    "county_fips": "001",
+    "name": "Hawai\u02bbi County"
+  },
+  {
+    "geoid": "15003",
+    "state_fips": "15",
+    "county_fips": "003",
+    "name": "Honolulu County"
+  },
+  {
+    "geoid": "15005",
+    "state_fips": "15",
+    "county_fips": "005",
+    "name": "Kalawao County"
+  },
+  {
+    "geoid": "15007",
+    "state_fips": "15",
+    "county_fips": "007",
+    "name": "Kaua\u02bbi County"
+  },
+  {
+    "geoid": "15009",
+    "state_fips": "15",
+    "county_fips": "009",
+    "name": "Maui County"
+  }
+]
