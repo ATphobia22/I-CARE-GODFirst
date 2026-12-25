@@ -57,6 +57,7 @@ class CredentialCreate(BaseModel):
 
 class ProviderSubmissionCreate(BaseModel):
     entity_type: Literal["business_lighthouse", "service_beacon", "public_facility"]
+    beacon_pillar: Literal["Love", "Grace", "Mercy"] | None = None
     name: str = Field(min_length=2, max_length=255)
     category: str | None = Field(default=None, max_length=128)
     state_code: str | None = Field(default=None, pattern=r"^[A-Z]{2}$")
@@ -88,6 +89,10 @@ class ProviderSubmissionCreate(BaseModel):
             raise ValueError("public facilities require a consent evidence URL")
         if self.entity_type == "public_facility" and not self.public_facility:
             raise ValueError("entity_type public_facility requires public_facility=true")
+        if self.entity_type == "service_beacon" and self.beacon_pillar is None:
+            raise ValueError("service_beacon submissions require a Love, Grace, or Mercy pillar")
+        if self.entity_type != "service_beacon" and self.beacon_pillar is not None:
+            raise ValueError("beacon_pillar is only valid for service_beacon submissions")
         if self.state_code and self.county_geoid:
             expected = STATE_FIPS_BY_CODE.get(self.state_code)
             if expected is None or self.county_geoid[:2] != expected:
@@ -309,6 +314,7 @@ def _provider_payload(row: ProviderSubmission, review_count: int) -> dict[str, o
         "submission_id": row.id,
         "tenant_id": row.tenant_id,
         "entity_type": row.entity_type,
+        "beacon_pillar": row.beacon_pillar,
         "name": row.name,
         "category": row.category,
         "state_code": row.state_code,
@@ -417,6 +423,7 @@ def submit_provider(
     row = ProviderSubmission(
         tenant_id=tenant_id,
         entity_type=payload.entity_type,
+        beacon_pillar=payload.beacon_pillar,
         name=payload.name.strip(),
         category=payload.category,
         state_code=payload.state_code,
@@ -583,6 +590,8 @@ def review_provider_submission(
 @router.get("/api/providers/verified")
 def list_public_verified_providers(
     state_code: str | None = Query(default=None, pattern=r"^[A-Z]{2}$"),
+    entity_type: Literal["business_lighthouse", "service_beacon", "public_facility"] | None = None,
+    beacon_pillar: Literal["Love", "Grace", "Mercy"] | None = None,
     latitude: float | None = Query(default=None, ge=-90, le=90),
     longitude: float | None = Query(default=None, ge=-180, le=180),
     radius_km: float = Query(default=25, ge=0.1, le=500),
@@ -601,6 +610,10 @@ def list_public_verified_providers(
     )
     if state_code:
         query = query.filter(ProviderSubmission.state_code == state_code)
+    if entity_type:
+        query = query.filter(ProviderSubmission.entity_type == entity_type)
+    if beacon_pillar:
+        query = query.filter(ProviderSubmission.beacon_pillar == beacon_pillar)
 
     distances: dict[str, float] = {}
     if latitude is not None and longitude is not None:
@@ -1117,3 +1130,93 @@ def list_published_crisis_watch_stories(
         )
         items.append(_crisis_story_payload(row, reviews))
     return {"items": items, "total": total, "limit": limit, "offset": offset}
+
+
+
+@router.get("/api/love-grace-mercy/registry")
+def list_love_grace_mercy_registry(
+    pillar: Literal["Love", "Grace", "Mercy"] | None = Query(default=None),
+    state_code: str | None = Query(default=None, pattern=r"^[A-Z]{2}$"),
+    geocoded_only: bool = False,
+    include_legacy: bool = True,
+    include_enterprise: bool = True,
+    limit: int = Query(default=100, ge=1, le=500),
+    offset: int = Query(default=0, ge=0),
+    db: Session = Depends(get_db),
+) -> dict[str, object]:
+    registry_path = (
+        Path(__file__).resolve().parents[3]
+        / "data"
+        / "registry"
+        / "love-grace-mercy.json"
+    )
+    if not registry_path.exists():
+        raise HTTPException(status_code=503, detail="legacy Love Grace Mercy registry is unavailable")
+    legacy_registry = json.loads(registry_path.read_text(encoding="utf-8"))
+    combined: list[dict[str, object]] = []
+    if include_legacy:
+        for record in legacy_registry["records"]:
+            if pillar and pillar not in record["pillar_candidates"]:
+                continue
+            if state_code and record["state"] != state_code:
+                continue
+            if geocoded_only and (
+                record["latitude"] is None or record["longitude"] is None
+            ):
+                continue
+            combined.append(
+                {
+                    **record,
+                    "record_origin": "legacy_snapshot",
+                    "current_enterprise_status": "pending_reverification",
+                }
+            )
+
+    enterprise_query = db.query(ProviderSubmission).filter(
+        ProviderSubmission.entity_type == "service_beacon",
+        ProviderSubmission.status == "verified",
+        ProviderSubmission.opt_in_public_listing.is_(True),
+    )
+    if state_code:
+        enterprise_query = enterprise_query.filter(
+            ProviderSubmission.state_code == state_code
+        )
+    if pillar:
+        enterprise_query = enterprise_query.filter(
+            ProviderSubmission.beacon_pillar == pillar
+        )
+    enterprise_rows = enterprise_query.order_by(ProviderSubmission.name).all()
+    if include_enterprise:
+        for row in enterprise_rows:
+            if geocoded_only and (row.latitude is None or row.longitude is None):
+                continue
+            item = _provider_payload(row, 2)
+            item.pop("tenant_id", None)
+            item["record_origin"] = "enterprise_verified"
+            item["current_enterprise_status"] = "verified"
+            combined.append(item)
+    combined.sort(
+        key=lambda item: (
+            str(item.get("state") or item.get("state_code") or ""),
+            str(item.get("town") or ""),
+            str(item.get("name") or ""),
+            str(item.get("submission_id") or item.get("entity_id") or ""),
+        )
+    )
+    total = len(combined)
+    items = combined[offset : offset + limit]
+    return {
+        "legacy_snapshot": {
+            "as_of": legacy_registry["as_of"],
+            "source_record_count": legacy_registry["source_record_count"],
+            "legacy_beacon_count": legacy_registry["legacy_beacon_count"],
+            "legacy_directory_count": legacy_registry["legacy_directory_count"],
+            "entity_count": legacy_registry["entity_count"],
+            "geocoded_entity_count": legacy_registry["geocoded_entity_count"],
+        },
+        "enterprise_verified_count": len(enterprise_rows),
+        "total": total,
+        "limit": limit,
+        "offset": offset,
+        "items": items,
+    }
