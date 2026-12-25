@@ -86,15 +86,21 @@ def test_research_ledger_endpoint_exposes_durable_state_and_source_registry():
     assert len(body["state_coverage"]) == 50
     assert len(body["source_records"]) >= 30
     assert len(body["funding_opportunities"]) >= 4
-    assert len(body["entity_discoveries"]) == 12
-    assert all("provider_ref" not in item for item in body["entity_discoveries"])
+    discoveries = body["entity_discoveries"]
+    assert len(discoveries) == 19
+    assert all("provider_ref" not in item for item in discoveries)
     assert all(
         item.get("assessment_name")
         and isinstance(item.get("latitude"), (int, float))
         and isinstance(item.get("longitude"), (int, float))
         and item.get("mapbox_id")
-        for item in body["entity_discoveries"]
+        for item in discoveries
     )
+    scored = [item for item in discoveries if item.get("assessment_source_id")]
+    pending = [item for item in discoveries if item.get("candidate_status") == "pending_editorial_assessment"]
+    assert len(scored) == 12
+    assert len(pending) == 7
+    assert all(item.get("lighthouse_score") is None for item in pending)
     assert body["audit_events"]
 
 
