@@ -2016,6 +2016,200 @@
       "related_source_ids": [
         "state.SD.open-sd"
       ]
+    },
+    {
+      "source_id": "state.NH.cdfa.funding-and-deadlines",
+      "title": "New Hampshire Community Development Finance Authority 2027 Funding and Deadlines",
+      "publisher": "New Hampshire Community Development Finance Authority",
+      "jurisdiction": "NH",
+      "source_class": "statewide_community_development_grant_and_loan_directory",
+      "canonical_url": "https://nhcdfa.org/cdfa-announces-2027-deadlines/",
+      "access_method": "Official program calendar, online grant and loan application system, and email updates",
+      "coverage": "New Hampshire CDBG, housing and public facilities, economic development, microenterprise, emergency, planning, tax credit, predevelopment loan, and community development finance programs.",
+      "limitations": "CDFA is a statewide public authority, not a universal portal for every New Hampshire agency grant. Applicant types, application dates, and match rules vary by program.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.NH.cdfa.webgrants"
+      ]
+    },
+    {
+      "source_id": "state.NH.cdfa.webgrants",
+      "title": "New Hampshire CDFA WebGrants",
+      "publisher": "New Hampshire Community Development Finance Authority",
+      "jurisdiction": "NH",
+      "source_class": "state_grant_management_portal",
+      "canonical_url": "https://www.nhcdfagrants.org/",
+      "access_method": "Official WebGrants online grant management system",
+      "coverage": "Application submission and management for NH CDFA grant and financing programs.",
+      "limitations": "CDFA program applicants only; follow the individual opportunity listing for eligibility, deadlines, and pre-application meeting requirements.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.NH.cdfa.funding-and-deadlines"
+      ]
+    },
+    {
+      "source_id": "state.TX.comptroller.grant-management",
+      "title": "Texas Comptroller Grant Management and ESBD Grant Opportunities",
+      "publisher": "Texas Comptroller of Public Accounts",
+      "jurisdiction": "TX",
+      "source_class": "statewide_grant_opportunity_directory_and_standards",
+      "canonical_url": "https://comptroller.texas.gov/purchasing/grant-management/",
+      "access_method": "Official statewide ESBD grant opportunity search and grant management standards",
+      "coverage": "Centralized statewide location for state agency grant opportunities, with links to agency announcements and contact information.",
+      "limitations": "The centralized ESBD location applies to state agency opportunities; state and federal pass-through opportunities may also be posted by agencies on their own portals. The former Texas.gov eGrants site is not the central statewide portal after the 2024 transition.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.TX.governor.egrants",
+        "state.TX.hhs.grants"
+      ]
+    },
+    {
+      "source_id": "state.TX.governor.egrants",
+      "title": "Texas Governor's Office Public Safety Office eGrants Funding Opportunities",
+      "publisher": "Office of the Governor of Texas, Public Safety Office",
+      "jurisdiction": "TX",
+      "source_class": "state_agency_grant_application_portal",
+      "canonical_url": "https://egrants.gov.texas.gov/fundingopp",
+      "access_method": "Official eGrants public safety grant opportunity search and application system",
+      "coverage": "Texas state and federal pass-through public safety, criminal justice, homeland security, victim assistance, cybersecurity, and law enforcement grant programs.",
+      "limitations": "Agency-specific; opportunity deadlines, applicant classes, and allowable uses differ. Law enforcement equipment programs are restricted to eligible law enforcement and affiliated governmental entities.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.TX.comptroller.grant-management"
+      ]
+    },
+    {
+      "source_id": "state.TX.hhs.grants",
+      "title": "Texas Health and Human Services Grants Portal",
+      "publisher": "Texas Health and Human Services Commission",
+      "jurisdiction": "TX",
+      "source_class": "state_agency_grant_opportunity_and_management_portal",
+      "canonical_url": "https://grants.hhs.texas.gov/Grants/",
+      "access_method": "Official HHS grant portal for application, award, and grant management",
+      "coverage": "Texas HHS competitive funding opportunities for health, behavioral health, rural health, provider finance, and community health programs.",
+      "limitations": "Agency-specific portal; active opportunities and eligibility are defined by each procurement/RFA. Portal accounts are required to apply and manage awards.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.TX.comptroller.grant-management"
+      ]
+    },
+    {
+      "source_id": "state.UT.gopb.funding-resources",
+      "title": "Utah Governor's Office of Planning and Budget Funding Resources Portal",
+      "publisher": "Utah Governor's Office of Planning and Budget",
+      "jurisdiction": "UT",
+      "source_class": "statewide_funding_opportunity_search_portal",
+      "canonical_url": "https://gopb.utah.gov/funding-resources/",
+      "access_method": "Official searchable funding portal and funding-resource directory",
+      "coverage": "Comprehensive listing of Utah state and selected federal funding opportunities, searchable by eligibility, project category, and funding type; includes water funding resources.",
+      "limitations": "Selected federal opportunities are included, not every federal source. Each administering agency controls eligibility, deadlines, and application.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.UT.goed.grants",
+        "state.UT.usbe.utahgrants"
+      ]
+    },
+    {
+      "source_id": "state.UT.goed.grants",
+      "title": "Utah Governor's Office of Economic Opportunity Grants and Funding",
+      "publisher": "Utah Governor's Office of Economic Opportunity",
+      "jurisdiction": "UT",
+      "source_class": "state_economic_development_grant_and_incentive_directory",
+      "canonical_url": "https://business.utah.gov/grants-funding/",
+      "access_method": "Official grant directory, calendar, application guidance, and previous grant records",
+      "coverage": "Utah Rural County Grant, Rural Communities Opportunity Grant, Rural Employment Development Incentive, Economic Assistance Grant, affordable housing infrastructure, and other business/community funding programs.",
+      "limitations": "The portfolio includes grants, tax credits, incentives, and other funding instruments. Applicant eligibility and open status differ by program.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.UT.gopb.funding-resources"
+      ]
+    },
+    {
+      "source_id": "state.UT.usbe.utahgrants",
+      "title": "UtahGrants Enterprise Grants Management System",
+      "publisher": "Utah State Board of Education / Utah State Finance",
+      "jurisdiction": "UT",
+      "source_class": "state_education_grant_management_system",
+      "canonical_url": "https://utahgrants.utah.gov/",
+      "access_method": "Official enterprise grant management system",
+      "coverage": "Utah State Board of Education competitive and formula grants, applications, awards, monitoring, and payments for local education agencies.",
+      "limitations": "Education agency and LEA-focused system; not a statewide grant finder for all sectors.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.UT.gopb.funding-resources"
+      ]
+    },
+    {
+      "source_id": "state.WY.sbd.grants-office",
+      "title": "Wyoming State Budget Department Grants Management Office",
+      "publisher": "Wyoming State Budget Department",
+      "jurisdiction": "WY",
+      "source_class": "statewide_grant_management_office_and_discovery_hub",
+      "canonical_url": "https://sbd.wyo.gov/grants",
+      "access_method": "Wyoming Grants Connect Hub, state agency program links, and technical assistance",
+      "coverage": "Centralized state grant support for state agencies, local governments, Tribal governments and organizations, nonprofits, and small businesses; includes state/federal funding discovery and post-award support.",
+      "limitations": "The office supports identification, application, and administration but does not take over agency program administration; agencies retain their own funding rules and award decisions.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.WY.sbd.wygap"
+      ]
+    },
+    {
+      "source_id": "state.WY.sbd.wygap",
+      "title": "Wyoming Grant Assistance Program (WYGAP)",
+      "publisher": "Wyoming State Budget Department Grants Management Office",
+      "jurisdiction": "WY",
+      "source_class": "state_grant_technical_assistance_and_research",
+      "canonical_url": "https://sbd.wyo.gov/grants/grant-assistance-program",
+      "access_method": "No-cost technical assistance request form, grant research, project planning, application development, and post-award support",
+      "coverage": "Local governments, nonprofits, small businesses, state agencies, and Tribal entities seeking to identify and pursue state/federal grants.",
+      "limitations": "Technical assistance is not a grant award or eligibility determination. Requests are accepted on a rolling basis and response timing is subject to the program's published service process.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.WY.sbd.grants-office"
+      ]
+    },
+    {
+      "source_id": "state.WY.wdh.healthy-wyoming",
+      "title": "Wyoming Healthy Wyoming Community Grants",
+      "publisher": "Wyoming Department of Health",
+      "jurisdiction": "WY",
+      "source_class": "state_rural_health_and_community_wellness_grant_program",
+      "canonical_url": "https://wyrhtp.submittable.com/submit",
+      "access_method": "Official Rural Health Transformation Program application portal",
+      "coverage": "Locally led community projects that help Wyoming residents eat healthier and increase physical activity, including outdoor spaces and community partnerships.",
+      "limitations": "Application period December 14, 2026 through January 29, 2027 at 5:00 p.m. Mountain. Reimbursement grant; award tiers and project-specific eligibility are in the program guidelines.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.WY.sbd.grants-office"
+      ]
+    },
+    {
+      "source_id": "state.WY.wde.education-trust",
+      "title": "Wyoming Education Trust Fund Grant",
+      "publisher": "Wyoming Department of Education",
+      "jurisdiction": "WY",
+      "source_class": "state_education_grant_program",
+      "canonical_url": "https://edu.wyoming.gov/sups-memo/12-14-2026-wyoming-education-trust-fund-grant-applications-open-january-5/",
+      "access_method": "Official program memo and eGMS application system",
+      "coverage": "Innovative educational programs that supplement existing Wyoming school district curriculum, including curriculum development, operations, staff development, technology, and applied science.",
+      "limitations": "Applications open January 5 through March 5, 2027. Award maximum $50,000 per school district; eligible applicants are Wyoming school districts.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.WY.sbd.grants-office"
+      ]
     }
   ],
   "research_queue": [
@@ -2416,6 +2610,14 @@
       "action": "updated_restart_checkpoint_for_46_state_grant_source_coverage",
       "commit": "723e128815fd4a2386ca5901721d4167497b453d",
       "summary": "Updated the durable checkpoint to 129 canonical source records, 46 states with state-specific funding sources, and 37 dated opportunity snapshots. Oklahoma and South Dakota are now registered; New Hampshire, Texas, Utah, and Wyoming remain queued."
+    },
+    {
+      "event_id": "audit.2026-12-25.044",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_NH_TX_UT_WY_sources_and_current_opportunities",
+      "commit": "973316d9badc61693d4a39fe624aebc735ab1eb0",
+      "summary": "Registered New Hampshire CDFA and WebGrants, Texas Comptroller ESBD grant management, Governor's eGrants and HHS Grants Portal, Utah GOPB Funding Portal, GOED Grants, UtahGrants, and Wyoming Grants Management Office/WYGAP plus Health and Education grant sources. Added NH CDBG microenterprise, planning, community loan and tax-credit opportunities; Texas FY2028 Public Safety and HHS rural health opportunities; Utah FY2027 EAG as status-unconfirmed; Wyoming Healthy Wyoming Community Grants and Education Trust Fund grants."
     }
   ],
   "entity_discoveries": [
@@ -3035,8 +3237,11 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.NH.cdfa.funding-and-deadlines",
+        "state.NH.cdfa.webgrants"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -3245,8 +3450,12 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.TX.comptroller.grant-management",
+        "state.TX.governor.egrants",
+        "state.TX.hhs.grants"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -3256,8 +3465,12 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.UT.gopb.funding-resources",
+        "state.UT.goed.grants",
+        "state.UT.usbe.utahgrants"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -3339,8 +3552,13 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.WY.sbd.grants-office",
+        "state.WY.sbd.wygap",
+        "state.WY.wdh.healthy-wyoming",
+        "state.WY.wde.education-trust"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     }
   ],
@@ -4074,6 +4292,181 @@
       "last_checked_utc": "2026-12-25",
       "domain_separation": "heritage_preservation_only",
       "icare_lighthouse_test_eligible": false
+    },
+    {
+      "opportunity_id": "opportunity.NH.2027.CDBG-microenterprise",
+      "source_id": "state.NH.cdfa.webgrants",
+      "title": "New Hampshire 2027 CDBG Microenterprise Development Assistance",
+      "funding_agency": "New Hampshire Community Development Finance Authority",
+      "official_opportunity_url": "https://www.nhcdfagrants.org/viewStorefrontOpportunity.do?OIDString=1793642381100%7COpportunity",
+      "instrument_type": "federal_pass_through_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2027-02-05",
+      "closing_time_local": "16:00",
+      "time_zone": "America/New_York",
+      "award_max_usd": 2000000,
+      "eligible_applicant_types": [
+        "incorporated New Hampshire counties",
+        "cities",
+        "towns"
+      ],
+      "project_fit": "Entrepreneurial training, technical assistance, and small grants for low- and moderate-income micro-business owners and startups with fewer than five employees.",
+      "limitations": "Nonprofit agencies may apply through a municipality or county as subrecipients. Federally designated CDBG entitlement communities listed in the notice are ineligible. The program is funded through HUD CDBG.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.NH.2026.CDBG-planning",
+      "source_id": "state.NH.cdfa.webgrants",
+      "title": "New Hampshire 2026 CDBG Planning Grants",
+      "funding_agency": "New Hampshire Community Development Finance Authority",
+      "official_opportunity_url": "https://www.nhcdfagrants.org/viewStorefrontOpportunity.do?OIDString=1767717177286%7COpportunity",
+      "instrument_type": "federal_pass_through_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "rolling_until_funds_expended",
+      "opening_date": "2026-07-01",
+      "closing_date": "2027-06-30",
+      "award_max_usd": 100000,
+      "eligible_applicant_types": [
+        "eligible New Hampshire municipalities and counties"
+      ],
+      "project_fit": "Community development planning, including regular planning grants and transformational planning grants.",
+      "limitations": "Up to $25,000 for regular planning grant applications and $100,000 for transformational planning grants; open until funds are expended. Nonprofit organizations may participate as subrecipients through eligible municipalities/counties.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.NH.2027.CDFA-community-development-loan",
+      "source_id": "state.NH.cdfa.webgrants",
+      "title": "New Hampshire Community Development Fund Loan Program 2027",
+      "funding_agency": "New Hampshire Community Development Finance Authority",
+      "official_opportunity_url": "https://www.nhcdfagrants.org/viewStorefrontOpportunity.do?OIDString=1770148120608%7COpportunity",
+      "instrument_type": "loan",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "rolling_until_funds_expended",
+      "opening_date": "2027-01-01",
+      "closing_date": "2027-12-31",
+      "eligible_applicant_types": "CDFA-eligible community and economic development project partners; contact CDFA before applying.",
+      "project_fit": "Capital projects benefiting New Hampshire people and communities, small business growth/sustainability, workforce housing, local employment, and relending.",
+      "limitations": "Loan program, not a grant. Mandatory pre-application meeting; approval typically 4–6 weeks after complete application; submissions accepted until funds are expended.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.NH.2027.tax-credit",
+      "source_id": "state.NH.cdfa.funding-and-deadlines",
+      "title": "New Hampshire 2028–2029 Community Development Tax Credit Program",
+      "funding_agency": "New Hampshire Community Development Finance Authority",
+      "official_opportunity_url": "https://www.nhcdfagrants.org/viewStorefrontOpportunity.do?OIDString=1773161393253%7COpportunity",
+      "instrument_type": "state_tax_credit",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2027-03-05",
+      "closing_time_local": "16:00",
+      "time_zone": "America/New_York",
+      "eligible_applicant_types": "Eligible New Hampshire community and economic development organizations; see current tax credit program requirements.",
+      "project_fit": "Community and economic development projects seeking tax credit contributions.",
+      "limitations": "Competitive tax credit program, not a direct cash grant. Applications are due March 5, 2027 at 4:00 p.m.; late/incomplete submissions are not accepted.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.TX.FY2028.PSO-criminal-justice",
+      "source_id": "state.TX.governor.egrants",
+      "title": "Texas FY2028 Criminal Justice Grant Programs",
+      "funding_agency": "Texas Office of the Governor, Public Safety Office",
+      "official_opportunity_url": "https://egrants.gov.texas.gov/fundingopp",
+      "instrument_type": "state_administered_federal_and_state_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "opening_date": "2026-12-14",
+      "closing_date": "2027-02-12",
+      "eligible_applicant_types": [
+        "state agencies",
+        "public and private institutions of higher education",
+        "independent school districts",
+        "Native American tribes",
+        "councils of governments",
+        "nonprofit corporations including hospitals and faith-based organizations",
+        "units of local government"
+      ],
+      "project_fit": "Public safety, crime reduction, criminal justice system improvement, victim assistance, peace officer mental health, and safer neighborhoods.",
+      "limitations": "Individual program announcements have different applicant classes, eligibility, and allowable costs. Law-enforcement equipment grants require eligible law-enforcement agencies and affiliated government applicants.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.TX.HHS.Rural-Texas-Patients-Driver-Seat",
+      "source_id": "state.TX.hhs.grants",
+      "title": "Texas CFO RTS Initiative 2 — Rural Texas Patients in the Driver's Seat",
+      "funding_agency": "Texas Health and Human Services Commission",
+      "official_opportunity_url": "https://grants.hhs.texas.gov/Grants/",
+      "instrument_type": "state_health_grant_or_contract",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "release_date": "2026-11-23",
+      "closing_date": "2027-01-08",
+      "procurement_number": "HHS0017518",
+      "eligible_applicant_types": "Eligible rural Texas healthcare providers and organizations as defined in the procurement.",
+      "project_fit": "Rural patient-directed healthcare and provider finance initiative.",
+      "limitations": "Review procurement HHS0017518 for the actual funding instrument, applicant eligibility, and submission method; the portal lists the opportunity but this summary does not replace the solicitation.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.UT.FY2027.Economic-Assistance-Grant",
+      "source_id": "state.UT.goed.grants",
+      "title": "Utah FY2027 Economic Assistance Grant",
+      "funding_agency": "Utah Governor's Office of Economic Opportunity",
+      "official_opportunity_url": "https://business.utah.gov/grants-funding/eag/",
+      "instrument_type": "state_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "application_window_unconfirmed",
+      "total_funding_available_usd": 4500000,
+      "award_max_usd": 200000,
+      "eligible_applicant_types": [
+        "for-profit businesses",
+        "nonprofit entities"
+      ],
+      "geographic_rule": "Applicant's principal place of business must be in Utah and entity must be registered and in good standing with Utah Division of Corporations and Commercial Code.",
+      "project_fit": "One-time project-based economic opportunity projects in industry, education, community development, or infrastructure.",
+      "limitations": "Government entities are not eligible. The current open/close dates are not shown in the page snapshot; confirm the active application window before acting.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.WY.2027.Healthy-Wyoming-Community-Grants",
+      "source_id": "state.WY.wdh.healthy-wyoming",
+      "title": "Wyoming Healthy Wyoming Community Grants",
+      "funding_agency": "Wyoming Department of Health",
+      "official_opportunity_url": "https://wyrhtp.submittable.com/submit",
+      "instrument_type": "state_rural_health_community_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "opening_date": "2026-12-14",
+      "closing_date": "2027-01-29",
+      "closing_time_local": "17:00",
+      "time_zone": "America/Denver",
+      "total_funding_available_usd": 2591204,
+      "expected_awards_min": 35,
+      "expected_awards_max": 40,
+      "eligible_applicant_types": "Wyoming communities; see program guidelines for eligible applicant entity types.",
+      "project_fit": "Locally led projects that help residents eat healthier and increase physical activity, especially use of outdoor spaces, working-adult communities, and local partnerships.",
+      "limitations": "Monthly reimbursement; project period through August 31, 2027. Review the current guidelines for award tiers and eligibility.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.WY.2027.Education-Trust-Fund",
+      "source_id": "state.WY.wde.education-trust",
+      "title": "Wyoming Education Trust Fund Grant",
+      "funding_agency": "Wyoming Department of Education",
+      "official_opportunity_url": "https://edu.wyoming.gov/sups-memo/12-14-2026-wyoming-education-trust-fund-grant-applications-open-january-5/",
+      "instrument_type": "state_education_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "upcoming_application_window",
+      "opening_date": "2027-01-05",
+      "closing_date": "2027-03-05",
+      "award_max_usd": 50000,
+      "eligible_applicant_types": [
+        "Wyoming school districts"
+      ],
+      "project_fit": "Innovative education programs supplementing current curriculum, including curriculum development, operational initiatives, staff development, technology, and applied science.",
+      "limitations": "Applications through eGMS; anticipated project period July 1, 2027 through June 30, 2028.",
+      "last_checked_utc": "2026-12-25"
     }
   ],
   "canonical_framework": {
