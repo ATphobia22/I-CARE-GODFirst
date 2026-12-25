@@ -38,6 +38,13 @@
 - The 12 business scorecards are stored in `data/seed/businesses.json`; the source snapshot is November 2026 and does not include per-business source URLs. Current operating status and independent verification are not established by that file.
 - API already exposes `/api/businesses`, `/api/beacons`, `/api/directories`, `/api/grants`, `/api/usa/sources`, and live Grants.gov discovery.
 
+## Lighthouse map delivery
+
+- The national portal now includes an interactive Business Lighthouse Test map at `frontend/usa.html`.
+- The map joins `GET /api/lighthouse/assessments` with `GET /api/usa/research/ledger`; it renders the 12 historical scorecards and their location candidates, with positive/negative verdict filters and state filtering.
+- All 12 candidates have coordinates and Mapbox feature IDs in the source ledger. Four are rooftop-address geocodes; the others are POI geocodes. This is secondary location resolution only; provider identity/current operation still needs independent verification.
+- The browser map uses MapLibre GL JS with OpenStreetMap raster tiles and visible OpenStreetMap attribution. It does not embed the account's unrestricted Mapbox public token.
+
 ## Newly implemented Lighthouse API foundation
 
 - `GET /api/lighthouse/assessments` now exposes the existing 12 historical scorecards with five named dimensions, separate Lighthouse score, net score/verdict, public-offer assessment scope, source dataset, vintage, and explicit status.
