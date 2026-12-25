@@ -40,3 +40,8 @@ def test_parse_census_counties_rejects_wrong_record_count():
 def test_parse_census_counties_rejects_invalid_state_fips():
     with pytest.raises(ValueError, match="two-digit"):
         parse_census_counties(HTML, "Indiana", expected_count=2)
+
+def test_refresh_worker_is_a_noop_before_any_state_package_is_published(tmp_path):
+    from scripts.refresh_state_packages import refresh_state_packages
+
+    assert refresh_state_packages(tmp_path, write=False) == 0
