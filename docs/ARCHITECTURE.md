@@ -42,7 +42,7 @@ the path.
 | `scripts/validate-seed.py` | Seed validator (exit 0 = PASS) |
 | `data/seed/` | 9 JSON files + `MANIFEST.json` (counts, validation record) |
 | `data/states/` | State-by-state reference packages; currently Indiana (92 county GEOIDs, Census vintage, official state/federal source catalog) |
-| `frontend/` | Exact family-version `index.html` + `js/config.js`, `js/directories.js`, `js/live.js` |
+| `frontend/` | Family-version `index.html` plus the same-origin `usa.html` public data portal and `js/usa.js`; existing directories/live modules remain in place |
 | `tests/` | API (mocked live), seed data, frontend smoke, gauge labels |
 | `Dockerfile`, `docker-compose.yml` | Multi-stage image, named volume `icare-data` |
 | `.github/workflows/ci.yml` | ruff, mypy, validate-seed, pytest, secret scan, docker build |
