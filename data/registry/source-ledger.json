@@ -1260,8 +1260,16 @@
       "timestamp_utc": "2026-12-25T00:00:00Z",
       "actor": "ChatGPT research workflow",
       "action": "added_NJ_WA_OR_grant_sources_and_Oregon_STIF_lead",
-      "commit": "d0d8eae7fc4344e521e3470d61c619fff20a3fb7",
+      "commit": "e190f4104f79f9a25f36a21aedb6671903e3fb41",
       "summary": "Registered New Jersey Treasury state grant opportunities and DCA SAGE; Washington Fund Directory and FundHubWA; Oregon Business Oregon program directory/SBSF, HECC grants, and ODOT public transportation funding. Added Oregon STIF Formula Fund opportunity with published January 14, 2027 deadline. New state-specific grant-source coverage includes NJ, WA, and OR."
+    },
+    {
+      "event_id": "audit.2026-12-25.030",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "updated_restart_checkpoint_for_26_state_grant_source_coverage",
+      "commit": "095b1ac14ed21881ad817416806594a9610cff42",
+      "summary": "Updated the save state to 63 canonical source records, 26 states with state-specific grant/funding sources, and 13 dated opportunity snapshots. Added New Jersey, Washington, and Oregon to state-specific coverage; 24 states remain queued."
     }
   ],
   "entity_discoveries": [
