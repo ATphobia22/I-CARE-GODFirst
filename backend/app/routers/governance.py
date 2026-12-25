@@ -166,7 +166,10 @@ class CrisisStoryReviewCreate(BaseModel):
     decision: Literal["approve", "reject", "request_revision"]
     impact_dimensions: dict[str, DimensionAssessment]
     planning_horizons: dict[str, str]
-    positive_counterweights: list[PositiveCounterweight] = Field(default_factory=list, max_length=50)
+    positive_counterweights: list[PositiveCounterweight] = Field(
+        default_factory=list,
+        max_length=50,
+    )
     positive_counterweight_scan_completed: bool
     forgiveness_principle_acknowledged: bool
     accountability_context: str = Field(min_length=20, max_length=5000)
