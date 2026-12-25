@@ -1,0 +1,101 @@
+[
+  {
+    "name": "U.S. Census Bureau TIGERweb — Kentucky counties",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_ky.html",
+    "purpose": "Official 2026 BAS27 county names, county FIPS, and five-digit GEOIDs.",
+    "source_type": "federal_primary",
+    "refresh": "Annual/current Census vintage; verified source date 2026-11-30.",
+    "as_of": "2026-11-30"
+  },
+  {
+    "name": "Kentucky Department for Local Government — County List",
+    "url": "https://dlg.ky.gov/counties/Pages/county-list.aspx",
+    "purpose": "Official state county directory listing all 120 Kentucky counties.",
+    "source_type": "state_primary",
+    "refresh": "State-maintained directory; confirm individual county links and contact dates."
+  },
+  {
+    "name": "Kentucky Transportation Cabinet — Counties with County Seats",
+    "url": "https://transportation.ky.gov/Planning/Documents/Counties_Numbers_Co_seats.pdf",
+    "purpose": "Official statewide county map listing county numbers and county seats.",
+    "source_type": "state_primary",
+    "refresh": "Map publication date and county-seat changes govern updates."
+  },
+  {
+    "name": "KyGovMaps — Open GIS Data Portal",
+    "url": "https://opengisdata.ky.gov/",
+    "purpose": "Commonwealth geospatial data discovery and download portal covering boundaries, transportation, infrastructure, location, water resources, environment, recreation, and other themes.",
+    "source_type": "state_primary",
+    "refresh": "Dataset metadata and source-agency publication dates determine freshness."
+  },
+  {
+    "name": "Kentucky Geography Network (KyGeoNet)",
+    "url": "https://kygeonet.ky.gov/",
+    "purpose": "Kentucky geospatial data clearinghouse and access point for public ArcGIS map and image services.",
+    "source_type": "state_primary",
+    "refresh": "The network states that public map services are updated regularly; inspect service-level metadata and spatial reference."
+  },
+  {
+    "name": "Kentucky 211 — Statewide Community Resource Directory",
+    "url": "https://kentucky211.org/",
+    "purpose": "24/7 United Way referral service connecting residents with food, housing, utility, health, and other essential community services.",
+    "source_type": "state_resource",
+    "refresh": "Provider-maintained directory; no bulk export or API integration is claimed by this package."
+  },
+  {
+    "name": "Kentucky Public Health Data Resource Guide (2025)",
+    "url": "https://www.chfs.ky.gov/agencies/dph/Pages/dataresource_archive.aspx",
+    "purpose": "Official guide to Kentucky health surveys, surveillance systems, registries, and health facility/service data, with descriptions of data strengths, limitations, and contacts.",
+    "source_type": "state_primary",
+    "refresh": "Guide is edition-based; some underlying data are confidential and only public summaries may be available."
+  },
+  {
+    "name": "Kentucky Department for Public Health — Access and Functional Needs GIS Assessment",
+    "url": "https://healthtracking.ky.gov/data-portal/Pages/afn.aspx",
+    "purpose": "Public planning maps for location data such as hospitals, health-care facilities, and emergency-manager contacts, plus ACS population, communication, medical/disability, poverty, and homelessness indicators.",
+    "source_type": "state_primary",
+    "refresh": "Map and county fact-sheet data are source-managed; confirm map-level dates and do not treat indicators as a verified provider directory."
+  },
+  {
+    "name": "Kentucky Environmental Public Health Tracking Program",
+    "url": "https://www.chfs.ky.gov/agencies/dph/dehp/Pages/epht.aspx",
+    "purpose": "Official county/year public-health and environmental data maps, tables, charts, and reports for air quality, drinking water, cancer, and related topics.",
+    "source_type": "state_primary",
+    "refresh": "Dataset-specific dates and aggregation levels govern freshness."
+  },
+  {
+    "name": "Kentucky Emergency Management — Area Offices and County Coordination",
+    "url": "https://www.kyem.ky.gov/inside-kyem/area-offices",
+    "purpose": "Official KYEM area-office coverage, county emergency-management coordination, and state/federal assistance liaison directory.",
+    "source_type": "state_primary",
+    "refresh": "Agency-maintained contact directory; verify contacts before operational use. The 24-hour warning point is a contact service, not an API feed."
+  },
+  {
+    "name": "Kentucky Emergency Management — Operations and Programs",
+    "url": "https://www.kyem.ky.gov/operations-news",
+    "purpose": "Official emergency operations center, 24-hour warning point, response, and recovery program information.",
+    "source_type": "state_primary",
+    "refresh": "Agency announcements and contact information are updated by KYEM; not a live incident data API."
+  },
+  {
+    "name": "KyFromAbove — Aerial Photography and Elevation Data Program",
+    "url": "https://kyfromabove.ky.gov/",
+    "purpose": "Commonwealth-owned aerial imagery, elevation, LiDAR, map tiles, and STAC discovery services for statewide geospatial analysis.",
+    "source_type": "state_primary",
+    "refresh": "New data are published as acquired; the KyTopo collection page reports a May 2026 release."
+  },
+  {
+    "name": "Kentucky Public Service Commission — Maps and GIS Data",
+    "url": "https://psc.ky.gov/home/maps",
+    "purpose": "Utility and water/sewer GIS references, including electricity, natural gas, telecommunications, and water/wastewater infrastructure.",
+    "source_type": "state_primary_restricted",
+    "refresh": "Some shapefiles require an Open Records Request; no restricted data acquisition is implemented."
+  },
+  {
+    "name": "Kentucky Secretary of State — County Formations Database",
+    "url": "https://www.sos.ky.gov/land/non-military/countyformations/Pages/default.aspx",
+    "purpose": "Historical legislative acts and county formation records for all 120 counties; historical context only, not a current boundary dataset.",
+    "source_type": "state_primary",
+    "refresh": "Historical record database; use Census TIGERweb for current county GEOIDs and boundaries."
+  }
+]
