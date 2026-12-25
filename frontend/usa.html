@@ -39,6 +39,9 @@
     .lighthouse-map{width:100%;height:440px;min-height:320px;border:1px solid #d8e1da;border-radius:10px;overflow:hidden;background:#edf2ee}
     .lighthouse-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.75rem;margin:.8rem 0}
     .lighthouse-legend{display:flex;gap:1rem;flex-wrap:wrap;margin:.7rem 0;color:#405448;font-size:.9rem}
+    .funding-card{display:grid;gap:.25rem}
+    .funding-meta{color:#526357;font-size:.88rem}
+    .funding-links{display:flex;gap:.8rem;flex-wrap:wrap;margin:.35rem 0}
     .legend-dot{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;margin-right:.35rem}
     .legend-positive{background:#18804b}.legend-negative{background:#b54735}
     .lighthouse-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.25rem .8rem;align-items:center}
@@ -122,6 +125,15 @@
     <div id="lighthouse-map" class="lighthouse-map" role="region" aria-label="Interactive map of iCARE Lighthouse Test business locations"></div>
     <div id="lighthouse-list" class="list" aria-live="polite">
       <div class="empty">Business assessment locations will appear after the research ledger loads.</div>
+    </div>
+  </section>
+
+  <section aria-labelledby="tracked-funding-title">
+    <h2 id="tracked-funding-title">Tracked state, regional, and federal funding leads</h2>
+    <p class="muted">This registry keeps dated opportunities from official sources in one place. It distinguishes grants from loans and combined financing. Always reopen the current notice before relying on a deadline or eligibility rule.</p>
+    <p class="meta" id="tracked-funding-status" role="status" aria-live="polite">Loading funding opportunity register…</p>
+    <div id="tracked-funding-list" class="list" aria-live="polite">
+      <div class="empty">Funding opportunity snapshots will appear after the source ledger loads.</div>
     </div>
   </section>
 
