@@ -2210,6 +2210,78 @@
       "related_source_ids": [
         "state.WY.sbd.grants-office"
       ]
+    },
+    {
+      "source_id": "discovery.local-business-index",
+      "title": "Local Business Index — candidate discovery only",
+      "publisher": "Local business listing/search index",
+      "jurisdiction": "US",
+      "source_class": "secondary_local_business_discovery",
+      "canonical_url": null,
+      "access_method": "Structured business search and address discovery",
+      "coverage": "Discovery of business names, addresses, business categories, and public listing metadata for candidate review.",
+      "limitations": "Not an authoritative business registry. Listings and operating status can be stale; directory descriptions and consumer reviews do not determine iCARE Lighthouse Test scores. Confirm primary business source and current status independently.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "discovery_source_only",
+      "related_source_ids": [
+        "discovery.mapbox.searchbox"
+      ]
+    },
+    {
+      "source_id": "business.mayse-farm-market.official-site",
+      "title": "Mayse Farm Market Official Website",
+      "publisher": "Mayse Farm Market",
+      "jurisdiction": "IN",
+      "source_class": "business_primary_public_offer",
+      "canonical_url": "https://maysefarmmarket.com/",
+      "access_method": "Official business website",
+      "coverage": "Public offer, market address, hours, family ownership history, products, bakery, seasonal activities, and seasonal employment.",
+      "limitations": "The business states its seasonal winter market is open through mid-January 2027; confirm operating hours before visits or current assessment.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "primary_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "business.your-brothers-bookstore.official-site",
+      "title": "Your Brother's Bookstore Official Website",
+      "publisher": "Your Brother's Bookstore",
+      "jurisdiction": "IN",
+      "source_class": "business_primary_public_offer",
+      "canonical_url": "https://yourbrothersbookstore.com/",
+      "access_method": "Official business website and events pages",
+      "coverage": "Bookstore offer, community events, local authors, book clubs, literary groups, and event space.",
+      "limitations": "Official pages show two different street addresses; verify the current storefront address before final geospatial publication.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "primary_source_confirmed_address_conflict",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "business.penny-lane-coffeehouse.official-site",
+      "title": "Penny Lane Coffeehouse Official Website",
+      "publisher": "Penny Lane Coffeehouse",
+      "jurisdiction": "IN",
+      "source_class": "business_primary_public_offer",
+      "canonical_url": "https://pennylanecoffeehouse.com/",
+      "access_method": "Official business website",
+      "coverage": "Two Evansville locations, coffeehouse public offer, menu, hours, and the business's stated community-centered operating purpose.",
+      "limitations": "Two sites belong to one business; use one business-level assessment with separate site pins. Verify current site operations.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "primary_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "business.bluestocking-social.official-site",
+      "title": "Bluestocking Social Official Website",
+      "publisher": "Bluestocking Social",
+      "jurisdiction": "IN",
+      "source_class": "business_primary_public_offer",
+      "canonical_url": "https://www.bluestockingsocial.com/",
+      "access_method": "Official business website and contact pages",
+      "coverage": "Independent bookstore, art supplies, custom orders, local authors, events, and store address/hours.",
+      "limitations": "The public website supports the listed offer; no independent assessment of the five iCARE dimensions has been completed.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "primary_source_confirmed",
+      "related_source_ids": []
     }
   ],
   "research_queue": [
@@ -2626,6 +2698,14 @@
       "action": "completed_initial_official_grant_source_registration_for_all_50_states",
       "commit": "ca18f99a49107e9ff365f96f02df0317b2f4d51d",
       "summary": "All 50 state rows now have at least one registered official state funding/discovery source. The source ledger contains 141 canonical source records and 46 dated funding opportunity snapshots. This is not a claim that every state program or every open opportunity has been discovered; each state source retains scope/coverage limitations. The 8 published county packages and 12 historical Lighthouse Test scorecards remain separate from the national state grant-source coverage."
+    },
+    {
+      "event_id": "audit.2026-12-25.046",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_seven_unscored_business_lighthouse_candidates",
+      "commit": "1a8381c688ce8b0040af1e3f9f65e6ee9161e3b0",
+      "summary": "Added seven additional Evansville/Posey County business-location candidates (Hawg N Sauce, Mayse Farm Market, Your Brother's Bookstore, two Penny Lane Coffeehouse sites, Bluestocking Social, and Ace Hardware Pollack Avenue) to entity_discoveries. Five have primary business website evidence; two remain local-directory discovery only. All are pending editorial assessment with no five-dimension or Lighthouse scores assigned. Penny Lane's two locations share one business assessment. Your Brother's Bookstore has a source-address conflict; Mayse geocode is only proximate precision."
     }
   ],
   "entity_discoveries": [
@@ -2820,6 +2900,175 @@
       "geocoding_source_id": "discovery.mapbox.searchbox",
       "geocoded_on": "2026-12-25",
       "assessment_name": "TNT Vape Shop"
+    },
+    {
+      "candidate_id": "business.hawg-n-sauce.mount-vernon-in",
+      "name": "Hawg N Sauce",
+      "assessment_name": "Hawg N Sauce",
+      "locality": "Mount Vernon, IN",
+      "address": "6580 Leonard Rd N, Mount Vernon, IN 47620",
+      "latitude": 37.94234985,
+      "longitude": -87.85999215,
+      "mapbox_id": "dXJuOm1ieHBvaTowM2VlODE2Yi1mODQ1LTRkNzQtOGEyZi0xYzgwZGI5ZDQ3ZmE",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25",
+      "location_status": "discovered_secondary_listing_geocoded",
+      "candidate_status": "pending_editorial_assessment",
+      "verification_status": "not_independently_verified",
+      "assessment_scope": "public_offer_editorial_assessment",
+      "source_ids": [
+        "discovery.local-business-index"
+      ],
+      "evidence_urls": [],
+      "discovery_notes": "Local-business listing discovery only. Public offer described as a family-owned barbecue restaurant with catering and seasonal entertainment; no primary business website was located in this search pass. Verify ownership, current operation, and public offer before scoring."
+    },
+    {
+      "candidate_id": "business.mayse-farm-market.evansville-in",
+      "name": "Mayse Farm Market",
+      "assessment_name": "Mayse Farm Market",
+      "locality": "Evansville, IN",
+      "address": "6400 N St Joseph Ave, Evansville, IN 47720",
+      "latitude": 38.037792,
+      "longitude": -87.599009,
+      "mapbox_id": "dXJuOm1ieGFkcjo2MTIyMDc3Ni1hMTk2LTQyNzItYjNhYS1mMWEwZDMwMmUwZWE",
+      "geocode_precision": "proximate_address",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25",
+      "location_status": "discovered_primary_source_geocoded_approximate",
+      "candidate_status": "pending_editorial_assessment",
+      "verification_status": "primary_public_offer_source_found_location_precision_approximate",
+      "assessment_scope": "public_offer_editorial_assessment",
+      "source_ids": [
+        "business.mayse-farm-market.official-site"
+      ],
+      "evidence_urls": [
+        "https://maysefarmmarket.com/",
+        "https://maysefarmmarket.com/about/",
+        "https://maysefarmmarket.com/careers/"
+      ],
+      "discovery_notes": "Official site describes a four-generation family-owned farm market, homegrown produce, bakery, seasonal farm activities and seasonal employment. The site states the winter market is open through mid-January 2027. Mapbox matched the street address only at proximate precision; confirm the pin before publishing as a precise location."
+    },
+    {
+      "candidate_id": "business.your-brothers-bookstore.evansville-in",
+      "name": "Your Brother's Bookstore",
+      "assessment_name": "Your Brother's Bookstore",
+      "locality": "Evansville, IN",
+      "address": "100 N First Ave, Evansville, IN 47710",
+      "latitude": 37.97872668,
+      "longitude": -87.57523253,
+      "mapbox_id": "dXJuOm1ieHBvaTo5OTljYmEyYy1lZDc2LTQxMGUtOTU0OC02ZDg1ZTI4NDgxZGM",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25",
+      "location_status": "discovered_primary_source_geocoded",
+      "candidate_status": "pending_editorial_assessment",
+      "verification_status": "primary_public_offer_source_found_address_conflict",
+      "assessment_scope": "public_offer_editorial_assessment",
+      "source_ids": [
+        "business.your-brothers-bookstore.official-site"
+      ],
+      "evidence_urls": [
+        "https://yourbrothersbookstore.com/",
+        "https://yourbrothersbookstore.com/elementor-1924/",
+        "https://yourbrothersbookstore.com/events/"
+      ],
+      "discovery_notes": "Official homepage describes an independent bookstore with local-author books, literary groups, book clubs, signings, gamer gatherings and community partnerships. Homepage lists 100 N First Ave, while the events page displays 504 Main St; confirm current storefront address before treating coordinates as final."
+    },
+    {
+      "candidate_id": "business.penny-lane-coffeehouse.downtown-evansville-in",
+      "name": "Penny Lane Coffeehouse — Downtown",
+      "assessment_name": "Penny Lane Coffeehouse",
+      "locality": "Evansville, IN",
+      "address": "600 SE 2nd St, Evansville, IN 47713",
+      "latitude": 37.96534636,
+      "longitude": -87.56901626,
+      "mapbox_id": "dXJuOm1ieHBvaTo4MTFmOTI1Ni05YjRiLTQ2MzYtYTdhZC03MTM2ZmI0MmIxMGQ",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25",
+      "location_status": "discovered_primary_source_geocoded",
+      "candidate_status": "pending_editorial_assessment",
+      "verification_status": "primary_public_offer_source_found",
+      "assessment_scope": "public_offer_editorial_assessment",
+      "source_ids": [
+        "business.penny-lane-coffeehouse.official-site"
+      ],
+      "evidence_urls": [
+        "https://pennylanecoffeehouse.com/"
+      ],
+      "discovery_notes": "Official site identifies two Evansville locations and describes a barista-owned and operated coffeehouse with a stated focus on community, staff, guests, friends and family. This is one site of a multi-location business; do not duplicate the business-level assessment."
+    },
+    {
+      "candidate_id": "business.penny-lane-coffeehouse.north-evansville-in",
+      "name": "Penny Lane Coffeehouse — North",
+      "assessment_name": "Penny Lane Coffeehouse",
+      "locality": "Evansville, IN",
+      "address": "601 E Boonville New Harmony Rd, Evansville, IN 47725",
+      "latitude": 38.09313009,
+      "longitude": -87.55427923,
+      "mapbox_id": "dXJuOm1ieHBvaTphYmE5YjRhYS1kZWI5LTRmY2EtOGM3NS1hZmY4NzM5NDg2YTY",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25",
+      "location_status": "discovered_primary_source_geocoded",
+      "candidate_status": "pending_editorial_assessment",
+      "verification_status": "primary_public_offer_source_found",
+      "assessment_scope": "public_offer_editorial_assessment",
+      "source_ids": [
+        "business.penny-lane-coffeehouse.official-site"
+      ],
+      "evidence_urls": [
+        "https://pennylanecoffeehouse.com/"
+      ],
+      "discovery_notes": "Second official location listed by Penny Lane Coffeehouse. Shares one business-level Lighthouse Test assessment with the downtown location; keep separate map pins but do not count as a second business."
+    },
+    {
+      "candidate_id": "business.bluestocking-social.evansville-in",
+      "name": "Bluestocking Social",
+      "assessment_name": "Bluestocking Social",
+      "locality": "Evansville, IN",
+      "address": "606 S Weinbach Ave, Evansville, IN 47714",
+      "latitude": 37.96957022,
+      "longitude": -87.52929191,
+      "mapbox_id": "dXJuOm1ieHBvaToyN2M3Yjg1ZS04MWIyLTQ2MzEtODhkYS01NDZkOWNhMzQwZmU",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25",
+      "location_status": "discovered_primary_source_geocoded",
+      "candidate_status": "pending_editorial_assessment",
+      "verification_status": "primary_public_offer_source_found",
+      "assessment_scope": "public_offer_editorial_assessment",
+      "source_ids": [
+        "business.bluestocking-social.official-site"
+      ],
+      "evidence_urls": [
+        "https://www.bluestockingsocial.com/",
+        "https://www.bluestockingsocial.com/custombookorders"
+      ],
+      "discovery_notes": "Official site describes a locally owned bookstore and art-supply shop with new and used books, special orders, art materials, and community/local-author content. Assess the public offer; do not infer a score from consumer ratings."
+    },
+    {
+      "candidate_id": "business.ace-hardware.pollack-evansville-in",
+      "name": "Ace Hardware of Evansville — Pollack Avenue",
+      "assessment_name": "Ace Hardware of Evansville",
+      "locality": "Evansville, IN",
+      "address": "4901 Pollack Ave, Evansville, IN 47715",
+      "latitude": 37.94726164,
+      "longitude": -87.49174938,
+      "mapbox_id": "dXJuOm1ieHBvaTphZTYwMjdiOC05ZjNmLTRmZWEtYTljMy1lMGQwMDQxNWM5YWM",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25",
+      "location_status": "discovered_secondary_listing_geocoded",
+      "candidate_status": "pending_editorial_assessment",
+      "verification_status": "not_independently_verified",
+      "assessment_scope": "public_offer_editorial_assessment",
+      "source_ids": [
+        "discovery.local-business-index"
+      ],
+      "evidence_urls": [],
+      "discovery_notes": "Local-business index candidate at the Pollack Avenue location. Ace is a national hardware cooperative/franchise network; assess the specific local operator and public offer rather than assuming independent ownership or scoring the brand as a whole."
     }
   ],
   "state_coverage": [
