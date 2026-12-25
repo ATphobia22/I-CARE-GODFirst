@@ -125,6 +125,8 @@ The canonical entries are in `data/registry/source-ledger.json`; these are leads
 
 **South Carolina Opioid Recovery Fund GPS** — current cycle open December 14, 2026 through January 29, 2027; verify applicant and project requirements in the SCORF guidelines.
 
+Nebraska FY2028 Byrne SCIP and Byrne JAG applications close December 30, 2026 at 5:00 p.m. Central; the notices prohibit extensions and require Euna/AmpliFund submissions. Nebraska SBIR/STTR FY2027 applications run through June 30, 2027 or until funds are exhausted, subject to federal SBIR/STTR qualification and Nebraska activity requirements.
+
 All deadlines and status must be refreshed from the official opportunity page before an applicant acts.
 
 ## Active research queues
