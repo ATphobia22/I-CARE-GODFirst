@@ -349,3 +349,81 @@ def test_haversine_distance_is_symmetric_and_uses_kilometers():
     assert forward == pytest.approx(111.195, abs=0.02)
     assert reverse == pytest.approx(forward, abs=1e-9)
     assert haversine_km(37.93, -87.89, 37.93, -87.89) == 0
+
+
+
+def test_service_beacon_requires_pillar_and_only_publishes_after_independent_reviews():
+    tenant_id = create_tenant("LGM Beacon Network", "lgm-beacon-network")
+    submitter = create_credential(tenant_id, "lgm-submitter", "submitter")
+    reviewer_one = create_credential(tenant_id, "lgm-reviewer-one", "reviewer")
+    reviewer_two = create_credential(tenant_id, "lgm-reviewer-two", "reviewer")
+    headers = {"Authorization": f"Bearer {submitter}"}
+    submission_payload = {
+        "entity_type": "service_beacon",
+        "name": "Hope Community Food Pantry",
+        "category": "Food pantry",
+        "state_code": "IN",
+        "county_geoid": "18129",
+        "address": "716 Locust Street",
+        "town": "Mount Vernon",
+        "website": "https://example.org/hope-pantry",
+        "latitude": 37.9361,
+        "longitude": -87.8931,
+        "description": "A community food resource serving local households.",
+        "source_urls": ["https://example.org/hope-pantry/about"],
+        "opt_in_public_listing": True,
+    }
+    missing_pillar = client.post(
+        "/api/provider-submissions",
+        headers=headers,
+        json=submission_payload,
+    )
+    assert missing_pillar.status_code == 422
+    assert "require a Love, Grace, or Mercy pillar" in str(missing_pillar.json())
+
+    submission_payload["beacon_pillar"] = "Love"
+    created = client.post(
+        "/api/provider-submissions",
+        headers=headers,
+        json=submission_payload,
+    )
+    assert created.status_code == 201, created.text
+    submission_id = created.json()["submission_id"]
+    review_payload = {
+        "decision": "approve",
+        "evidence_urls": ["https://example.org/hope-pantry/about"],
+        "rationale": "The primary source confirms the provider identity, services, and public offer.",
+    }
+    review_path = f"/api/provider-submissions/{submission_id}/reviews"
+    first = client.post(
+        review_path,
+        headers={"Authorization": f"Bearer {reviewer_one}"},
+        json=review_payload,
+    )
+    assert first.status_code == 200
+    assert first.json()["status"] == "awaiting_independent_review"
+
+    second = client.post(
+        review_path,
+        headers={"Authorization": f"Bearer {reviewer_two}"},
+        json=review_payload,
+    )
+    assert second.status_code == 200
+    assert second.json()["status"] == "verified"
+
+    registry = client.get(
+        "/api/love-grace-mercy/registry",
+        params={
+            "pillar": "Love",
+            "state_code": "IN",
+            "include_legacy": False,
+            "include_enterprise": True,
+        },
+    )
+    assert registry.status_code == 200, registry.text
+    assert registry.json()["total"] == 1
+    assert registry.json()["enterprise_verified_count"] == 1
+    item = registry.json()["items"][0]
+    assert item["record_origin"] == "enterprise_verified"
+    assert item["beacon_pillar"] == "Love"
+    assert item["current_enterprise_status"] == "verified"
