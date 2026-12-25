@@ -36,7 +36,7 @@ def test_illinois_package_documents_source_access_boundaries():
     )
     assert (
         "annual paid subscription"
-        in sources["211 Illinois — Directory Management and API Access"]["purpose"]
+        in sources["211 Illinois — Statewide Resource Directory"]["refresh"]
     )
     assert "Illinois Department of Public Health — IQuery" in sources
     assert "Illinois Department of Public Health — Illinois Disease Surveillance System" in sources
