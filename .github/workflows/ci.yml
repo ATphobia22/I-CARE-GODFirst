@@ -38,6 +38,9 @@ jobs:
       - name: Tests (pytest)
         run: python -m pytest tests/ -q
 
+      - name: USA portal JavaScript syntax
+        run: node --check frontend/js/usa.js
+
       - name: Secret scan (fail on committed secrets)
         # Catches private keys, common API-key formats, and AWS keys.
         # .env.example holds placeholders only and must never match.
