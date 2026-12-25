@@ -2722,6 +2722,14 @@
       "action": "added_tests_for_historical_and_pending_candidate_separation",
       "commit": "9297fad9c9f0b07526f00c51bb5fea843a1d4a1d",
       "summary": "Updated the public research-ledger test to require 19 geocoded location records, 12 historical scorecard records, seven pending editorial candidates, and no Lighthouse score values for pending candidates."
+    },
+    {
+      "event_id": "audit.2026-12-25.049",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT repository workflow",
+      "action": "refreshed_source_count_after_primary_business_evidence_registration",
+      "commit": "903793f793e460f700681f5cf55b68fdb3b6a23c",
+      "summary": "Updated the project checkpoint to 146 canonical source records after registering five primary business websites and the local business discovery index for seven unscored candidate locations. The 50-state funding-source baseline and 46 dated opportunity snapshots are unchanged."
     }
   ],
   "entity_discoveries": [
