@@ -1,0 +1,596 @@
+[
+  {
+    "geoid": "19001",
+    "state_fips": "19",
+    "county_fips": "001",
+    "name": "Adair County"
+  },
+  {
+    "geoid": "19003",
+    "state_fips": "19",
+    "county_fips": "003",
+    "name": "Adams County"
+  },
+  {
+    "geoid": "19005",
+    "state_fips": "19",
+    "county_fips": "005",
+    "name": "Allamakee County"
+  },
+  {
+    "geoid": "19007",
+    "state_fips": "19",
+    "county_fips": "007",
+    "name": "Appanoose County"
+  },
+  {
+    "geoid": "19009",
+    "state_fips": "19",
+    "county_fips": "009",
+    "name": "Audubon County"
+  },
+  {
+    "geoid": "19011",
+    "state_fips": "19",
+    "county_fips": "011",
+    "name": "Benton County"
+  },
+  {
+    "geoid": "19013",
+    "state_fips": "19",
+    "county_fips": "013",
+    "name": "Black Hawk County"
+  },
+  {
+    "geoid": "19015",
+    "state_fips": "19",
+    "county_fips": "015",
+    "name": "Boone County"
+  },
+  {
+    "geoid": "19017",
+    "state_fips": "19",
+    "county_fips": "017",
+    "name": "Bremer County"
+  },
+  {
+    "geoid": "19019",
+    "state_fips": "19",
+    "county_fips": "019",
+    "name": "Buchanan County"
+  },
+  {
+    "geoid": "19021",
+    "state_fips": "19",
+    "county_fips": "021",
+    "name": "Buena Vista County"
+  },
+  {
+    "geoid": "19023",
+    "state_fips": "19",
+    "county_fips": "023",
+    "name": "Butler County"
+  },
+  {
+    "geoid": "19025",
+    "state_fips": "19",
+    "county_fips": "025",
+    "name": "Calhoun County"
+  },
+  {
+    "geoid": "19027",
+    "state_fips": "19",
+    "county_fips": "027",
+    "name": "Carroll County"
+  },
+  {
+    "geoid": "19029",
+    "state_fips": "19",
+    "county_fips": "029",
+    "name": "Cass County"
+  },
+  {
+    "geoid": "19031",
+    "state_fips": "19",
+    "county_fips": "031",
+    "name": "Cedar County"
+  },
+  {
+    "geoid": "19033",
+    "state_fips": "19",
+    "county_fips": "033",
+    "name": "Cerro Gordo County"
+  },
+  {
+    "geoid": "19035",
+    "state_fips": "19",
+    "county_fips": "035",
+    "name": "Cherokee County"
+  },
+  {
+    "geoid": "19037",
+    "state_fips": "19",
+    "county_fips": "037",
+    "name": "Chickasaw County"
+  },
+  {
+    "geoid": "19039",
+    "state_fips": "19",
+    "county_fips": "039",
+    "name": "Clarke County"
+  },
+  {
+    "geoid": "19041",
+    "state_fips": "19",
+    "county_fips": "041",
+    "name": "Clay County"
+  },
+  {
+    "geoid": "19043",
+    "state_fips": "19",
+    "county_fips": "043",
+    "name": "Clayton County"
+  },
+  {
+    "geoid": "19045",
+    "state_fips": "19",
+    "county_fips": "045",
+    "name": "Clinton County"
+  },
+  {
+    "geoid": "19047",
+    "state_fips": "19",
+    "county_fips": "047",
+    "name": "Crawford County"
+  },
+  {
+    "geoid": "19049",
+    "state_fips": "19",
+    "county_fips": "049",
+    "name": "Dallas County"
+  },
+  {
+    "geoid": "19051",
+    "state_fips": "19",
+    "county_fips": "051",
+    "name": "Davis County"
+  },
+  {
+    "geoid": "19053",
+    "state_fips": "19",
+    "county_fips": "053",
+    "name": "Decatur County"
+  },
+  {
+    "geoid": "19055",
+    "state_fips": "19",
+    "county_fips": "055",
+    "name": "Delaware County"
+  },
+  {
+    "geoid": "19057",
+    "state_fips": "19",
+    "county_fips": "057",
+    "name": "Des Moines County"
+  },
+  {
+    "geoid": "19059",
+    "state_fips": "19",
+    "county_fips": "059",
+    "name": "Dickinson County"
+  },
+  {
+    "geoid": "19061",
+    "state_fips": "19",
+    "county_fips": "061",
+    "name": "Dubuque County"
+  },
+  {
+    "geoid": "19063",
+    "state_fips": "19",
+    "county_fips": "063",
+    "name": "Emmet County"
+  },
+  {
+    "geoid": "19065",
+    "state_fips": "19",
+    "county_fips": "065",
+    "name": "Fayette County"
+  },
+  {
+    "geoid": "19067",
+    "state_fips": "19",
+    "county_fips": "067",
+    "name": "Floyd County"
+  },
+  {
+    "geoid": "19069",
+    "state_fips": "19",
+    "county_fips": "069",
+    "name": "Franklin County"
+  },
+  {
+    "geoid": "19071",
+    "state_fips": "19",
+    "county_fips": "071",
+    "name": "Fremont County"
+  },
+  {
+    "geoid": "19073",
+    "state_fips": "19",
+    "county_fips": "073",
+    "name": "Greene County"
+  },
+  {
+    "geoid": "19075",
+    "state_fips": "19",
+    "county_fips": "075",
+    "name": "Grundy County"
+  },
+  {
+    "geoid": "19077",
+    "state_fips": "19",
+    "county_fips": "077",
+    "name": "Guthrie County"
+  },
+  {
+    "geoid": "19079",
+    "state_fips": "19",
+    "county_fips": "079",
+    "name": "Hamilton County"
+  },
+  {
+    "geoid": "19081",
+    "state_fips": "19",
+    "county_fips": "081",
+    "name": "Hancock County"
+  },
+  {
+    "geoid": "19083",
+    "state_fips": "19",
+    "county_fips": "083",
+    "name": "Hardin County"
+  },
+  {
+    "geoid": "19085",
+    "state_fips": "19",
+    "county_fips": "085",
+    "name": "Harrison County"
+  },
+  {
+    "geoid": "19087",
+    "state_fips": "19",
+    "county_fips": "087",
+    "name": "Henry County"
+  },
+  {
+    "geoid": "19089",
+    "state_fips": "19",
+    "county_fips": "089",
+    "name": "Howard County"
+  },
+  {
+    "geoid": "19091",
+    "state_fips": "19",
+    "county_fips": "091",
+    "name": "Humboldt County"
+  },
+  {
+    "geoid": "19093",
+    "state_fips": "19",
+    "county_fips": "093",
+    "name": "Ida County"
+  },
+  {
+    "geoid": "19095",
+    "state_fips": "19",
+    "county_fips": "095",
+    "name": "Iowa County"
+  },
+  {
+    "geoid": "19097",
+    "state_fips": "19",
+    "county_fips": "097",
+    "name": "Jackson County"
+  },
+  {
+    "geoid": "19099",
+    "state_fips": "19",
+    "county_fips": "099",
+    "name": "Jasper County"
+  },
+  {
+    "geoid": "19101",
+    "state_fips": "19",
+    "county_fips": "101",
+    "name": "Jefferson County"
+  },
+  {
+    "geoid": "19103",
+    "state_fips": "19",
+    "county_fips": "103",
+    "name": "Johnson County"
+  },
+  {
+    "geoid": "19105",
+    "state_fips": "19",
+    "county_fips": "105",
+    "name": "Jones County"
+  },
+  {
+    "geoid": "19107",
+    "state_fips": "19",
+    "county_fips": "107",
+    "name": "Keokuk County"
+  },
+  {
+    "geoid": "19109",
+    "state_fips": "19",
+    "county_fips": "109",
+    "name": "Kossuth County"
+  },
+  {
+    "geoid": "19111",
+    "state_fips": "19",
+    "county_fips": "111",
+    "name": "Lee County"
+  },
+  {
+    "geoid": "19113",
+    "state_fips": "19",
+    "county_fips": "113",
+    "name": "Linn County"
+  },
+  {
+    "geoid": "19115",
+    "state_fips": "19",
+    "county_fips": "115",
+    "name": "Louisa County"
+  },
+  {
+    "geoid": "19117",
+    "state_fips": "19",
+    "county_fips": "117",
+    "name": "Lucas County"
+  },
+  {
+    "geoid": "19119",
+    "state_fips": "19",
+    "county_fips": "119",
+    "name": "Lyon County"
+  },
+  {
+    "geoid": "19121",
+    "state_fips": "19",
+    "county_fips": "121",
+    "name": "Madison County"
+  },
+  {
+    "geoid": "19123",
+    "state_fips": "19",
+    "county_fips": "123",
+    "name": "Mahaska County"
+  },
+  {
+    "geoid": "19125",
+    "state_fips": "19",
+    "county_fips": "125",
+    "name": "Marion County"
+  },
+  {
+    "geoid": "19127",
+    "state_fips": "19",
+    "county_fips": "127",
+    "name": "Marshall County"
+  },
+  {
+    "geoid": "19129",
+    "state_fips": "19",
+    "county_fips": "129",
+    "name": "Mills County"
+  },
+  {
+    "geoid": "19131",
+    "state_fips": "19",
+    "county_fips": "131",
+    "name": "Mitchell County"
+  },
+  {
+    "geoid": "19133",
+    "state_fips": "19",
+    "county_fips": "133",
+    "name": "Monona County"
+  },
+  {
+    "geoid": "19135",
+    "state_fips": "19",
+    "county_fips": "135",
+    "name": "Monroe County"
+  },
+  {
+    "geoid": "19137",
+    "state_fips": "19",
+    "county_fips": "137",
+    "name": "Montgomery County"
+  },
+  {
+    "geoid": "19139",
+    "state_fips": "19",
+    "county_fips": "139",
+    "name": "Muscatine County"
+  },
+  {
+    "geoid": "19141",
+    "state_fips": "19",
+    "county_fips": "141",
+    "name": "O'Brien County"
+  },
+  {
+    "geoid": "19143",
+    "state_fips": "19",
+    "county_fips": "143",
+    "name": "Osceola County"
+  },
+  {
+    "geoid": "19145",
+    "state_fips": "19",
+    "county_fips": "145",
+    "name": "Page County"
+  },
+  {
+    "geoid": "19147",
+    "state_fips": "19",
+    "county_fips": "147",
+    "name": "Palo Alto County"
+  },
+  {
+    "geoid": "19149",
+    "state_fips": "19",
+    "county_fips": "149",
+    "name": "Plymouth County"
+  },
+  {
+    "geoid": "19151",
+    "state_fips": "19",
+    "county_fips": "151",
+    "name": "Pocahontas County"
+  },
+  {
+    "geoid": "19153",
+    "state_fips": "19",
+    "county_fips": "153",
+    "name": "Polk County"
+  },
+  {
+    "geoid": "19155",
+    "state_fips": "19",
+    "county_fips": "155",
+    "name": "Pottawattamie County"
+  },
+  {
+    "geoid": "19157",
+    "state_fips": "19",
+    "county_fips": "157",
+    "name": "Poweshiek County"
+  },
+  {
+    "geoid": "19159",
+    "state_fips": "19",
+    "county_fips": "159",
+    "name": "Ringgold County"
+  },
+  {
+    "geoid": "19161",
+    "state_fips": "19",
+    "county_fips": "161",
+    "name": "Sac County"
+  },
+  {
+    "geoid": "19163",
+    "state_fips": "19",
+    "county_fips": "163",
+    "name": "Scott County"
+  },
+  {
+    "geoid": "19165",
+    "state_fips": "19",
+    "county_fips": "165",
+    "name": "Shelby County"
+  },
+  {
+    "geoid": "19167",
+    "state_fips": "19",
+    "county_fips": "167",
+    "name": "Sioux County"
+  },
+  {
+    "geoid": "19169",
+    "state_fips": "19",
+    "county_fips": "169",
+    "name": "Story County"
+  },
+  {
+    "geoid": "19171",
+    "state_fips": "19",
+    "county_fips": "171",
+    "name": "Tama County"
+  },
+  {
+    "geoid": "19173",
+    "state_fips": "19",
+    "county_fips": "173",
+    "name": "Taylor County"
+  },
+  {
+    "geoid": "19175",
+    "state_fips": "19",
+    "county_fips": "175",
+    "name": "Union County"
+  },
+  {
+    "geoid": "19177",
+    "state_fips": "19",
+    "county_fips": "177",
+    "name": "Van Buren County"
+  },
+  {
+    "geoid": "19179",
+    "state_fips": "19",
+    "county_fips": "179",
+    "name": "Wapello County"
+  },
+  {
+    "geoid": "19181",
+    "state_fips": "19",
+    "county_fips": "181",
+    "name": "Warren County"
+  },
+  {
+    "geoid": "19183",
+    "state_fips": "19",
+    "county_fips": "183",
+    "name": "Washington County"
+  },
+  {
+    "geoid": "19185",
+    "state_fips": "19",
+    "county_fips": "185",
+    "name": "Wayne County"
+  },
+  {
+    "geoid": "19187",
+    "state_fips": "19",
+    "county_fips": "187",
+    "name": "Webster County"
+  },
+  {
+    "geoid": "19189",
+    "state_fips": "19",
+    "county_fips": "189",
+    "name": "Winnebago County"
+  },
+  {
+    "geoid": "19191",
+    "state_fips": "19",
+    "county_fips": "191",
+    "name": "Winneshiek County"
+  },
+  {
+    "geoid": "19193",
+    "state_fips": "19",
+    "county_fips": "193",
+    "name": "Woodbury County"
+  },
+  {
+    "geoid": "19195",
+    "state_fips": "19",
+    "county_fips": "195",
+    "name": "Worth County"
+  },
+  {
+    "geoid": "19197",
+    "state_fips": "19",
+    "county_fips": "197",
+    "name": "Wright County"
+  }
+]
