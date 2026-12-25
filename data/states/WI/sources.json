@@ -1,0 +1,94 @@
+[
+  {
+    "name": "U.S. Census Bureau TIGERweb — Wisconsin counties",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_wi.html",
+    "purpose": "Official 2026 BAS27 county names, county FIPS, and five-digit GEOIDs.",
+    "source_type": "federal_primary",
+    "refresh": "Annual/current Census vintage; verified source date 2026-11-30.",
+    "as_of": "2026-11-30"
+  },
+  {
+    "name": "Wisconsin Department of Administration — Wisconsin Geography and Maps",
+    "url": "https://doa.wi.gov/Pages/LocalGovtsGrants/Wisconsin_Geography_and_Maps.aspx",
+    "purpose": "Official geographic codes, county/municipal information, minor civil division lists, and population/geographic reference tables.",
+    "source_type": "state_primary",
+    "refresh": "The page lists Wisconsin Geographic Codes updated May 2026 and minor civil divisions as of June 2026."
+  },
+  {
+    "name": "GeoData@Wisconsin — Statewide Geospatial Geoportal",
+    "url": "https://geodata.wisc.edu/",
+    "purpose": "Comprehensive catalog of geospatial data, imagery, and scanned maps from Wisconsin state, local, and regional governments; public data referenced by the catalog are free to download.",
+    "source_type": "state_primary",
+    "refresh": "Dataset metadata and source-agency publication dates govern freshness."
+  },
+  {
+    "name": "Wisconsin State Agency GIS Committee — State Agency GIS Data",
+    "url": "https://sagic.wi.gov/Pages/WIsconsin_GIS_Data.aspx",
+    "purpose": "Official directory of state agency GIS open-data sites, including health services, natural resources, transportation, education, agriculture, and emergency communications.",
+    "source_type": "state_primary",
+    "refresh": "Agency-specific portals and metadata govern updates."
+  },
+  {
+    "name": "Wisconsin Department of Health Services — Open Spatial Data Portal",
+    "url": "https://data.dhsgis.wi.gov/",
+    "purpose": "Public GIS portal with downloadable data and live service endpoints for hospitals, clinics, service areas, local health departments, local offices, long-term-care facilities, nursing homes, and other DHS program layers.",
+    "source_type": "state_primary",
+    "refresh": "Portal help says sign-in is not required for public data discovery/download; not yet integrated into i-CARE. Inspect each layer's date and scope."
+  },
+  {
+    "name": "Wisconsin DHS — Local Public Health Departments",
+    "url": "https://www.dhs.wisconsin.gov/lh-depts/index.htm",
+    "purpose": "Official directory and map for local health department contact information, county and city jurisdiction, regional contacts, and tribal health departments.",
+    "source_type": "state_primary",
+    "refresh": "The page lists 84 local health departments and 12 tribal health departments; the agency information spreadsheet was updated 2026-12-18. Some LHD jurisdictions cover only part of a county."
+  },
+  {
+    "name": "Wisconsin DHS — WISH County and Local Health Department Statistics",
+    "url": "https://www.dhs.wisconsin.gov/wish/lh-depts.htm",
+    "purpose": "Wisconsin Interactive Statistics on Health query system with county-level data across modules and local-health-department jurisdiction data where available.",
+    "source_type": "state_primary",
+    "refresh": "WISH uses protected source databases; use only public query results and respect module-specific privacy/suppression rules."
+  },
+  {
+    "name": "Wisconsin DHS — Wisconsin Local Community Dataset",
+    "url": "https://www.dhs.wisconsin.gov/statehealthplan/sdoh.htm",
+    "purpose": "Curated dataset with more than 800 indicators on housing, employment, education, health-care access, child care, transportation, and social/community conditions at state, county, census-tract, and county-subdivision levels where available.",
+    "source_type": "state_primary",
+    "refresh": "The published dataset and data dictionary were last updated 2025-11-12; check the page for newer editions before using."
+  },
+  {
+    "name": "211 Wisconsin — Statewide Community Resource Directory",
+    "url": "https://211wisconsin.communityos.org/",
+    "purpose": "Free, confidential 24/7/365 referral and searchable directory for health and human services across all 72 counties, delivered through regional contact centers.",
+    "source_type": "state_resource",
+    "refresh": "211 Wisconsin states listings are curated through daily research and interaction and updates are incorporated within 72 business hours; public analytics are aggregated and confidential client information is not shared."
+  },
+  {
+    "name": "Wisconsin DNR — GIS Open Data Portal",
+    "url": "https://data-wi-dnr.opendata.arcgis.com/",
+    "purpose": "Free public GIS downloads and maps for water, fish and wildlife, managed lands, climate, parks, forestry, transportation, boundaries, land cover, and vegetation.",
+    "source_type": "state_primary",
+    "refresh": "DNR warns data are offered as-is and may change or be removed; most use Wisconsin Transverse Mercator WTM83 (WKID 3071), not Web Mercator."
+  },
+  {
+    "name": "Wisconsin Department of Transportation — Maps and GIS",
+    "url": "https://wisconsindot.gov/Pages/doing-bus/MapsGIS.aspx",
+    "purpose": "Authoritative transportation GIS datasets, public maps, local road inventory (WISLR), traffic counts, crash statistics, and aerial imagery.",
+    "source_type": "state_primary",
+    "refresh": "Some datasets are downloadable free; WISLR, traffic counts, and other layers may require a direct request and have separate terms."
+  },
+  {
+    "name": "ReadyWisconsin — Wisconsin Emergency Management",
+    "url": "https://readywisconsin.wi.gov/",
+    "purpose": "Official Wisconsin Emergency Management public preparedness, response, recovery, situation updates, county emergency-management office references, and safety resources.",
+    "source_type": "state_primary",
+    "refresh": "Situation updates and preparedness notices are agency-published; county contacts must be verified with the relevant local office. This is not a direct incident API."
+  },
+  {
+    "name": "Wisconsin DHS — Environmental Public Health Tracking, Community Characteristics",
+    "url": "https://www.dhs.wisconsin.gov/epht/community-characteristics.htm",
+    "purpose": "County and census-tract environmental/public-health indicators including internet access, land cover, land use, rural/urban classification, and community characteristics.",
+    "source_type": "state_primary",
+    "refresh": "Dataset-specific data years, aggregation, and downloadable CSV metadata govern freshness."
+  }
+]
