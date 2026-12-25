@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="i-CARE GodFirst USA public geography, state data sources, and federal funding discovery portal.">
+  <title>i-CARE GodFirst USA | Public Data Portal</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#17231d;background:#f5f7f4;font-synthesis:none}
+    *{box-sizing:border-box}
+    body{margin:0;line-height:1.5}
+    header{background:#173c2a;color:#fff;padding:1rem max(1rem,calc((100vw - 1100px)/2))}
+    header a{color:#fff}
+    .brand{font-weight:800;letter-spacing:.04em;text-decoration:none}
+    main{max-width:1100px;margin:0 auto;padding:1.25rem}
+    h1,h2{line-height:1.2}
+    h1{font-size:clamp(1.8rem,4vw,2.6rem);margin:.3rem 0}
+    h2{font-size:1.35rem;margin-top:0}
+    .lede{max-width:780px;color:#405448}
+    .status{display:inline-flex;gap:.5rem;align-items:center;border:1px solid #cbd8ce;border-radius:999px;padding:.35rem .75rem;background:#fff;font-size:.9rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:1rem;margin:1rem 0}
+    section{background:#fff;border:1px solid #d8e1da;border-radius:14px;padding:1.1rem;box-shadow:0 2px 8px #173c2a0d}
+    label{display:block;font-weight:650;margin:.6rem 0 .25rem}
+    input,select,button{font:inherit;min-height:44px;border-radius:8px}
+    input,select{width:100%;border:1px solid #9aafa0;padding:.6rem;background:#fff;color:#17231d}
+    button{border:0;background:#1f5a3b;color:#fff;font-weight:700;padding:.55rem 1rem;cursor:pointer}
+    button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d7a52c;outline-offset:2px}
+    .row{display:flex;gap:.65rem;align-items:end;flex-wrap:wrap}
+    .row>div{flex:1 1 180px}
+    .muted{color:#5b6c61;font-size:.92rem}
+    .notice{border-left:4px solid #b58a22;background:#fff8e6;padding:.7rem .85rem;margin:.8rem 0;color:#51421d}
+    .list{display:grid;gap:.55rem;margin-top:.8rem}
+    .item{border:1px solid #e0e8e2;border-radius:9px;padding:.7rem .8rem;overflow-wrap:anywhere}
+    .item strong{display:block}
+    .item a{color:#185a39}
+    .meta{font-size:.86rem;color:#5b6c61}
+    .empty{padding:.9rem;border:1px dashed #b8c8bc;border-radius:9px;color:#526357}
+    footer{max-width:1100px;margin:0 auto;padding:1rem 1.25rem 2rem;color:#5b6c61;font-size:.9rem}
+    @media(max-width:520px){main{padding:.85rem}.row button{width:100%}}
+  </style>
+  <script src="js/usa.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">i-CARE GODFIRST</a>
+  <span aria-hidden="true"> / </span>
+  <a href="usa.html">United States Public Data Portal</a>
+</header>
+<main>
+  <p class="status" id="api-status" role="status" aria-live="polite">Checking API connection…</p>
+  <h1>United States public data portal</h1>
+  <p class="lede">Explore official state and county geography, review the sources used by i-CARE, and search public federal funding opportunities. The portal keeps source vintage and evidence limits visible.</p>
+  <div class="notice">
+    i-CARE is an independent public-information project, <strong>not a government agency</strong>, and does not speak for any federal, state, county, or tribal government. County boundaries are <strong>not proof of facility presence</strong> and are <strong>not a service-gap determination</strong>.
+  </div>
+
+  <div class="grid">
+    <section aria-labelledby="geography-title">
+      <h2 id="geography-title">State and county reference</h2>
+      <p class="muted">State list and live county geography are supplied by U.S. Census Bureau TIGERweb. Where a state package is published, its snapshot and source vintage are shown.</p>
+      <label for="state-select">State</label>
+      <select id="state-select" disabled>
+        <option>Loading states…</option>
+      </select>
+      <label for="county-filter">Filter counties</label>
+      <input id="county-filter" type="search" placeholder="Search county name or GEOID" autocomplete="off">
+      <p class="meta" id="county-status" role="status" aria-live="polite">Waiting for state data.</p>
+      <div id="county-list" class="list" aria-live="polite">
+        <div class="empty">County records will appear after the API responds.</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="funding-title">
+      <h2 id="funding-title">Federal funding opportunity search</h2>
+      <p class="muted">Searches public Grants.gov opportunities. Search results are leads only; the official opportunity package controls eligibility, required match, allowable costs, amendments, and deadlines.</p>
+      <form id="grant-search">
+        <label for="grant-keyword">Keyword</label>
+        <div class="row">
+          <div><input id="grant-keyword" name="keyword" type="search" minlength="2" maxlength="120" placeholder="e.g. community facilities" required></div>
+          <button type="submit">Search Grants.gov</button>
+        </div>
+      </form>
+      <p class="meta" id="grant-status" role="status" aria-live="polite">Enter a keyword to search.</p>
+      <div id="grant-list" class="list" aria-live="polite"></div>
+    </section>
+  </div>
+
+  <section aria-labelledby="sources-title">
+    <h2 id="sources-title">Official sources and resources</h2>
+    <p class="muted">Source entries distinguish live-connected endpoints from reference-only catalogs. A source listing is not an endorsement or a verification of any individual provider record.</p>
+    <div id="source-list" class="list" aria-live="polite">
+      <div class="empty">Loading source registry…</div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Data freshness is source-specific. Check each source's own publication date and metadata before making decisions. Do not use this portal as an emergency dispatch service or as a substitute for direct confirmation with a provider or agency.</p>
+  <p><a href="https://www.grants.gov/">Grants.gov</a> · <a href="https://www.census.gov/">U.S. Census Bureau</a> · <a href="https://www.in.gov/fssa/indiana-211/">Indiana 211</a></p>
+</footer>
+</body>
+</html>
