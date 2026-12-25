@@ -77,6 +77,8 @@ def submit_provider(token: str, name: str = "Community Market") -> dict:
             "category": "Grocery",
             "state_code": "IN",
             "county_geoid": "18129",
+            "latitude": 37.93,
+            "longitude": -87.89,
             "website": "https://example.org/",
             "description": "Public offer description supported by source evidence.",
             "source_urls": ["https://example.org/about"],
@@ -160,6 +162,26 @@ def test_new_provider_submission_is_pending_and_not_public_until_independently_v
     assert public.json()["total"] == 1
     assert public.json()["items"][0]["name"] == "Community Market"
     assert "contact_email" not in public.json()["items"][0]
+
+    nearby = client.get(
+        "/api/providers/verified",
+        params={"latitude": 37.93, "longitude": -87.89, "radius_km": 1},
+    )
+    assert nearby.status_code == 200
+    assert nearby.json()["total"] == 1
+    assert nearby.json()["items"][0]["distance_km"] == 0
+
+    far_away = client.get(
+        "/api/providers/verified",
+        params={"latitude": 40.0, "longitude": -86.0, "radius_km": 1},
+    )
+    assert far_away.json()["total"] == 0
+
+    invalid_origin = client.get(
+        "/api/providers/verified",
+        params={"latitude": 37.93},
+    )
+    assert invalid_origin.status_code == 422
 
 
 def test_same_reviewer_cannot_satisfy_independent_verification_twice():
@@ -315,3 +337,15 @@ def test_coverage_survey_does_not_allow_cross_tenant_review():
         },
     )
     assert response.status_code == 404
+
+
+
+def test_haversine_distance_is_symmetric_and_uses_kilometers():
+    from backend.app.services.geography import haversine_km
+
+    forward = haversine_km(0.0, 0.0, 0.0, 1.0)
+    reverse = haversine_km(0.0, 1.0, 0.0, 0.0)
+
+    assert forward == pytest.approx(111.195, abs=0.02)
+    assert reverse == pytest.approx(forward, abs=1e-9)
+    assert haversine_km(37.93, -87.89, 37.93, -87.89) == 0
