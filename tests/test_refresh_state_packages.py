@@ -9,10 +9,14 @@ HTML = """
 <head><title>State of Indiana Counties - Current/BAS27 - Data as of November 30, 2026</title></head>
 <body>
 <table>
-<tr><th>MTFCC</th><th>OID</th><th>GEOID</th><th>STATE</th><th>COUNTY</th><th>COUNTYNS</th><th>BASENAME</th><th>NAME</th></tr>
-<tr><td>G4020</td><td>1</td><td>18001</td><td>18</td><td>001</td><td>123</td><td>Adams</td><td>Adams County</td></tr>
-<tr><td>G4020</td><td>2</td><td>18003</td><td>18</td><td>003</td><td>124</td><td>Allen</td><td>Allen County</td></tr>
-<tr><td>G4020</td><td>3</td><td>17001</td><td>17</td><td>001</td><td>125</td><td>Adams</td><td>Adams County</td></tr>
+<tr><th>MTFCC</th><th>OID</th><th>GEOID</th><th>STATE</th>
+<th>COUNTY</th><th>COUNTYNS</th><th>BASENAME</th><th>NAME</th></tr>
+<tr><td>G4020</td><td>1</td><td>18001</td><td>18</td>
+<td>001</td><td>123</td><td>Adams</td><td>Adams County</td></tr>
+<tr><td>G4020</td><td>2</td><td>18003</td><td>18</td>
+<td>003</td><td>124</td><td>Allen</td><td>Allen County</td></tr>
+<tr><td>G4020</td><td>3</td><td>17001</td><td>17</td>
+<td>001</td><td>125</td><td>Adams</td><td>Adams County</td></tr>
 </table>
 </body>
 </html>
