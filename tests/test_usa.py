@@ -97,7 +97,11 @@ def test_research_ledger_endpoint_exposes_durable_state_and_source_registry():
         for item in discoveries
     )
     scored = [item for item in discoveries if item.get("assessment_source_id")]
-    pending = [item for item in discoveries if item.get("candidate_status") == "pending_editorial_assessment"]
+    pending = [
+        item
+        for item in discoveries
+        if item.get("candidate_status") == "pending_editorial_assessment"
+    ]
     assert len(scored) == 12
     assert len(pending) == 7
     assert all(item.get("lighthouse_score") is None for item in pending)
