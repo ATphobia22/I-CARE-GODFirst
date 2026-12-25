@@ -1,0 +1,19 @@
+[
+  {"geoid": "32001", "state_fips": "32", "county_fips": "001", "name": "Churchill County"},
+  {"geoid": "32003", "state_fips": "32", "county_fips": "003", "name": "Clark County"},
+  {"geoid": "32005", "state_fips": "32", "county_fips": "005", "name": "Douglas County"},
+  {"geoid": "32007", "state_fips": "32", "county_fips": "007", "name": "Elko County"},
+  {"geoid": "32009", "state_fips": "32", "county_fips": "009", "name": "Esmeralda County"},
+  {"geoid": "32011", "state_fips": "32", "county_fips": "011", "name": "Eureka County"},
+  {"geoid": "32013", "state_fips": "32", "county_fips": "013", "name": "Humboldt County"},
+  {"geoid": "32015", "state_fips": "32", "county_fips": "015", "name": "Lander County"},
+  {"geoid": "32017", "state_fips": "32", "county_fips": "017", "name": "Lincoln County"},
+  {"geoid": "32019", "state_fips": "32", "county_fips": "019", "name": "Lyon County"},
+  {"geoid": "32021", "state_fips": "32", "county_fips": "021", "name": "Mineral County"},
+  {"geoid": "32023", "state_fips": "32", "county_fips": "023", "name": "Nye County"},
+  {"geoid": "32027", "state_fips": "32", "county_fips": "027", "name": "Pershing County"},
+  {"geoid": "32029", "state_fips": "32", "county_fips": "029", "name": "Storey County"},
+  {"geoid": "32031", "state_fips": "32", "county_fips": "031", "name": "Washoe County"},
+  {"geoid": "32033", "state_fips": "32", "county_fips": "033", "name": "White Pine County"},
+  {"geoid": "32510", "state_fips": "32", "county_fips": "510", "name": "Carson City"}
+]
