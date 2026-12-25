@@ -57,6 +57,7 @@ static Pages site above. It does **not** change the Pages site: the root
 - Seed data: `data/seed/` — 61 beacons, 22 towns, 12 businesses, 17 grants, 9 counties, 6 cases, 7 proposals, 216 directory rows (202 verified / 14 unverified, flagged as such)
 - Runbook: `docs/FULL-APP-README.md` (full setup, migrations, seed, tests, Docker, verify-live checklist) and `BUILD_REPORT.md` for the build, tests, and verification
 - Lighthouse Test API: `GET /api/lighthouse/assessments` returns the five named dimensions, separate Lighthouse score, net verdict, state, source vintage, and explicit historical/incomplete status.
+- Research ledger API: `GET /api/usa/research/ledger` exposes canonical source IDs, the 50-state progress matrix, candidate locations, dated funding leads, and audit events.
 - Durable research ledger: `data/registry/source-ledger.json` stores canonical source IDs, 50-state coverage statuses, duplicate-prevention rules, entity discovery candidates, and append-only audit events; restart instructions are in `docs/PROJECT-STATE.md`.
 - National APIs: `/api/usa/states`, `/api/usa/counties?state_fips=18`, `/api/usa/funding/search`, `/api/usa/sources`, and `/api/usa/state/IN/package`
 - State packages: `data/states/` — Indiana (92 counties), Illinois (102), Kentucky (120), Ohio (88), Michigan (83), and Wisconsin (72), and Minnesota (87), and Iowa (99) are published with Census GEOIDs and official source catalogs; the remaining 42 states are added through one state-specific branch per state and merged to `main`
