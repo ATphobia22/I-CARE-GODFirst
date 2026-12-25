@@ -379,7 +379,8 @@
           assessment_as_of: point.assessment_as_of || "Unknown",
           assessment_status: point.assessment_status,
           verification_status: point.verification_status,
-          geocode_precision: point.geocode_precision
+          geocode_precision: point.geocode_precision,
+          candidate_status: point.candidate_status || "historical_scorecard"
         }
       }))
     };
@@ -403,7 +404,7 @@
     root.append(element(
       "p",
       "meta",
-      `Location precision: ${properties.geocode_precision} · ${properties.verification_status}`
+      `Location precision: ${properties.geocode_precision} · ${properties.verification_status} · ${properties.candidate_status}`
     ));
     root.append(element(
       "p",
@@ -434,7 +435,7 @@
       details.append(element(
         "span",
         "meta",
-        `${point.geocode_precision} location · ${point.verification_status}`
+        `${point.geocode_precision} location · ${point.verification_status} · ${point.candidate_status || "historical_scorecard"}`
       ));
       card.append(details);
       const zoomButton = element("button", "", "Locate");
@@ -463,7 +464,7 @@
     });
     renderLighthouseList(visible);
     lighthouseStatus.textContent =
-      `${visible.length} of ${lighthousePoints.length} historical business scorecards shown. Locations are geocoded candidates, not independently verified provider records.`;
+      `${visible.length} of ${lighthousePoints.length} geocoded business locations shown. ${new Set(visible.map((point) => point.assessment_name || point.name)).size} distinct businesses are represented; unscored candidates remain pending editorial review. Locations are not independently verified provider records.`;
     if (!lighthouseMap) return;
     const source = lighthouseMap.getSource("lighthouse-points");
     if (!source) return;
@@ -490,15 +491,24 @@
         const assessment = assessmentByName.get(assessmentName.toLocaleLowerCase());
         const latitude = Number(candidate.latitude);
         const longitude = Number(candidate.longitude);
-        if (!assessment || !Number.isFinite(latitude) || !Number.isFinite(longitude)) return [];
+        if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) return [];
+        if (!assessment && candidate.candidate_status !== "pending_editorial_assessment") return [];
         return [{
           ...candidate,
-          ...assessment,
-          name: assessment.name,
-          state: assessment.state || String(candidate.locality || "").split(",").at(-1)?.trim(),
+          ...(assessment || {}),
+          name: assessment ? assessment.name : candidate.name,
+          state: (assessment && assessment.state) ||
+            candidate.state ||
+            String(candidate.locality || "").split(",").at(-1)?.trim(),
+          lighthouse_score: assessment ? assessment.lighthouse_score : null,
+          net_score: assessment ? assessment.net_score : null,
+          net_verdict: assessment ? assessment.net_verdict : "Assessment pending",
+          assessment_as_of: assessment ? assessment.assessment_as_of : "Not scored",
+          assessment_status: assessment ? assessment.assessment_status : "pending_editorial_assessment",
+          verification_status: candidate.verification_status || "not_independently_verified",
           latitude,
           longitude,
-          verdict_type: lighthouseVerdictType(assessment.net_verdict)
+          verdict_type: lighthouseVerdictType(assessment ? assessment.net_verdict : "Assessment pending")
         }];
       });
       const stateCodes = [...new Set(lighthousePoints.map((point) => point.state).filter(Boolean))].sort();
