@@ -51,3 +51,46 @@ def test_refresh_worker_is_a_noop_before_any_state_package_is_published(tmp_path
     from scripts.refresh_state_packages import refresh_state_packages
 
     assert refresh_state_packages(tmp_path, write=False) == 0
+
+def test_refresh_worker_writes_only_validated_official_changes(tmp_path, monkeypatch):
+    import json
+
+    from scripts import refresh_state_packages as refresh_module
+
+    state_dir = tmp_path / "IN"
+    state_dir.mkdir()
+    state_file = state_dir / "state.json"
+    county_file = state_dir / "counties.json"
+    state_file.write_text(
+        json.dumps(
+            {
+                "state_code": "IN",
+                "state_fips": "18",
+                "name": "Indiana",
+                "vintage": "BAS26",
+                "as_of": "2026-10-31",
+                "county_count": 2,
+                "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_in.html",
+            }
+        ),
+        encoding="utf-8",
+    )
+    county_file.write_text(
+        json.dumps(
+            [
+                {"geoid": "18001", "state_fips": "18", "county_fips": "001", "name": "Old Adams County"},
+                {"geoid": "18003", "state_fips": "18", "county_fips": "003", "name": "Old Allen County"},
+            ]
+        ),
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(refresh_module, "_fetch_source", lambda url: HTML)
+
+    changed = refresh_module.refresh_state_packages(tmp_path, write=True)
+
+    updated_state = json.loads(state_file.read_text(encoding="utf-8"))
+    updated_counties = json.loads(county_file.read_text(encoding="utf-8"))
+    assert changed == 1
+    assert updated_state["as_of"] == "2026-11-30"
+    assert updated_state["vintage"] == "BAS27"
+    assert [county["name"] for county in updated_counties] == ["Adams County", "Allen County"]
