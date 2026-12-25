@@ -1,7 +1,5 @@
 """Geodesic helpers shared by beacon and provider proximity endpoints."""
 
-from __future__ import annotations
-
 import math
 
 
