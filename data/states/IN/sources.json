@@ -1,0 +1,80 @@
+[
+  {
+    "name": "U.S. Census Bureau TIGERweb — Indiana counties",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_in.html",
+    "purpose": "Official 2026 BAS27 county names, county FIPS, and five-digit GEOIDs.",
+    "source_type": "federal_primary",
+    "refresh": "Annual/current Census vintage; verify before replacing snapshot.",
+    "as_of": "2026-11-30"
+  },
+  {
+    "name": "IndianaMap — Geospatial Open Data Portal",
+    "url": "https://www.indianamap.org/",
+    "purpose": "Statewide geospatial data catalog and map viewer for boundaries, transportation, utilities, environment, health, and other themes.",
+    "source_type": "state_primary",
+    "refresh": "Catalog and linked services; inspect each dataset's metadata and update date."
+  },
+  {
+    "name": "Indiana Geographic Information Office — Current Administrative Boundaries",
+    "url": "https://gisdata.in.gov/server/rest/services/Hosted/Administrative_Boundaries_of_Indiana_Current/FeatureServer",
+    "purpose": "Official state/local administrative boundary feature service.",
+    "source_type": "state_primary",
+    "refresh": "IGIO reports its 2025 Data Harvest web services automatically refresh annually."
+  },
+  {
+    "name": "Indiana Geographic Information Office — Address Points",
+    "url": "https://gisdata.in.gov/server/rest/services/Hosted/Address_Points_of_Indiana_Current/FeatureServer",
+    "purpose": "Statewide address-point reference service; supports geocoding and location validation, not facility verification.",
+    "source_type": "state_primary",
+    "refresh": "IGIO reports its 2025 Data Harvest web services automatically refresh annually."
+  },
+  {
+    "name": "Indiana Geographic Information Office — State Geocoder",
+    "url": "https://gisdata.in.gov/server/rest/services/Geocode/State_Geocoder_MultiRole_WGS84/GeocodeServer",
+    "purpose": "Official statewide address geocoding service; use only to resolve address candidates, not to certify a facility.",
+    "source_type": "state_primary",
+    "refresh": "Service-managed; verify locator metadata and response freshness."
+  },
+  {
+    "name": "Indiana FSSA — Indiana 211",
+    "url": "https://www.in.gov/fssa/indiana-211/",
+    "purpose": "Official human-services referral resource and access channel for Indiana residents; no public API is asserted by this package.",
+    "source_type": "state_primary",
+    "refresh": "Provider-maintained resource directory; validate individual records with the provider."
+  },
+  {
+    "name": "Indiana Department of Homeland Security — Data and Statistics",
+    "url": "https://www.in.gov/dhs/data-and-dashboards/data-and-statistics/",
+    "purpose": "Official public safety, emergency management, fire/EMS and related data/statistics reference.",
+    "source_type": "state_primary",
+    "refresh": "Agency publication schedule; inspect dataset-level dates."
+  },
+  {
+    "name": "Indiana Management Performance Hub — Data Catalog",
+    "url": "https://www.in.gov/mph/mph-data-catalog/",
+    "purpose": "Official metadata catalog for datasets available through the Indiana Data Hub and datasets that may be requested through MPH.",
+    "source_type": "state_primary",
+    "refresh": "Catalog is updated as datasets are added; inspect individual dataset metadata and access conditions."
+  },
+  {
+    "name": "Indiana Transparency Portal — Federal Funding Expenditures",
+    "url": "https://www.in.gov/itp/FAQs/",
+    "purpose": "Official state transparency portal information for federal funding expenditure data, including agency, program, category, and account views.",
+    "source_type": "state_primary",
+    "refresh": "Portal publishes its own reporting periods and dataset downloads; not a forward-looking grant-opportunity feed."
+  },
+  {
+    "name": "Indiana Counties Directory — County Information Map",
+    "url": "https://www.in.gov/counties/",
+    "purpose": "Official Indiana county information map and directory linking county-specific government, health department, township, city, school, and community resources.",
+    "source_type": "state_primary",
+    "refresh": "State-maintained directory; confirm individual destination websites and their update dates."
+  },
+  {
+    "name": "Indiana Supreme Court — Directory of Courts and Clerks",
+    "url": "https://secure.in.gov/courts/files/court-directory.pdf",
+    "purpose": "Official county-by-county courts and clerk directory for justice-system and county government reference.",
+    "source_type": "state_primary",
+    "refresh": "Check the current PDF publication date before using court contacts."
+  }
+]

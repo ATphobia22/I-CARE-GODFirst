@@ -1,0 +1,554 @@
+[
+  {
+    "geoid": "18001",
+    "state_fips": "18",
+    "county_fips": "001",
+    "name": "Adams County"
+  },
+  {
+    "geoid": "18003",
+    "state_fips": "18",
+    "county_fips": "003",
+    "name": "Allen County"
+  },
+  {
+    "geoid": "18005",
+    "state_fips": "18",
+    "county_fips": "005",
+    "name": "Bartholomew County"
+  },
+  {
+    "geoid": "18007",
+    "state_fips": "18",
+    "county_fips": "007",
+    "name": "Benton County"
+  },
+  {
+    "geoid": "18009",
+    "state_fips": "18",
+    "county_fips": "009",
+    "name": "Blackford County"
+  },
+  {
+    "geoid": "18011",
+    "state_fips": "18",
+    "county_fips": "011",
+    "name": "Boone County"
+  },
+  {
+    "geoid": "18013",
+    "state_fips": "18",
+    "county_fips": "013",
+    "name": "Brown County"
+  },
+  {
+    "geoid": "18015",
+    "state_fips": "18",
+    "county_fips": "015",
+    "name": "Carroll County"
+  },
+  {
+    "geoid": "18017",
+    "state_fips": "18",
+    "county_fips": "017",
+    "name": "Cass County"
+  },
+  {
+    "geoid": "18019",
+    "state_fips": "18",
+    "county_fips": "019",
+    "name": "Clark County"
+  },
+  {
+    "geoid": "18021",
+    "state_fips": "18",
+    "county_fips": "021",
+    "name": "Clay County"
+  },
+  {
+    "geoid": "18023",
+    "state_fips": "18",
+    "county_fips": "023",
+    "name": "Clinton County"
+  },
+  {
+    "geoid": "18025",
+    "state_fips": "18",
+    "county_fips": "025",
+    "name": "Crawford County"
+  },
+  {
+    "geoid": "18027",
+    "state_fips": "18",
+    "county_fips": "027",
+    "name": "Daviess County"
+  },
+  {
+    "geoid": "18029",
+    "state_fips": "18",
+    "county_fips": "029",
+    "name": "Dearborn County"
+  },
+  {
+    "geoid": "18031",
+    "state_fips": "18",
+    "county_fips": "031",
+    "name": "Decatur County"
+  },
+  {
+    "geoid": "18033",
+    "state_fips": "18",
+    "county_fips": "033",
+    "name": "DeKalb County"
+  },
+  {
+    "geoid": "18035",
+    "state_fips": "18",
+    "county_fips": "035",
+    "name": "Delaware County"
+  },
+  {
+    "geoid": "18037",
+    "state_fips": "18",
+    "county_fips": "037",
+    "name": "Dubois County"
+  },
+  {
+    "geoid": "18039",
+    "state_fips": "18",
+    "county_fips": "039",
+    "name": "Elkhart County"
+  },
+  {
+    "geoid": "18041",
+    "state_fips": "18",
+    "county_fips": "041",
+    "name": "Fayette County"
+  },
+  {
+    "geoid": "18043",
+    "state_fips": "18",
+    "county_fips": "043",
+    "name": "Floyd County"
+  },
+  {
+    "geoid": "18045",
+    "state_fips": "18",
+    "county_fips": "045",
+    "name": "Fountain County"
+  },
+  {
+    "geoid": "18047",
+    "state_fips": "18",
+    "county_fips": "047",
+    "name": "Franklin County"
+  },
+  {
+    "geoid": "18049",
+    "state_fips": "18",
+    "county_fips": "049",
+    "name": "Fulton County"
+  },
+  {
+    "geoid": "18051",
+    "state_fips": "18",
+    "county_fips": "051",
+    "name": "Gibson County"
+  },
+  {
+    "geoid": "18053",
+    "state_fips": "18",
+    "county_fips": "053",
+    "name": "Grant County"
+  },
+  {
+    "geoid": "18055",
+    "state_fips": "18",
+    "county_fips": "055",
+    "name": "Greene County"
+  },
+  {
+    "geoid": "18057",
+    "state_fips": "18",
+    "county_fips": "057",
+    "name": "Hamilton County"
+  },
+  {
+    "geoid": "18059",
+    "state_fips": "18",
+    "county_fips": "059",
+    "name": "Hancock County"
+  },
+  {
+    "geoid": "18061",
+    "state_fips": "18",
+    "county_fips": "061",
+    "name": "Harrison County"
+  },
+  {
+    "geoid": "18063",
+    "state_fips": "18",
+    "county_fips": "063",
+    "name": "Hendricks County"
+  },
+  {
+    "geoid": "18065",
+    "state_fips": "18",
+    "county_fips": "065",
+    "name": "Henry County"
+  },
+  {
+    "geoid": "18067",
+    "state_fips": "18",
+    "county_fips": "067",
+    "name": "Howard County"
+  },
+  {
+    "geoid": "18069",
+    "state_fips": "18",
+    "county_fips": "069",
+    "name": "Huntington County"
+  },
+  {
+    "geoid": "18071",
+    "state_fips": "18",
+    "county_fips": "071",
+    "name": "Jackson County"
+  },
+  {
+    "geoid": "18073",
+    "state_fips": "18",
+    "county_fips": "073",
+    "name": "Jasper County"
+  },
+  {
+    "geoid": "18075",
+    "state_fips": "18",
+    "county_fips": "075",
+    "name": "Jay County"
+  },
+  {
+    "geoid": "18077",
+    "state_fips": "18",
+    "county_fips": "077",
+    "name": "Jefferson County"
+  },
+  {
+    "geoid": "18079",
+    "state_fips": "18",
+    "county_fips": "079",
+    "name": "Jennings County"
+  },
+  {
+    "geoid": "18081",
+    "state_fips": "18",
+    "county_fips": "081",
+    "name": "Johnson County"
+  },
+  {
+    "geoid": "18083",
+    "state_fips": "18",
+    "county_fips": "083",
+    "name": "Knox County"
+  },
+  {
+    "geoid": "18085",
+    "state_fips": "18",
+    "county_fips": "085",
+    "name": "Kosciusko County"
+  },
+  {
+    "geoid": "18087",
+    "state_fips": "18",
+    "county_fips": "087",
+    "name": "LaGrange County"
+  },
+  {
+    "geoid": "18089",
+    "state_fips": "18",
+    "county_fips": "089",
+    "name": "Lake County"
+  },
+  {
+    "geoid": "18091",
+    "state_fips": "18",
+    "county_fips": "091",
+    "name": "LaPorte County"
+  },
+  {
+    "geoid": "18093",
+    "state_fips": "18",
+    "county_fips": "093",
+    "name": "Lawrence County"
+  },
+  {
+    "geoid": "18095",
+    "state_fips": "18",
+    "county_fips": "095",
+    "name": "Madison County"
+  },
+  {
+    "geoid": "18097",
+    "state_fips": "18",
+    "county_fips": "097",
+    "name": "Marion County"
+  },
+  {
+    "geoid": "18099",
+    "state_fips": "18",
+    "county_fips": "099",
+    "name": "Marshall County"
+  },
+  {
+    "geoid": "18101",
+    "state_fips": "18",
+    "county_fips": "101",
+    "name": "Martin County"
+  },
+  {
+    "geoid": "18103",
+    "state_fips": "18",
+    "county_fips": "103",
+    "name": "Miami County"
+  },
+  {
+    "geoid": "18105",
+    "state_fips": "18",
+    "county_fips": "105",
+    "name": "Monroe County"
+  },
+  {
+    "geoid": "18107",
+    "state_fips": "18",
+    "county_fips": "107",
+    "name": "Montgomery County"
+  },
+  {
+    "geoid": "18109",
+    "state_fips": "18",
+    "county_fips": "109",
+    "name": "Morgan County"
+  },
+  {
+    "geoid": "18111",
+    "state_fips": "18",
+    "county_fips": "111",
+    "name": "Newton County"
+  },
+  {
+    "geoid": "18113",
+    "state_fips": "18",
+    "county_fips": "113",
+    "name": "Noble County"
+  },
+  {
+    "geoid": "18115",
+    "state_fips": "18",
+    "county_fips": "115",
+    "name": "Ohio County"
+  },
+  {
+    "geoid": "18117",
+    "state_fips": "18",
+    "county_fips": "117",
+    "name": "Orange County"
+  },
+  {
+    "geoid": "18119",
+    "state_fips": "18",
+    "county_fips": "119",
+    "name": "Owen County"
+  },
+  {
+    "geoid": "18121",
+    "state_fips": "18",
+    "county_fips": "121",
+    "name": "Parke County"
+  },
+  {
+    "geoid": "18123",
+    "state_fips": "18",
+    "county_fips": "123",
+    "name": "Perry County"
+  },
+  {
+    "geoid": "18125",
+    "state_fips": "18",
+    "county_fips": "125",
+    "name": "Pike County"
+  },
+  {
+    "geoid": "18127",
+    "state_fips": "18",
+    "county_fips": "127",
+    "name": "Porter County"
+  },
+  {
+    "geoid": "18129",
+    "state_fips": "18",
+    "county_fips": "129",
+    "name": "Posey County"
+  },
+  {
+    "geoid": "18131",
+    "state_fips": "18",
+    "county_fips": "131",
+    "name": "Pulaski County"
+  },
+  {
+    "geoid": "18133",
+    "state_fips": "18",
+    "county_fips": "133",
+    "name": "Putnam County"
+  },
+  {
+    "geoid": "18135",
+    "state_fips": "18",
+    "county_fips": "135",
+    "name": "Randolph County"
+  },
+  {
+    "geoid": "18137",
+    "state_fips": "18",
+    "county_fips": "137",
+    "name": "Ripley County"
+  },
+  {
+    "geoid": "18139",
+    "state_fips": "18",
+    "county_fips": "139",
+    "name": "Rush County"
+  },
+  {
+    "geoid": "18141",
+    "state_fips": "18",
+    "county_fips": "141",
+    "name": "St. Joseph County"
+  },
+  {
+    "geoid": "18143",
+    "state_fips": "18",
+    "county_fips": "143",
+    "name": "Scott County"
+  },
+  {
+    "geoid": "18145",
+    "state_fips": "18",
+    "county_fips": "145",
+    "name": "Shelby County"
+  },
+  {
+    "geoid": "18147",
+    "state_fips": "18",
+    "county_fips": "147",
+    "name": "Spencer County"
+  },
+  {
+    "geoid": "18149",
+    "state_fips": "18",
+    "county_fips": "149",
+    "name": "Starke County"
+  },
+  {
+    "geoid": "18151",
+    "state_fips": "18",
+    "county_fips": "151",
+    "name": "Steuben County"
+  },
+  {
+    "geoid": "18153",
+    "state_fips": "18",
+    "county_fips": "153",
+    "name": "Sullivan County"
+  },
+  {
+    "geoid": "18155",
+    "state_fips": "18",
+    "county_fips": "155",
+    "name": "Switzerland County"
+  },
+  {
+    "geoid": "18157",
+    "state_fips": "18",
+    "county_fips": "157",
+    "name": "Tippecanoe County"
+  },
+  {
+    "geoid": "18159",
+    "state_fips": "18",
+    "county_fips": "159",
+    "name": "Tipton County"
+  },
+  {
+    "geoid": "18161",
+    "state_fips": "18",
+    "county_fips": "161",
+    "name": "Union County"
+  },
+  {
+    "geoid": "18163",
+    "state_fips": "18",
+    "county_fips": "163",
+    "name": "Vanderburgh County"
+  },
+  {
+    "geoid": "18165",
+    "state_fips": "18",
+    "county_fips": "165",
+    "name": "Vermillion County"
+  },
+  {
+    "geoid": "18167",
+    "state_fips": "18",
+    "county_fips": "167",
+    "name": "Vigo County"
+  },
+  {
+    "geoid": "18169",
+    "state_fips": "18",
+    "county_fips": "169",
+    "name": "Wabash County"
+  },
+  {
+    "geoid": "18171",
+    "state_fips": "18",
+    "county_fips": "171",
+    "name": "Warren County"
+  },
+  {
+    "geoid": "18173",
+    "state_fips": "18",
+    "county_fips": "173",
+    "name": "Warrick County"
+  },
+  {
+    "geoid": "18175",
+    "state_fips": "18",
+    "county_fips": "175",
+    "name": "Washington County"
+  },
+  {
+    "geoid": "18177",
+    "state_fips": "18",
+    "county_fips": "177",
+    "name": "Wayne County"
+  },
+  {
+    "geoid": "18179",
+    "state_fips": "18",
+    "county_fips": "179",
+    "name": "Wells County"
+  },
+  {
+    "geoid": "18181",
+    "state_fips": "18",
+    "county_fips": "181",
+    "name": "White County"
+  },
+  {
+    "geoid": "18183",
+    "state_fips": "18",
+    "county_fips": "183",
+    "name": "Whitley County"
+  }
+]
