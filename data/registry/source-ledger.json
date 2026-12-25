@@ -2730,6 +2730,14 @@
       "action": "refreshed_source_count_after_primary_business_evidence_registration",
       "commit": "903793f793e460f700681f5cf55b68fdb3b6a23c",
       "summary": "Updated the project checkpoint to 146 canonical source records after registering five primary business websites and the local business discovery index for seven unscored candidate locations. The 50-state funding-source baseline and 46 dated opportunity snapshots are unchanged."
+    },
+    {
+      "event_id": "audit.2026-12-25.050",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT data-integrity workflow",
+      "action": "ran_source_location_state_and_opportunity_deduplication_audit",
+      "commit": "d4dcaf9cdb674a1b62dc76401c155305462f56b2",
+      "summary": "Integrity audit results: 146 source records; zero duplicate source IDs; zero duplicate canonical URLs; exactly 50 unique state rows and zero states without registered grant sources; 19 unique geocoded business-location candidates; zero duplicate candidate IDs; zero invalid coordinate ranges; 12 historical scorecards and seven pending candidates; 46 unique funding opportunity IDs. Audit events are append-only and the ledger remains the canonical restart/deduplication artifact."
     }
   ],
   "entity_discoveries": [
