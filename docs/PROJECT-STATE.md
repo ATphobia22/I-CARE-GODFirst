@@ -11,6 +11,16 @@
 3. `docs/GODFIRST-USA-NATIONAL.md`
 4. `README.md`
 
+## GodFirst positive community impact standard
+
+- Canonical framework: `docs/positive-impact-framework.json` (schema 1.0.0). Read it before changing Lighthouse Test, Love · Grace · Mercy, Crisis Watch, needs-met measurement, map layers, or positive-impact scoring.
+- Mission: show God's love through practical service and map where needs are met, where help is available, and where communities can respond with more positive support.
+- Treat every organization as an enterprise partner: canonical identity, service catalog, eligibility, capacity, accessibility, source evidence, verification lifecycle, outcome measures, risk controls, improvement plan, and auditable review history.
+- Separate a directory listing, verified availability, a referral, service connection, and a confirmed need met. A pin or referral alone is not an outcome.
+- Positive-impact lens: Financial, Psychological / Emotional, Physical, Vocational, and Spiritual. Psychological / Emotional is not a clinical score; Spiritual support must be voluntary and must never be a condition of essential aid.
+- Crisis Watch must deliberately identify positive counterweights: helpers, recoveries, generosity, effective programs, and needs met, while retaining verified negative facts and unmet needs.
+- Apply fair evidence standards to businesses, nonprofits, churches, public agencies, schools, and other resources. Preserve Christian mission identity without coercing participation or excluding people who need help.
+
 ## Domain model decisions
 
 - An iCARE **Lighthouse** is a business/public-facing organization assessed by its public offer, not a physical navigational lighthouse.
