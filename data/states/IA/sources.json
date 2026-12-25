@@ -1,0 +1,94 @@
+[
+  {
+    "name": "U.S. Census Bureau TIGERweb — Iowa counties",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_ia.html",
+    "purpose": "Official 2026 BAS27 county names, county FIPS, and five-digit GEOIDs.",
+    "source_type": "federal_primary",
+    "refresh": "Annual/current Census vintage; verified source date 2026-11-30.",
+    "as_of": "2026-11-30"
+  },
+  {
+    "name": "Iowa Data Hub — Statewide Open Data Catalog",
+    "url": "https://data.iowa.gov/",
+    "purpose": "Official state data catalog for government finance, local government, demographics/geography, education, infrastructure/environment, public safety/justice, social services, and licensing/compliance.",
+    "source_type": "state_primary",
+    "refresh": "The Iowa Department of Management announced migration to a Google-hosted platform with go-live June 4, 2026; older dataset/report URLs changed. Revalidate all dataset IDs and API endpoints."
+  },
+  {
+    "name": "Iowa GeoData — State Geospatial Clearinghouse",
+    "url": "https://geodata.iowa.gov/",
+    "purpose": "Statewide geospatial clearinghouse with downloadable and streaming GIS data; consolidates the former NRGIS Library data.",
+    "source_type": "state_primary",
+    "refresh": "Dataset owner metadata, publication date, coordinate reference system, and service status govern freshness."
+  },
+  {
+    "name": "Iowa Geographic Map Server",
+    "url": "https://ortho.gis.iastate.edu/",
+    "purpose": "Public Iowa geographic map data and online map services developed by Iowa State University's GIS Support and Research Facility with Iowa DNR and federal partners.",
+    "source_type": "state_resource",
+    "refresh": "Map layers and imagery have separate acquisition and publication vintages."
+  },
+  {
+    "name": "Iowa Geographic Information Council — State Data Resources",
+    "url": "https://www.iowagic.org/data/",
+    "purpose": "Directory of Iowa GIS data resources, including Iowa GeoData, Iowa Geographic Map Server, county GIS repository, Iowa DOT open data, and the State Data Center.",
+    "source_type": "state_resource",
+    "refresh": "This is a source index; individual publisher links and metadata must be checked before ingestion."
+  },
+  {
+    "name": "Iowa Department of Transportation — Open Data and Maps",
+    "url": "https://iowadot.gov/maps",
+    "purpose": "Official transportation maps, roadway data, traffic information, road closures, and GIS applications.",
+    "source_type": "state_primary",
+    "refresh": "Individual map layers and datasets have separate update schedules; confirm the data date and access terms."
+  },
+  {
+    "name": "Iowa Department of Natural Resources — GIS Analysis and Support",
+    "url": "https://www.iowadnr.gov/programs-services/gis-analysis-support",
+    "purpose": "Official natural-resource GIS data, floodplain modeling, land cover, wetlands, hydrology, DNR infrastructure, and geospatial web services.",
+    "source_type": "state_primary",
+    "refresh": "Iowa DNR distributes public data through Iowa GeoData, DNR GIS web services, and map applications; inspect service-level metadata."
+  },
+  {
+    "name": "Iowa Health and Human Services — Public Health Tracking Portal",
+    "url": "https://hhs.iowa.gov/about/data-reports/about-tracking-portal/first-time-users",
+    "purpose": "Public portal for Iowa health effects, environmental hazards, exposures, and other population-level health/environment data.",
+    "source_type": "state_primary",
+    "refresh": "Portal topics have different years, geographies, suppression rules, and methodologies; aggregated data are not facility inventories."
+  },
+  {
+    "name": "Iowa Homeland Security and Emergency Management — County Emergency Management",
+    "url": "https://homelandsecurity.iowa.gov/resources/county-emergency-management",
+    "purpose": "Official county emergency-management coordinator directory, county contact list, and six homeland-security planning districts.",
+    "source_type": "state_primary",
+    "refresh": "The county coordinator contact list is dated 2026-10-29; verify county contacts before operational use."
+  },
+  {
+    "name": "211 Iowa — Statewide Community Resource Directory",
+    "url": "https://211iowa.org/",
+    "purpose": "Free information and referral system for food, shelter, utilities, health and human services, community programs, disaster services, and government programs.",
+    "source_type": "state_resource",
+    "refresh": "The service describes statewide access and 24/7 support. An older 2024 information sheet described availability in 95 counties; verify county-level coverage and referral availability with 211 rather than assuming every service covers all 99 counties."
+  },
+  {
+    "name": "Iowa 511 — Traveler Information and County Road Closures",
+    "url": "https://511ia.org/",
+    "purpose": "Official traveler information for interstates, U.S. routes, state highways, and a county-road-closure layer.",
+    "source_type": "state_primary_partial",
+    "refresh": "The Iowa disaster resources page reported 79 counties submitting county-road closures; county-layer coverage is partial, not all 99 counties."
+  },
+  {
+    "name": "Iowa State Data Center — Population and Community Statistics",
+    "url": "https://www.iowadatacenter.org/",
+    "purpose": "State Data Center network for Iowa population, housing, business, and government statistics from Census and state/federal sources.",
+    "source_type": "state_primary",
+    "refresh": "Census/ACS and agency datasets have different reference periods and release dates."
+  },
+  {
+    "name": "Iowa Geographic Information Council — Iowa County GIS Data Repository",
+    "url": "https://www.iowagic.org/data/",
+    "purpose": "Directory entry for the IowaGISData.org county GIS repository developed by Iowa Counties Information Technology Association for county and agency GIS sharing.",
+    "source_type": "state_resource_restricted",
+    "refresh": "The repository is designed for county/agency data sharing and may require authorization; this package does not claim access to restricted county datasets."
+  }
+]
