@@ -6,7 +6,6 @@ import os
 import sys
 from pathlib import Path
 from typing import Any
-
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
