@@ -94,7 +94,9 @@ def upgrade() -> None:
     )
     op.create_index("ix_provider_submissions_tenant_id", "provider_submissions", ["tenant_id"])
     op.create_index("ix_provider_submissions_state_code", "provider_submissions", ["state_code"])
-    op.create_index("ix_provider_submissions_county_geoid", "provider_submissions", ["county_geoid"])
+    op.create_index(
+        "ix_provider_submissions_county_geoid", "provider_submissions", ["county_geoid"]
+    )
     op.create_index("ix_provider_submissions_status", "provider_submissions", ["status"])
 
     op.create_table(
@@ -129,7 +131,9 @@ def upgrade() -> None:
         sa.Column("limitations", sa.Text(), nullable=False),
         sa.Column("survey_period_start", sa.String(length=10), nullable=False),
         sa.Column("survey_period_end", sa.String(length=10), nullable=False),
-        sa.Column("status", sa.String(length=40), nullable=False, server_default="survey_submitted"),
+        sa.Column(
+            "status", sa.String(length=40), nullable=False, server_default="survey_submitted"
+        ),
         sa.Column("created_at", sa.DateTime(timezone=True), nullable=False),
         sa.Column("approved_at", sa.DateTime(timezone=True), nullable=True),
         sa.ForeignKeyConstraint(["tenant_id"], ["tenants.id"], ondelete="CASCADE"),
@@ -155,8 +159,12 @@ def upgrade() -> None:
         sa.PrimaryKeyConstraint("id"),
         sa.UniqueConstraint("survey_id", "reviewer_id", name="uq_coverage_reviewer"),
     )
-    op.create_index("ix_coverage_survey_reviews_tenant_id", "coverage_survey_reviews", ["tenant_id"])
-    op.create_index("ix_coverage_survey_reviews_survey_id", "coverage_survey_reviews", ["survey_id"])
+    op.create_index(
+        "ix_coverage_survey_reviews_tenant_id", "coverage_survey_reviews", ["tenant_id"]
+    )
+    op.create_index(
+        "ix_coverage_survey_reviews_survey_id", "coverage_survey_reviews", ["survey_id"]
+    )
 
     op.create_table(
         "audit_events",
