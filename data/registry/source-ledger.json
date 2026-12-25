@@ -714,6 +714,14 @@
       "action": "registered_live_federal_and_state_funding_opportunity_snapshots",
       "commit": "a62cd06b1f7ed9b921122746fbc940546b695eeb",
       "summary": "Added four dated funding opportunity snapshots: FEMA FY2026 Flood Mitigation Assistance (open through 2027-02-26, state pass-through for local governments, match required); USDA Community Facilities Direct Loan & Grant (year-round intake, rural essential facilities, public bodies/nonprofits/Tribes, grants limited and not for private commercial undertakings); EPA WIFIA (rolling LOI for loans, not grants); and North Carolina Renew NC Commercial District Revitalization Round 2 (2026-12-22 through 2027-04-20, eligibility governed by NOFO). Every entry has instrument type and limitations to prevent grant/loan confusion."
+    },
+    {
+      "event_id": "audit.2026-12-25.016",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "registered_dated_funding_opportunities_and_handoff_notes",
+      "commit": "f4bc0edc276a369582110cf348d021827736c835",
+      "summary": "Added current FEMA FMA, USDA Community Facilities, EPA WIFIA, and North Carolina Renew NC Round 2 opportunity snapshots to the source ledger and restart notes. The source registry differentiates grant, loan/credit, and combined loan/grant instruments; deadlines and eligibility must be rechecked before an application."
     }
   ],
   "entity_discoveries": [
