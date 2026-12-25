@@ -1224,3 +1224,39 @@ def list_love_grace_mercy_registry(
         "offset": offset,
         "items": items,
     }
+
+
+@router.post("/api/admin/tenants/{tenant_id}/credentials/{credential_id}/revoke")
+def revoke_tenant_credential(
+    tenant_id: str,
+    credential_id: str,
+    x_admin_token: str | None = Header(default=None),
+    db: Session = Depends(get_db),
+) -> dict[str, object]:
+    _require_admin(x_admin_token)
+    credential = db.query(TenantCredential).filter(
+        TenantCredential.id == credential_id,
+        TenantCredential.tenant_id == tenant_id,
+    ).first()
+    if credential is None:
+        raise HTTPException(status_code=404, detail="tenant credential not found")
+    if credential.revoked_at is None:
+        credential.revoked_at = _now()
+        _audit(
+            db,
+            tenant_id,
+            "admin",
+            "tenant_credential_revoked",
+            "tenant_credential",
+            credential.id,
+            {"reviewer_id": credential.reviewer_id, "role": credential.role},
+        )
+        db.commit()
+    return {
+        "credential_id": credential.id,
+        "tenant_id": tenant_id,
+        "reviewer_id": credential.reviewer_id,
+        "role": credential.role,
+        "revoked": True,
+        "revoked_at": credential.revoked_at.isoformat(),
+    }
