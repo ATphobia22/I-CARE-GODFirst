@@ -110,17 +110,6 @@
         packageData = null;
       }
     }
-    if (packageData) {
-      counties = packageData.counties.map((county) => ({
-        geoid: String(county.geoid),
-        county_fips: String(county.county_fips),
-        name: String(county.name)
-      }));
-      countyStatus.textContent = `${state.name}: ${counties.length} counties · ${packageData.state.vintage} snapshot as of ${packageData.as_of}`;
-      renderCounties();
-      await loadSources(packageData.sources);
-      return;
-    }
     try {
       const live = await getJson(`/api/usa/counties?state_fips=${encodeURIComponent(state.state_fips)}`);
       counties = live.items.map((county) => ({
@@ -128,12 +117,26 @@
         county_fips: String(county.county_fips),
         name: String(county.name)
       }));
-      countyStatus.textContent = `${state.name}: ${counties.length} live Census county records · retrieved ${live.as_of}. No state snapshot package is published yet.`;
+      const snapshotNote = packageData
+        ? ` · reference snapshot ${packageData.state.vintage} as of ${packageData.as_of}`
+        : " · no checked-in state snapshot package is published";
+      countyStatus.textContent = `${state.name}: ${counties.length} live Census TIGERweb county records · retrieved ${live.as_of}${snapshotNote}`;
       renderCounties();
-      await loadSources();
+      await loadSources(packageData?.sources || []);
     } catch (liveError) {
-      countyStatus.textContent = `County data unavailable: ${liveError.message}`;
-      setEmpty(countyList, "The official Census service could not be reached. Try again later.");
+      if (packageData) {
+        counties = packageData.counties.map((county) => ({
+          geoid: String(county.geoid),
+          county_fips: String(county.county_fips),
+          name: String(county.name)
+        }));
+        countyStatus.textContent = `${state.name}: Census service unavailable; showing ${counties.length} county records from ${packageData.state.vintage} snapshot as of ${packageData.as_of}.`;
+        renderCounties();
+        await loadSources(packageData.sources);
+      } else {
+        countyStatus.textContent = `County data unavailable: ${liveError.message}`;
+        setEmpty(countyList, "The official Census service could not be reached. Try again later.");
+      }
     }
   }
 
