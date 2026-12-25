@@ -365,6 +365,76 @@
       "last_checked_utc": "2026-12-25",
       "verification_status": "official_or_national_directory_confirmed",
       "related_source_ids": []
+    },
+    {
+      "source_id": "state.CA.grants-portal",
+      "title": "California Grants Portal",
+      "publisher": "California State Library / State of California",
+      "jurisdiction": "CA",
+      "source_class": "statewide_grant_and_loan_opportunity_portal",
+      "canonical_url": "https://www.grants.ca.gov/",
+      "access_method": "Public searchable portal",
+      "coverage": "Competitive and first-come grant and loan opportunities offered by California state agencies; filters by applicant type, category, and deadline timeframe.",
+      "limitations": "California State Library describes this as a central portal; opportunity detail pages control application, eligibility, and deadline. Loans and grants are both listed and must be classified separately.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.PA.discover-grants",
+      "title": "Discover State Grants",
+      "publisher": "Commonwealth of Pennsylvania",
+      "jurisdiction": "PA",
+      "source_class": "statewide_grant_opportunity_portal",
+      "canonical_url": "https://www.pa.gov/grants",
+      "access_method": "Public searchable portal; Keystone Login required to apply",
+      "coverage": "Pennsylvania state grants searchable by applicant type, funding agency, funding type, and category.",
+      "limitations": "Each grant has its own rules, deadlines, reporting, and agency contact; applicant must verify each notice.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.NV.governors-office-federal-assistance",
+      "title": "Nevada State Grant Opportunities",
+      "publisher": "Nevada Governor's Office of Federal Assistance",
+      "jurisdiction": "NV",
+      "source_class": "state_agency_grant_directory",
+      "canonical_url": "https://www.ofa.nv.gov/resource-library/state-grant-opportunities/",
+      "access_method": "Public index linking to state agency grant websites",
+      "coverage": "State agency grant websites, including legislatively mandated grants and federal subaward opportunities.",
+      "limitations": "The Office states it does not award grants; applicants apply directly to the listed funding organization. It is a directory, not a single application portal.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.WV.grants",
+      "title": "West Virginia Funding Opportunities",
+      "publisher": "State of West Virginia",
+      "jurisdiction": "WV",
+      "source_class": "statewide_grant_opportunity_portal",
+      "canonical_url": "https://grants.wv.gov/grants/Pages/default.aspx",
+      "access_method": "Public searchable state grant opportunity directory",
+      "coverage": "Funding opportunities searchable by keyword, agency/division, and status; includes participating state departments and funding sources.",
+      "limitations": "The page says anticipated NOFO date list is not comprehensive and is periodically updated; verify each opportunity directly.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.MA.community-grant-finder",
+      "title": "Massachusetts Community Grant Finder",
+      "publisher": "Commonwealth of Massachusetts",
+      "jurisdiction": "MA",
+      "source_class": "municipal_grant_opportunity_directory",
+      "canonical_url": "https://www.mass.gov/lists/community-grant-finder",
+      "access_method": "Public state-hosted grant finder and program links",
+      "coverage": "Central location for state grant opportunities for cities and towns, regardless of administering agency.",
+      "limitations": "The stated audience is municipalities; it should not be treated as a universal portal for all nonprofit, business, or individual applicants.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
     }
   ],
   "research_queue": [
@@ -476,6 +546,14 @@
       "action": "added_national_community_resource_discovery_directories",
       "commit": "9417d212490dc446424c8558a1c8b192aacf5b8e",
       "summary": "Registered United Way 211 locator, Feeding America member food-bank finder, ACF/OCS state and regional Community Action association directory, National Community Action Partnership Find-a-CAP, NPS SHPO directory, and NCSHPO directory. Each record includes coverage limitations and is a discovery source, not proof of individual provider verification."
+    },
+    {
+      "event_id": "audit.2026-12-25.010",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "created_50_state_coverage_and_grant_source_tracking_matrix",
+      "commit": "00b3b5d3d4fb113bb786a5587021b7175cfd8c5d",
+      "summary": "Added 50-state coverage records with independent statuses for state package, Lighthouse Test research, Love·Grace·Mercy provider research, and state grant source research. Added official grant sources for California, Massachusetts (municipal applicant scope), Nevada (agency directory, not grant-awarding portal), Pennsylvania, and West Virginia (anticipated NOFO list explicitly non-comprehensive). The 50-state matrix records 13 states with at least one registered state funding source; remaining 37 stay queued, not treated as having no funding."
     }
   ],
   "entity_discoveries": [
@@ -598,6 +676,586 @@
       "provider_ref": "turn622322business0",
       "location_status": "discovered_secondary_listing",
       "assessment_source_id": "icare.family-snapshot.business-assessments"
+    }
+  ],
+  "state_coverage": [
+    {
+      "state_code": "AL",
+      "state_name": "Alabama",
+      "state_fips": "01",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "AK",
+      "state_name": "Alaska",
+      "state_fips": "02",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "AZ",
+      "state_name": "Arizona",
+      "state_fips": "04",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "AR",
+      "state_name": "Arkansas",
+      "state_fips": "05",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "CA",
+      "state_name": "California",
+      "state_fips": "06",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "state_portal_or_program_source_confirmed",
+      "grant_source_ids": [
+        "state.CA.grants-portal"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "CO",
+      "state_name": "Colorado",
+      "state_fips": "08",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "CT",
+      "state_name": "Connecticut",
+      "state_fips": "09",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "DE",
+      "state_name": "Delaware",
+      "state_fips": "10",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "FL",
+      "state_name": "Florida",
+      "state_fips": "12",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "GA",
+      "state_name": "Georgia",
+      "state_fips": "13",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "HI",
+      "state_name": "Hawaii",
+      "state_fips": "15",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "ID",
+      "state_name": "Idaho",
+      "state_fips": "16",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "IL",
+      "state_name": "Illinois",
+      "state_fips": "17",
+      "state_package_status": "published",
+      "lighthouse_test_research_status": "historical_scorecards_only_current_research_not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "state_portal_or_program_source_confirmed",
+      "grant_source_ids": [
+        "state.IL.gata.grants"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "IN",
+      "state_name": "Indiana",
+      "state_fips": "18",
+      "state_package_status": "published",
+      "lighthouse_test_research_status": "historical_scorecards_only_current_research_not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "agency_source_confirmed",
+      "grant_source_ids": [
+        "state.IN.isda.grants"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "IA",
+      "state_name": "Iowa",
+      "state_fips": "19",
+      "state_package_status": "published",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "state_portal_or_program_source_confirmed",
+      "grant_source_ids": [
+        "state.IA.iowagrants"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "KS",
+      "state_name": "Kansas",
+      "state_fips": "20",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "KY",
+      "state_name": "Kentucky",
+      "state_fips": "21",
+      "state_package_status": "published",
+      "lighthouse_test_research_status": "historical_scorecards_only_current_research_not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "state_portal_or_program_source_confirmed",
+      "grant_source_ids": [
+        "state.KY.dlg.grants"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "LA",
+      "state_name": "Louisiana",
+      "state_fips": "22",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "ME",
+      "state_name": "Maine",
+      "state_fips": "23",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "MD",
+      "state_name": "Maryland",
+      "state_fips": "24",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "MA",
+      "state_name": "Massachusetts",
+      "state_fips": "25",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "state_portal_or_program_source_confirmed",
+      "grant_source_ids": [
+        "state.MA.community-grant-finder"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "MI",
+      "state_name": "Michigan",
+      "state_fips": "26",
+      "state_package_status": "published",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "agency_source_confirmed",
+      "grant_source_ids": [
+        "state.MI.shpo.mlap"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "MN",
+      "state_name": "Minnesota",
+      "state_fips": "27",
+      "state_package_status": "published",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "state_portal_or_program_source_confirmed",
+      "grant_source_ids": [
+        "state.MN.grants.find",
+        "state.MN.shpo.clg",
+        "state.MN.mnhs.legacy"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "MS",
+      "state_name": "Mississippi",
+      "state_fips": "28",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "MO",
+      "state_name": "Missouri",
+      "state_fips": "29",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "MT",
+      "state_name": "Montana",
+      "state_fips": "30",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "NE",
+      "state_name": "Nebraska",
+      "state_fips": "31",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "NV",
+      "state_name": "Nevada",
+      "state_fips": "32",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "agency_source_confirmed",
+      "grant_source_ids": [
+        "state.NV.governors-office-federal-assistance"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "NH",
+      "state_name": "New Hampshire",
+      "state_fips": "33",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "NJ",
+      "state_name": "New Jersey",
+      "state_fips": "34",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "NM",
+      "state_name": "New Mexico",
+      "state_fips": "35",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "NY",
+      "state_name": "New York",
+      "state_fips": "36",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "NC",
+      "state_name": "North Carolina",
+      "state_fips": "37",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "ND",
+      "state_name": "North Dakota",
+      "state_fips": "38",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "OH",
+      "state_name": "Ohio",
+      "state_fips": "39",
+      "state_package_status": "published",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "state_portal_or_program_source_confirmed",
+      "grant_source_ids": [
+        "state.OH.grants.partnership"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "OK",
+      "state_name": "Oklahoma",
+      "state_fips": "40",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "OR",
+      "state_name": "Oregon",
+      "state_fips": "41",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "PA",
+      "state_name": "Pennsylvania",
+      "state_fips": "42",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "state_portal_or_program_source_confirmed",
+      "grant_source_ids": [
+        "state.PA.discover-grants"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "RI",
+      "state_name": "Rhode Island",
+      "state_fips": "44",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "SC",
+      "state_name": "South Carolina",
+      "state_fips": "45",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "SD",
+      "state_name": "South Dakota",
+      "state_fips": "46",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "TN",
+      "state_name": "Tennessee",
+      "state_fips": "47",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "TX",
+      "state_name": "Texas",
+      "state_fips": "48",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "UT",
+      "state_name": "Utah",
+      "state_fips": "49",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "VT",
+      "state_name": "Vermont",
+      "state_fips": "50",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "VA",
+      "state_name": "Virginia",
+      "state_fips": "51",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "WA",
+      "state_name": "Washington",
+      "state_fips": "53",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    },
+    {
+      "state_code": "WV",
+      "state_name": "West Virginia",
+      "state_fips": "54",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "state_portal_or_program_source_confirmed",
+      "grant_source_ids": [
+        "state.WV.grants"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "WI",
+      "state_name": "Wisconsin",
+      "state_fips": "55",
+      "state_package_status": "published",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "agency_source_confirmed",
+      "grant_source_ids": [
+        "state.WI.wisconsin-historical-society.funding"
+      ],
+      "next_action": "Expand agency-specific funding sources and validate current notices; do not duplicate registered source IDs."
+    },
+    {
+      "state_code": "WY",
+      "state_name": "Wyoming",
+      "state_fips": "56",
+      "state_package_status": "not_started",
+      "lighthouse_test_research_status": "not_started",
+      "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
+      "state_grant_research_status": "not_started",
+      "grant_source_ids": [],
+      "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     }
   ]
 }
