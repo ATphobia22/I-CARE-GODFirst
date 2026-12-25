@@ -66,6 +66,7 @@ class ProviderSubmissionCreate(BaseModel):
     source_urls: list[AnyHttpUrl] = Field(min_length=1, max_length=20)
     public_facility: bool = False
     opt_in_public_listing: bool = False
+    opt_in_evidence_url: AnyHttpUrl | None = None
     contact_email: str | None = Field(
         default=None,
         max_length=254,
@@ -78,6 +79,8 @@ class ProviderSubmissionCreate(BaseModel):
             raise ValueError("latitude and longitude must be supplied together")
         if self.public_facility and not self.opt_in_public_listing:
             raise ValueError("public facilities require explicit opt-in to public listing")
+        if self.public_facility and self.opt_in_evidence_url is None:
+            raise ValueError("public facilities require a consent evidence URL")
         if self.entity_type == "public_facility" and not self.public_facility:
             raise ValueError("entity_type public_facility requires public_facility=true")
         if self.state_code and self.county_geoid:
@@ -347,6 +350,9 @@ def submit_provider(
         source_urls_json=json.dumps([str(url) for url in payload.source_urls]),
         public_facility=payload.public_facility,
         opt_in_public_listing=payload.opt_in_public_listing,
+        opt_in_evidence_url=(
+            str(payload.opt_in_evidence_url) if payload.opt_in_evidence_url else None
+        ),
         contact_email=payload.contact_email,
         status="pending_review",
     )
@@ -393,7 +399,13 @@ def list_provider_submissions(
             ProviderReview.tenant_id == context.tenant_id,
         ).count()
         item = _provider_payload(row, count)
-        items.append({**item, "contact_email": row.contact_email})
+        items.append(
+            {
+                **item,
+                "contact_email": row.contact_email,
+                "opt_in_evidence_url": row.opt_in_evidence_url,
+            }
+        )
     return {"items": items, "total": total, "limit": limit, "offset": offset}
 
 
