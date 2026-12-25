@@ -1108,6 +1108,199 @@
       "related_source_ids": [
         "state.DE.site-readiness-fund"
       ]
+    },
+    {
+      "source_id": "state.ID.commerce.grants",
+      "title": "Idaho Commerce Grants and Community Grants",
+      "publisher": "Idaho Department of Commerce",
+      "jurisdiction": "ID",
+      "source_class": "state_agency_grant_directory",
+      "canonical_url": "https://commerce.idaho.gov/incentives/grants/",
+      "access_method": "Official program directory and Idaho Grant Pin Map",
+      "coverage": "Idaho Broadband, CDBG, Idaho Gem, Rural Community Investment Fund, and other state-administered grant programs for businesses and communities.",
+      "limitations": "Agency-specific portfolio; program eligibility, match, and application timing differ. The award pin map shows prior awards, not open funding availability.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.ID.deq.fy2028-grant-loan",
+        "state.ID.idpr.grants"
+      ]
+    },
+    {
+      "source_id": "state.ID.wdc.grants",
+      "title": "Idaho Workforce Development Council Grant Opportunities",
+      "publisher": "Idaho Workforce Development Council",
+      "jurisdiction": "ID",
+      "source_class": "state_workforce_grant_directory",
+      "canonical_url": "https://wdc.idaho.gov/grants/",
+      "access_method": "Official grant notices and application resources",
+      "coverage": "Industry Sector, Innovation, and Employer Grants for workforce training and employer-identified skills gaps.",
+      "limitations": "Review committee meets quarterly; published December 4, 2026 submission cut-off for January review had passed by December 25, 2026. Confirm next review cycle.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_cycle_cutoff_passed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.ID.idpr.grants",
+      "title": "Idaho Department of Parks and Recreation Grant Applications",
+      "publisher": "Idaho Department of Parks and Recreation",
+      "jurisdiction": "ID",
+      "source_class": "state_recreation_grant_application_portal",
+      "canonical_url": "https://parksandrecreation.idaho.gov/grants-and-funding/apply-for-funding/",
+      "access_method": "Official grant portal and application guidance",
+      "coverage": "Idaho parks and recreation grant programs with online applications and technical assistance.",
+      "limitations": "The next application deadline published on the page is January 29, 2027; specific grant program eligibility and required match depend on the selected program.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.ID.commerce.grants"
+      ]
+    },
+    {
+      "source_id": "state.ID.deq.fy2028-grant-loan",
+      "title": "Idaho DEQ FY2028 Grant and Loan Funding Opportunities",
+      "publisher": "Idaho Department of Environmental Quality",
+      "jurisdiction": "ID",
+      "source_class": "state_administered_water_infrastructure_grant_and_loan_program",
+      "canonical_url": "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/17180",
+      "access_method": "Official FY2028 grant/loan funding guidance and letter-of-interest process",
+      "coverage": "Planning grants and low-cost loan/grant programs for Idaho drinking-water and wastewater systems, including eligible small and disadvantaged communities.",
+      "limitations": "Letters of interest due January 8, 2027. Highest-ranked projects are invited to apply July 1 subject to available funds. Planning grants cover up to 50% of eligible costs; drinking-water and wastewater eligibility categories differ. Not a direct open grant application for every entity.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.ID.commerce.grants"
+      ]
+    },
+    {
+      "source_id": "state.KS.governor-grants",
+      "title": "Kansas Governor's Grants Program",
+      "publisher": "Office of the Governor of Kansas",
+      "jurisdiction": "KS",
+      "source_class": "state_agency_grant_program_directory",
+      "canonical_url": "https://www.grants.ks.gov/",
+      "access_method": "Official state grant program directory and application resources",
+      "coverage": "Federal and state grant programs administered by the Governor's Grants Program and links to other Kansas agency funding resources.",
+      "limitations": "The Governor's Grants Program administers only a limited subset of Kansas grants; the state recommends checking individual agency websites for other programs.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.KS.kdhe.rhtp",
+        "state.KS.treasurer.community-talent"
+      ]
+    },
+    {
+      "source_id": "state.KS.kdhe.rhtp",
+      "title": "Kansas Rural Health Transformation Program — Open Funding Opportunities",
+      "publisher": "Kansas Department of Health and Environment",
+      "jurisdiction": "KS",
+      "source_class": "state_health_grant_opportunity_directory",
+      "canonical_url": "https://www.kdhe.ks.gov/2361/Rural-Health-Transformation-Program",
+      "access_method": "Official open opportunity listing and program-specific RFAs",
+      "coverage": "Rural health prevention, access to primary care, workforce, technology, food-as-medicine, and integration projects across Kansas.",
+      "limitations": "Each RFA has its own rural-provider eligibility, application deadline, award amount, and budget approval requirements. Confirm the detailed notice.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.KS.governor-grants"
+      ]
+    },
+    {
+      "source_id": "state.KS.treasurer.community-talent",
+      "title": "Kansas Community Talent Recruitment Grant Program",
+      "publisher": "Kansas State Treasurer",
+      "jurisdiction": "KS",
+      "source_class": "state_community_development_grant",
+      "canonical_url": "https://kansasstatetreasurer.ks.gov/move.html",
+      "access_method": "Official program page and application information",
+      "coverage": "Community talent recruitment projects by Kansas cities, counties, Native American tribes, and eligible nonprofit organizations to attract new households and support local workforce/economic development.",
+      "limitations": "Awards up to $250,000; requires at least 20% local investment. Current application cycle and deadline must be confirmed with the Treasurer's Office.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed_application_window_unconfirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.MD.ggo.grants",
+      "title": "Maryland Governor's Grants Office",
+      "publisher": "Governor's Office of Federal Relations, State of Maryland",
+      "jurisdiction": "MD",
+      "source_class": "state_grant_discovery_and_federal_funding_support",
+      "canonical_url": "https://grants.maryland.gov/",
+      "access_method": "Official state agency grant resource library, grant contact directory, and federal funding resources",
+      "coverage": "State agency grant opportunities, agency grant contacts, federal funding resources, and nonprofit grant-seeker technical assistance.",
+      "limitations": "The office tracks federal funding for state agencies and provides a resource library; program administrators control individual eligibility and deadlines.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MD.infoportal",
+        "state.MD.community-compass"
+      ]
+    },
+    {
+      "source_id": "state.MD.infoportal",
+      "title": "Maryland InfoPortal — Digital Catalog of State Assistance Programs",
+      "publisher": "Maryland Department of Planning, State Clearinghouse",
+      "jurisdiction": "MD",
+      "source_class": "statewide_assistance_program_catalog",
+      "canonical_url": "https://planning.maryland.gov/Pages/OurWork/RRP/CLHS/Maryland-InfoPortal.aspx",
+      "access_method": "Public searchable state assistance catalog",
+      "coverage": "700-plus state programs offering financial, non-financial, technical assistance, and direct development support to local government, civic and private organizations, and individuals.",
+      "limitations": "Catalog links to administering agencies; it is not itself a grant application system and program status must be checked with each agency.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MD.ggo.grants"
+      ]
+    },
+    {
+      "source_id": "state.MD.community-compass",
+      "title": "Maryland Community Compass — Find Funding",
+      "publisher": "Maryland Department of Commerce / State of Maryland",
+      "jurisdiction": "MD",
+      "source_class": "statewide_multi_source_funding_and_support_directory",
+      "canonical_url": "https://compass.maryland.gov/incentives/",
+      "access_method": "Public searchable funding and support database with CSV download",
+      "coverage": "3,500-plus state, local, and selected private funding/support programs from 100-plus sources; filters by business category, assistance type, grantee type, county, incentive area, and status.",
+      "limitations": "Aggregated directory; confirm each program with its funding agency. It includes grants, loans, tax credits, rebates, and non-cash support, which must be classified separately.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MD.ggo.grants",
+        "state.MD.infoportal"
+      ]
+    },
+    {
+      "source_id": "state.MD.labor.road-to-careers",
+      "title": "Maryland Road to Careers FY2027 Grant Program",
+      "publisher": "Maryland Department of Labor / Maryland Department of Transportation",
+      "jurisdiction": "MD",
+      "source_class": "state_workforce_development_grant_program",
+      "canonical_url": "https://labor.md.gov/employment/roadtocareers.shtml",
+      "access_method": "Official competitive solicitation and Notice of Intent to Apply process",
+      "coverage": "Registered apprenticeship, pre-apprenticeship, and integrated education/training programs for transportation construction careers; includes holistic supports such as transportation, childcare, mental-health access, and employment tools.",
+      "limitations": "$8 million currently released; awards capped at $500,000 for 36 months. Notice of Intent to Apply due January 27, 2027 by 11:59 p.m. to receive application materials; full application deadline not stated on page.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MD.ggo.grants",
+        "state.MD.community-compass"
+      ]
+    },
+    {
+      "source_id": "state.MD.dgs.capital-grants",
+      "title": "Maryland Capital Grants and Loans Program",
+      "publisher": "Maryland Department of General Services",
+      "jurisdiction": "MD",
+      "source_class": "state_capital_grant_and_loan_program",
+      "canonical_url": "https://dgs.maryland.gov/capital-grants",
+      "access_method": "Official program information and Submittable grant management system",
+      "coverage": "State capital funding for community infrastructure and public-service projects sponsored by nonprofit organizations and local governments, often authorized through legislative bond initiatives.",
+      "limitations": "Program authorization and award availability depend on legislation and project-specific requirements; this is not an open general-purpose grant round.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.MD.ggo.grants"
+      ]
     }
   ],
   "research_queue": [
@@ -1420,6 +1613,14 @@
       "action": "updated_restart_checkpoint_for_30_state_grant_source_coverage",
       "commit": "97ce55a87e93eff7fd69dc4ce6181478316d20d0",
       "summary": "Updated the durable checkpoint to 72 canonical source records, 30 states with state-specific funding sources, and 15 dated opportunity snapshots. Maine, Rhode Island, Connecticut, and Delaware are now registered; 20 states remain in the state-specific research queue."
+    },
+    {
+      "event_id": "audit.2026-12-25.033",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_ID_KS_MD_grant_sources_and_four_opportunities",
+      "commit": "6f28a316049ed87973b1137cca2f8271e9bf67e9",
+      "summary": "Registered Idaho Commerce, Workforce Development Council, Parks and Recreation, and DEQ grant/loan sources; Kansas Governor's Grants Program, KDHE Rural Health Transformation, and State Treasurer Community Talent Recruitment; Maryland Governor's Grants Office, InfoPortal, Community Compass, Road to Careers, and Capital Grants & Loans. Added current Idaho DEQ FY2028 LOI, Kansas RHTP Emerging Technology and Pathways to Integration grants, and Maryland Road to Careers FY2027 NOI deadline."
     }
   ],
   "entity_discoveries": [
@@ -1775,8 +1976,13 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.ID.commerce.grants",
+        "state.ID.wdc.grants",
+        "state.ID.idpr.grants",
+        "state.ID.deq.fy2028-grant-loan"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -1825,8 +2031,12 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.KS.governor-grants",
+        "state.KS.kdhe.rhtp",
+        "state.KS.treasurer.community-talent"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -1876,8 +2086,14 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.MD.ggo.grants",
+        "state.MD.infoportal",
+        "state.MD.community-compass",
+        "state.MD.labor.road-to-careers",
+        "state.MD.dgs.capital-grants"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -2579,6 +2795,86 @@
       ],
       "project_fit": "Construction, renovation, or infrastructure improvements to commercial and industrial sites that attract job-creating businesses.",
       "limitations": "The program may provide grants, loans, or other economic assistance; instrument and award depend on project approval. Applicants must demonstrate public utility advantage and meet minimum requirements.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.ID.DEQ.FY2028-water-grant-loan-LOI",
+      "source_id": "state.ID.deq.fy2028-grant-loan",
+      "title": "Idaho DEQ FY2028 Drinking Water and Wastewater Grant/Loan Letter of Interest",
+      "funding_agency": "Idaho Department of Environmental Quality",
+      "official_opportunity_url": "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/17180",
+      "instrument_type": "grant_and_low_cost_loan",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_letter_of_interest",
+      "closing_date": "2027-01-08",
+      "eligible_applicant_types": [
+        "community water systems",
+        "nonprofit noncommunity water systems",
+        "government entities",
+        "nonprofit corporations with wastewater authority"
+      ],
+      "project_fit": "Planning documents and facility upgrades for drinking-water and wastewater systems; planning grants may cover up to 50% of eligible costs.",
+      "limitations": "LOI is a prioritization step, not a full grant application. DEQ invites highest-ranked projects to apply July 1 subject to available funding. Water and wastewater eligibility differs by category.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.KS.RHTP.year2-emerging-technology",
+      "source_id": "state.KS.kdhe.rhtp",
+      "title": "Kansas Rural Health Transformation Program — Year 2 Emerging Technology Funding",
+      "funding_agency": "Kansas Department of Health and Environment",
+      "official_opportunity_url": "https://www.kdhe.ks.gov/2361/Rural-Health-Transformation-Program",
+      "instrument_type": "state_health_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2027-01-26",
+      "total_funding_available_usd": 10000000,
+      "eligible_applicant_types": "Eligible rural Kansas providers; see the RFA.",
+      "project_fit": "Implementation and sustainment of an AI-driven revenue-cycle automation solution for rural providers.",
+      "limitations": "The RFA and any CMS-approved Year 2 budget control applicant, technology, implementation, and reporting requirements.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.KS.RHTP.year2-pathways-integration",
+      "source_id": "state.KS.kdhe.rhtp",
+      "title": "Kansas Rural Health Transformation Program — Year 2 Pathways to Integration",
+      "funding_agency": "Kansas Department of Health and Environment",
+      "official_opportunity_url": "https://www.kdhe.ks.gov/2361/Rural-Health-Transformation-Program",
+      "instrument_type": "state_health_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "closing_date": "2027-02-03",
+      "total_funding_available_usd": 300000,
+      "eligible_applicant_types": "Eligible rural Kansas providers and partners; see the RFA.",
+      "project_fit": "Pathways to Integration projects under Kansas's Rural Health Transformation Program.",
+      "limitations": "Confirm the full RFA, applicant type, eligible activities, and award terms before proceeding.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.MD.road-to-careers.FY2027",
+      "source_id": "state.MD.labor.road-to-careers",
+      "title": "Maryland Road to Careers FY2027",
+      "funding_agency": "Maryland Department of Labor / Maryland Department of Transportation",
+      "official_opportunity_url": "https://labor.md.gov/employment/roadtocareers.shtml",
+      "instrument_type": "state_workforce_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_notice_of_intent",
+      "total_program_funding_usd": 24000000,
+      "current_funding_released_usd": 8000000,
+      "award_max_usd": 500000,
+      "notice_of_intent_deadline": "2027-01-27",
+      "notice_of_intent_deadline_time_local": "23:59",
+      "time_zone": "America/New_York",
+      "eligible_applicant_types": [
+        "Local Workforce Development Areas",
+        "community-based organizations",
+        "workforce training providers",
+        "registered apprenticeship sponsors",
+        "adult education providers",
+        "community colleges",
+        "organizations serving immigrants and refugees"
+      ],
+      "project_fit": "Transportation construction workforce pathways using registered apprenticeship, pre-apprenticeship, and integrated education/training, with supportive services.",
+      "limitations": "Notice of Intent is required to receive application materials; full application deadline is not stated on the page. Confirm full RFA and period of performance.",
       "last_checked_utc": "2026-12-25"
     }
   ],
