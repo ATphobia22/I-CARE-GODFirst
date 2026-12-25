@@ -83,6 +83,8 @@ Grants.gov and state grant portals are discovery/administration sources. USDA Co
 
 ## Data and source registry
 
+- `GET /api/lighthouse/assessments` exposes the historical scorecards as typed records, with state, five explicit dimensions, separate Lighthouse score, net score/verdict, assessment scope, and historical/incomplete status.
+- Migration `0002` adds business state and assessment provenance; `scripts/seed.py` now preserves the state code from each seed `location` and records the November 2026 source vintage.
 - Existing historical business scorecards remain in `data/seed/businesses.json`.
 - Existing Love · Grace · Mercy service beacons remain in `data/seed/beacons.json`.
 - Canonical source IDs and source deduplication rules are in `data/registry/source-ledger.json`.
