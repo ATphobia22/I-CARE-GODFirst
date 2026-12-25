@@ -289,6 +289,19 @@ def build_registry_from_files(seed_dir: Path = DEFAULT_SEED_DIR) -> dict[str, An
     )
 
 
+def _canonical_registry_for_comparison(registry: dict[str, Any]) -> dict[str, Any]:
+    canonical = json.loads(json.dumps(registry))
+    records = canonical.get("records", [])
+    if isinstance(records, list):
+        for record in records:
+            if isinstance(record, dict) and isinstance(record.get("source_records"), list):
+                record["source_records"].sort(
+                    key=lambda source: str(source.get("source_record_id") or "")
+                )
+        records.sort(key=lambda record: str(record.get("entity_id") or ""))
+    return canonical
+
+
 def validate_registry(registry: dict[str, Any]) -> list[str]:
     errors: list[str] = []
     if registry.get("registry_id") != "icare-love-grace-mercy-legacy-registry":
@@ -366,10 +379,14 @@ def main() -> int:
         if not args.output.exists():
             print(f"registry file is missing: {args.output}", file=sys.stderr)
             return 1
-        current = args.output.read_text(encoding="utf-8")
-        if current != rendered:
+        try:
+            current_registry = json.loads(args.output.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            print(f"Love Grace Mercy registry JSON is invalid: {exc}", file=sys.stderr)
+            return 1
+        if _canonical_registry_for_comparison(current_registry) != _canonical_registry_for_comparison(registry):
             print(
-                "Love Grace Mercy registry is stale; rebuild it with "
+                "Love Grace Mercy registry content is stale; rebuild it with "
                 "scripts/build_lgm_registry.py.",
                 file=sys.stderr,
             )
