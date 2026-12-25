@@ -10,8 +10,9 @@ The national API and portal cover all 50 U.S. states through live U.S. Census Bu
 | Illinois | IL | 17 | 102 | Current/BAS27, 2026-11-30 | 13 |
 | Kentucky | KY | 21 | 120 | Current/BAS27, 2026-11-30 | 14 |
 | Ohio | OH | 39 | 88 | Current/BAS27, 2026-11-30 | 11 |
+| Michigan | MI | 26 | 83 | Current/BAS27, 2026-11-30 | 13 |
 
-The 46 remaining states are not yet published as curated state packages. Their live Census state and county geography remains available through the national API.
+The 45 remaining states are not yet published as curated state packages. Their live Census state and county geography remains available through the national API.
 
 ## Branch and merge policy
 
