@@ -72,7 +72,7 @@ The ledger includes initial official federal funding references and official sta
 ## 50-state research tracking
 
 - `data/registry/source-ledger.json` now contains a 50-state coverage matrix with separate progress for state packages, Lighthouse Test business research, Love · Grace · Mercy provider research, and state grant source research.
-- 20 states currently have at least one registered state funding source: IN, IL, KY, OH, MI, MN, IA, WI, CA, MA, NV, PA, WV, MO, NY, NC, TN, AL, AK, and GA. The source ledger contains 48 source records overall and eight dated funding opportunity snapshots. This is a starting inventory, not a complete grant catalog. The other 30 states remain queued; their absence is not a finding that no grants exist.
+- 23 states currently have at least one registered state funding source: IN, IL, KY, OH, MI, MN, IA, WI, CA, MA, NV, PA, WV, MO, NY, NC, TN, AL, AK, GA, AZ, LA, and VT. The source ledger contains 55 source records overall and 12 dated funding opportunity snapshots. This is a starting inventory, not a complete grant catalog. The other 27 states remain queued; their absence is not a finding that no grants exist.
 - National discovery directories registered: United Way 211 locator, Feeding America member food-bank finder, ACF/OCS Community Action association directory, National CAP Find-a-CAP, NPS SHPO directory, and NCSHPO directory. These locate networks or agencies; they do not independently verify each provider.
 - Michigan's Michigan Lighthouse Assistance Program is a physical historic-lighthouse preservation grant, not an iCARE business Lighthouse Test grant. Keep that program and all maritime-heritage data in a separate domain.
 
@@ -94,6 +94,14 @@ The canonical entries are in `data/registry/source-ledger.json`; these are leads
 **Georgia 2027 CHIP** — $10 million program; applications due January 31, 2027. Eligible applicants include qualifying local governments, public authorities, and nonprofits under the program rules.
 
 **Georgia 2027 Supportive Housing NOFO** — application window closes February 17, 2027 at 5:00 p.m. Eastern; confirm full NOFO eligibility and funding amount.
+
+**Arizona AmeriCorps FY2027 state-package** — state submission deadline January 6, 2027; proposals must be submitted as one Arizona package through the Governor's Office of Youth, Faith and Family.
+
+**Louisiana FY2027 Make a Difference CDBG** — eligible non-entitlement municipalities and parishes; due January 20, 2027 at 4:30 p.m. Central.
+
+**Louisiana Local Government Assistance Program** — application window November 2, 2026 through February 26, 2027 for eligible non-entitlement municipalities and parishes.
+
+**Vermont 2027 Land and Water Conservation Fund** — applications due January 31, 2027; eligible municipal, tribal, and state agency applicants; 50% match.
 
 All deadlines and status must be refreshed from the official opportunity page before an applicant acts.
 
