@@ -706,6 +706,14 @@
       "action": "registered_additional_official_state_funding_sources",
       "commit": "a62cd06b1f7ed9b921122746fbc940546b695eeb",
       "summary": "Added official grant discovery records for MO, NY, NC, and TN. The source ledger now contains 36 source records and 17 state jurisdictions with at least one official funding source. This remains a partial state catalog; 33 states still need state-specific source research."
+    },
+    {
+      "event_id": "audit.2026-12-25.015",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "registered_live_federal_and_state_funding_opportunity_snapshots",
+      "commit": "a62cd06b1f7ed9b921122746fbc940546b695eeb",
+      "summary": "Added four dated funding opportunity snapshots: FEMA FY2026 Flood Mitigation Assistance (open through 2027-02-26, state pass-through for local governments, match required); USDA Community Facilities Direct Loan & Grant (year-round intake, rural essential facilities, public bodies/nonprofits/Tribes, grants limited and not for private commercial undertakings); EPA WIFIA (rolling LOI for loans, not grants); and North Carolina Renew NC Commercial District Revitalization Round 2 (2026-12-22 through 2027-04-20, eligibility governed by NOFO). Every entry has instrument type and limitations to prevent grant/loan confusion."
     }
   ],
   "entity_discoveries": [
@@ -1420,6 +1428,92 @@
       "state_grant_research_status": "not_started",
       "grant_source_ids": [],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
+    }
+  ],
+  "funding_opportunities": [
+    {
+      "opportunity_id": "opportunity.federal.fema.fy2026-fma",
+      "source_id": "federal.fema.hma",
+      "title": "Fiscal Year 2026 Flood Mitigation Assistance",
+      "funding_agency": "FEMA / U.S. Department of Homeland Security",
+      "funding_opportunity_number": "DHS-26-MT-029-000-98",
+      "official_opportunity_url": "https://www.grants.gov/search-results-detail/364124",
+      "alternate_listing_url": "https://simpler.grants.gov/opportunity/aca6c6dc-72d9-4b69-b9ca-235a828f6144",
+      "instrument_type": "grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open",
+      "posted_date": "2026-10-22",
+      "closing_date": "2027-02-26",
+      "estimated_total_program_funding_usd": 400000000,
+      "expected_awards": 40,
+      "cost_sharing_required": true,
+      "eligible_applicant_types": [
+        "state governments",
+        "local governments",
+        "federally recognized tribal governments",
+        "tribal organizations",
+        "U.S. territories",
+        "District of Columbia"
+      ],
+      "geographic_rule": "Local governments must apply through their state or territory.",
+      "project_fit": "Flood mitigation and natural-hazard risk reduction; project eligibility and subapplicant process are controlled by the current FEMA notice and state/territory.",
+      "limitations": "The $400 million is estimated total program funding, not an award promise. Award floors/ceilings were listed as $0 in the notice. Confirm state subapplication windows and match rules before proceeding.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.federal.usda.community-facilities-direct-loan-grant",
+      "source_id": "federal.usda.community-facilities",
+      "title": "Community Facilities Direct Loan & Grant Program",
+      "funding_agency": "USDA Rural Development",
+      "official_opportunity_url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
+      "instrument_type": "loan_and_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_year_round_application_intake",
+      "application_window": "Applications accepted for processing year-round from October 1 through September 30.",
+      "eligible_applicant_types": [
+        "public bodies",
+        "community-based nonprofit corporations",
+        "federally recognized tribes"
+      ],
+      "geographic_rule": "Eligible rural areas generally include communities with no more than 20,000 residents under the current program guidance.",
+      "project_fit": "Essential community facilities such as health clinics, public safety facilities, childcare centers, community centers, transitional housing, and other eligible civic facilities.",
+      "limitations": "The program includes direct loans and grants; grant funds are limited and subject to availability and program criteria. Private commercial or business undertakings are excluded. Contact the state Rural Development office before preparing an application.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.federal.epa.wifia",
+      "source_id": "federal.epa.wifia",
+      "title": "EPA WIFIA Credit Assistance",
+      "funding_agency": "U.S. Environmental Protection Agency",
+      "official_opportunity_url": "https://www.epa.gov/wifia/wifia-available-funding",
+      "instrument_type": "loan_credit_assistance",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "rolling_letter_of_interest",
+      "application_window": "Letters of interest may be submitted on an ongoing basis under the rolling selection process.",
+      "eligible_applicant_types": [
+        "public borrowers",
+        "private borrowers",
+        "state infrastructure financing authorities"
+      ],
+      "project_fit": "Drinking water, wastewater, stormwater, and other eligible water infrastructure projects.",
+      "limitations": "WIFIA is long-term loan/credit assistance, not a general-purpose grant. Creditworthiness, engineering feasibility, statutory eligibility, and program scoring apply.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.NC.renew-nc.commercial-district-round-2",
+      "source_id": "state.NC.renew-nc.commercial-district",
+      "title": "Renew NC Commercial District Revitalization Program — Round 2",
+      "funding_agency": "North Carolina Department of Commerce / Renew NC",
+      "official_opportunity_url": "https://www.commercerecovery.nc.gov/renew-nc-programs/commercial-district-revitalization-program",
+      "instrument_type": "grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "open_application_window",
+      "opening_date": "2026-12-22",
+      "closing_date": "2027-04-20",
+      "eligible_applicant_types": "See current NOFO; do not infer from the program summary.",
+      "project_fit": "Commercial district revitalization in North Carolina.",
+      "limitations": "Competitive scoring includes applicant capacity, community need, development approach, leveraged resources, and long-term outcomes. Check the official Round 2 NOFO and portal for applicant and project eligibility.",
+      "last_checked_utc": "2026-12-25"
     }
   ]
 }
