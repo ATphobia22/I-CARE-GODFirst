@@ -974,6 +974,140 @@
       "last_checked_utc": "2026-12-25",
       "verification_status": "official_source_confirmed",
       "related_source_ids": []
+    },
+    {
+      "source_id": "state.ME.moca.community-funding-finder",
+      "title": "Maine Community Funding Finder",
+      "publisher": "Maine Office of Community Affairs",
+      "jurisdiction": "ME",
+      "source_class": "statewide_community_funding_finder",
+      "canonical_url": "https://www.maine.gov/moca/funding",
+      "access_method": "Public searchable funding database with applicant, agency, entity, and funding-type filters",
+      "coverage": "Maine community funding opportunities from state, federal, and other funding entities; applicant filters include municipal, tribal, county, regional, school, service-provider, and water districts.",
+      "limitations": "Listings may not cover programs for applicants outside the tool's listed categories and do not replace the official RFA, FOA, or program statement. Confirm the direct program page.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.RI.grants-management.opportunities",
+      "title": "Rhode Island State Grant Funding Opportunities",
+      "publisher": "State of Rhode Island Grants Management Office / Office of Accounts and Control",
+      "jurisdiction": "RI",
+      "source_class": "statewide_grant_opportunity_directory",
+      "canonical_url": "https://controller.admin.ri.gov/grants-management/state-rhode-island-grant-funding-opportunities",
+      "access_method": "Public current state agency grant and subaward listings; application links use eCivis portal where applicable",
+      "coverage": "State agency grant programs and subawards for Rhode Island municipalities, nonprofits, and other eligible community partners.",
+      "limitations": "Each opportunity has separate eligibility, deadline, and allowable-use terms. State agencies are gradually transitioning programs into the eCivis Grant Management System.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.RI.grants-management.gms"
+      ]
+    },
+    {
+      "source_id": "state.RI.grants-management.gms",
+      "title": "Rhode Island Grants Management System",
+      "publisher": "State of Rhode Island Grants Management Office",
+      "jurisdiction": "RI",
+      "source_class": "state_grant_management_portal",
+      "canonical_url": "https://controller.admin.ri.gov/grants-management/grant-management-system-gms",
+      "access_method": "eCivis Grant Management System",
+      "coverage": "Application and grant management for most Rhode Island state grant programs as agencies transition to the system.",
+      "limitations": "Not every state program may have transitioned; confirm each funding opportunity's application path.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.RI.grants-management.opportunities"
+      ]
+    },
+    {
+      "source_id": "state.CT.decd.funding-opportunities",
+      "title": "Connecticut Department of Economic and Community Development Funding Opportunities",
+      "publisher": "Connecticut Department of Economic and Community Development",
+      "jurisdiction": "CT",
+      "source_class": "state_agency_grant_directory",
+      "canonical_url": "https://portal.ct.gov/DECD/Services/Community-Development/Funding-Opportunities",
+      "access_method": "Official program directory and links to individual grant programs",
+      "coverage": "Connecticut community development funding including brownfields, municipal grants, community challenge grants, and redevelopment programs.",
+      "limitations": "Agency-specific and program pages control current funding rounds, applicant scope, and deadlines.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": [
+        "state.CT.deep.grants"
+      ]
+    },
+    {
+      "source_id": "state.CT.deep.grants",
+      "title": "Connecticut Department of Energy and Environmental Protection Grants and Financial Assistance",
+      "publisher": "Connecticut Department of Energy and Environmental Protection",
+      "jurisdiction": "CT",
+      "source_class": "state_agency_grant_dashboard",
+      "canonical_url": "https://portal.ct.gov/deep/business-and-financial-assistance/grants-financial-assistance/grants-and-financial-assistance",
+      "access_method": "Searchable grant program dashboard and closed-opportunity archive",
+      "coverage": "Connecticut environmental, climate, water, forestry, recreation, open space, and related financial assistance programs.",
+      "limitations": "Program cycles vary; confirm active status and eligibility in the dashboard and each notice.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.DE.general-assembly.grant-in-aid",
+      "title": "Delaware Grant-in-Aid Program",
+      "publisher": "Delaware General Assembly / Controller General's Office",
+      "jurisdiction": "DE",
+      "source_class": "state_legislative_grant_program",
+      "canonical_url": "https://legis.delaware.gov/GrantinAid/Home",
+      "access_method": "Official application and Grants Management System",
+      "coverage": "Fiscal-year state Grant-in-Aid funding for community agencies and specialized programs such as senior centers and senior center transportation.",
+      "limitations": "Applications are cycle-specific and require My Delaware credentials; FY2028 general/veterans deadlines passed December 4, 2026, while senior-center rounds open January 4, 2027 and close March 12, 2027.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.DE.dema.grants",
+      "title": "Delaware Emergency Management Agency Grants",
+      "publisher": "Delaware Emergency Management Agency",
+      "jurisdiction": "DE",
+      "source_class": "state_administered_federal_emergency_grant_directory",
+      "canonical_url": "https://dema.delaware.gov/grants/",
+      "access_method": "Official state administrative agency grant program directory",
+      "coverage": "Preparedness, response, recovery, and mitigation grants including BRIC, cybersecurity, EMPG, FMA, HMGP, HSGP, and nonprofit security grants.",
+      "limitations": "Program eligibility and subapplication processes vary; some funds are passed through from FEMA or DHS.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.DE.site-readiness-fund",
+      "title": "Delaware Site Readiness Fund",
+      "publisher": "Delaware Division of Small Business",
+      "jurisdiction": "DE",
+      "source_class": "state_business_and_local_government_financing_program",
+      "canonical_url": "https://business.delaware.gov/site-readiness-fund/",
+      "access_method": "Rolling application by email with business manager assistance",
+      "coverage": "Grants, loans, or other economic assistance for qualified businesses or local governments improving commercial and industrial sites to attract job-creating businesses.",
+      "limitations": "Applications are accepted on a rolling basis until funds are exhausted. Applicants must demonstrate public utility advantage and satisfy program minimum requirements. Funding instrument may be grant, loan, or other assistance.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_source_confirmed",
+      "related_source_ids": []
+    },
+    {
+      "source_id": "state.DE.edge-grant",
+      "title": "Delaware EDGE Grant Competition",
+      "publisher": "Delaware Division of Small Business",
+      "jurisdiction": "DE",
+      "source_class": "state_small_business_competitive_grant",
+      "canonical_url": "https://business.delaware.gov/edge/",
+      "access_method": "Official competition page and application information",
+      "coverage": "Competitive grant funding for eligible Delaware STEM-based and non-STEM small businesses, with state-to-business match structure.",
+      "limitations": "Eligibility includes business age, Delaware location, employee and asset limits, and matching requirements. Current application window must be confirmed with the Division of Small Business.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "official_program_reference_application_status_unconfirmed",
+      "related_source_ids": [
+        "state.DE.site-readiness-fund"
+      ]
     }
   ],
   "research_queue": [
@@ -1270,6 +1404,14 @@
       "action": "updated_restart_checkpoint_for_26_state_grant_source_coverage",
       "commit": "095b1ac14ed21881ad817416806594a9610cff42",
       "summary": "Updated the save state to 63 canonical source records, 26 states with state-specific grant/funding sources, and 13 dated opportunity snapshots. Added New Jersey, Washington, and Oregon to state-specific coverage; 24 states remain queued."
+    },
+    {
+      "event_id": "audit.2026-12-25.031",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT research workflow",
+      "action": "added_ME_RI_CT_DE_state_grant_sources",
+      "commit": "1c7857543e11185feee23a55b0f4a2c0e5c92855",
+      "summary": "Added Maine Community Funding Finder, Rhode Island Grants Management Office and eCivis GMS, Connecticut DECD and DEEP grant directories, and Delaware Grant-in-Aid, DEMA grants, Site Readiness Fund, and EDGE sources. Added Delaware FY2028 senior-center Grant-in-Aid application window and rolling Site Readiness Fund opportunity. New state-specific source coverage includes ME, RI, CT, and DE."
     }
   ],
   "entity_discoveries": [
@@ -1554,8 +1696,11 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.CT.decd.funding-opportunities",
+        "state.CT.deep.grants"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -1565,8 +1710,13 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.DE.general-assembly.grant-in-aid",
+        "state.DE.dema.grants",
+        "state.DE.site-readiness-fund",
+        "state.DE.edge-grant"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -1705,8 +1855,10 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.ME.moca.community-funding-finder"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -1965,8 +2117,11 @@
       "state_package_status": "not_started",
       "lighthouse_test_research_status": "not_started",
       "love_grace_mercy_research_status": "national_discovery_directories_available_state_specific_provider_research_not_started",
-      "state_grant_research_status": "not_started",
-      "grant_source_ids": [],
+      "state_grant_research_status": "official_state_agency_sources_registered",
+      "grant_source_ids": [
+        "state.RI.grants-management.opportunities",
+        "state.RI.grants-management.gms"
+      ],
       "next_action": "Discover official state grant portal or agency-level grant opportunity pages; register canonical source IDs before collecting opportunities."
     },
     {
@@ -2381,6 +2536,41 @@
       "eligible_applicant_types": "See current STIF rules and program guidance; confirm qualified public transportation providers and subrecipient arrangements.",
       "project_fit": "Expand, improve, and maintain public transportation services in Oregon.",
       "limitations": "The published timeline lists an optional initial application deadline of October 29, 2026 and final application submission deadline of January 14, 2027. Review STIF plan requirements and program guidance.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.DE.FY2028.senior-center-GIA",
+      "source_id": "state.DE.general-assembly.grant-in-aid",
+      "title": "Delaware FY2028 Grant-in-Aid — Senior Centers and Senior Center Transportation",
+      "funding_agency": "Delaware General Assembly / Controller General's Office",
+      "official_opportunity_url": "https://legis.delaware.gov/GrantinAid/Home",
+      "instrument_type": "state_grant",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "upcoming_application_window",
+      "opening_date": "2027-01-04",
+      "closing_date": "2027-03-12",
+      "closing_time_local": "15:00",
+      "time_zone": "America/New_York",
+      "eligible_applicant_types": "Eligible community agencies and senior-center applicants as defined in the FY2028 application guide.",
+      "project_fit": "Senior center operations and senior center transportation services.",
+      "limitations": "FY2028 general and veterans Grant-in-Aid applications closed December 4, 2026. This record is for the separate senior-center rounds opening January 4, 2027. Review the official guide and GMS requirements.",
+      "last_checked_utc": "2026-12-25"
+    },
+    {
+      "opportunity_id": "opportunity.DE.site-readiness-fund",
+      "source_id": "state.DE.site-readiness-fund",
+      "title": "Delaware Site Readiness Fund",
+      "funding_agency": "Delaware Division of Small Business",
+      "official_opportunity_url": "https://business.delaware.gov/site-readiness-fund/",
+      "instrument_type": "grant_loan_or_other_economic_assistance",
+      "status_as_of": "2026-12-25",
+      "opportunity_status": "rolling_until_funds_exhausted",
+      "eligible_applicant_types": [
+        "qualified businesses",
+        "local governments"
+      ],
+      "project_fit": "Construction, renovation, or infrastructure improvements to commercial and industrial sites that attract job-creating businesses.",
+      "limitations": "The program may provide grants, loans, or other economic assistance; instrument and award depend on project approval. Applicants must demonstrate public utility advantage and meet minimum requirements.",
       "last_checked_utc": "2026-12-25"
     }
   ],
