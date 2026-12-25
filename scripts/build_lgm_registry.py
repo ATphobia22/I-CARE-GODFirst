@@ -1,7 +1,5 @@
 """Build and validate the legacy Love, Grace, Mercy evidence registry."""
-
 from __future__ import annotations
-
 import argparse
 import json
 import re
@@ -368,7 +366,11 @@ def main() -> int:
             return 1
         current = args.output.read_text(encoding="utf-8")
         if current != rendered:
-            print("Love Grace Mercy registry is stale; rebuild it with scripts/build_lgm_registry.py.", file=sys.stderr)
+            print(
+                "Love Grace Mercy registry is stale; rebuild it with "
+                "scripts/build_lgm_registry.py.",
+                file=sys.stderr,
+            )
             return 1
         print(
             f"Love Grace Mercy registry passed: source_records={registry['source_record_count']}, "
