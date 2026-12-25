@@ -555,6 +555,22 @@
         "state.TN.grant-funding-information",
         "state.TN.rural-funding-toolbox"
       ]
+    },
+    {
+      "source_id": "discovery.mapbox.searchbox",
+      "title": "Mapbox Search Box API — place and address geocoding",
+      "publisher": "Mapbox",
+      "jurisdiction": "US",
+      "source_class": "secondary_geocoding_service",
+      "canonical_url": "https://docs.mapbox.com/api/search/search-box/",
+      "access_method": "POI and address geocoding API",
+      "coverage": "Returned point coordinates and Mapbox feature identifiers for the 12 existing historical Lighthouse Test business-location candidates.",
+      "limitations": "Mapbox geocoding is a location-resolution source, not proof of business identity, current operation, public access, owner conduct, or iCARE assessment validity. POI coordinates may represent a feature point rather than a rooftop; the registry records precision class. Independently verify addresses and business status before public verification.",
+      "last_checked_utc": "2026-12-25",
+      "verification_status": "geocoding_results_recorded_secondary_source",
+      "related_source_ids": [
+        "icare.family-snapshot.business-assessments"
+      ]
     }
   ],
   "research_queue": [
@@ -730,6 +746,14 @@
       "action": "added_public_read_only_research_ledger_endpoint",
       "commit": "11ecbbb540f8badcbd83492345e0726e4557c751",
       "summary": "Added GET /api/usa/research/ledger. The endpoint reads the version-controlled source-ledger.json, checks the registry identity and exactly 50 state coverage rows, and returns the canonical sources, progress matrix, discovered location candidates, funding opportunity snapshots, and audit events. Removed session-scoped local-business lookup references from the durable ledger so it contains stable discovery records only. Added endpoint tests and API/runbook documentation."
+    },
+    {
+      "event_id": "audit.2026-12-25.018",
+      "timestamp_utc": "2026-12-25T00:00:00Z",
+      "actor": "ChatGPT geospatial research workflow",
+      "action": "geocoded_12_historical_lighthouse_business_candidates",
+      "commit": "c25aa005b2d68955c063a28acaf40aa7c12c8871",
+      "summary": "Resolved all 12 historical Lighthouse Test business candidate locations using Mapbox Search Box POI/address geocoding. Saved coordinates, Mapbox feature IDs, and precision class to the durable entity_discoveries ledger. Four results were rooftop address matches; remaining results are POI points. This is secondary geocoding only and does not establish current operating status or independent business verification. No Lighthouse scores were modified."
     }
   ],
   "entity_discoveries": [
@@ -739,8 +763,14 @@
       "locality": "Mount Vernon, IN",
       "address": "1320 Main St, Mt Vernon, IN 47620",
       "discovery_source": "local business index",
-      "location_status": "discovered_secondary_listing",
-      "assessment_source_id": "icare.family-snapshot.business-assessments"
+      "location_status": "discovered_secondary_listing_geocoded",
+      "assessment_source_id": "icare.family-snapshot.business-assessments",
+      "latitude": 37.94220128,
+      "longitude": -87.89656315,
+      "mapbox_id": "dXJuOm1ieHBvaTpmZjk3YzVhMy1kMTQ3LTQ0ZDQtYmE4Ni1iOTI4NGNhZmYxYTE",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25"
     },
     {
       "candidate_id": "business.buds-hardware.mount-vernon-in",
@@ -748,8 +778,14 @@
       "locality": "Mount Vernon, IN",
       "address": "413 Main St, Mt Vernon, IN 47620",
       "discovery_source": "local business index",
-      "location_status": "discovered_secondary_listing",
-      "assessment_source_id": "icare.family-snapshot.business-assessments"
+      "location_status": "discovered_secondary_listing_geocoded",
+      "assessment_source_id": "icare.family-snapshot.business-assessments",
+      "latitude": 37.93250158,
+      "longitude": -87.89608237,
+      "mapbox_id": "dXJuOm1ieHBvaTowNTJmNDk1Yi1mY2JiLTQ5NjEtYmFjZS1iOWQxYTcxNzNhNzk",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25"
     },
     {
       "candidate_id": "business.posey-lanes.mount-vernon-in",
@@ -757,8 +793,14 @@
       "locality": "Mount Vernon, IN",
       "address": "6401 Lower New Harmony Rd, Mt Vernon, IN 47620",
       "discovery_source": "local business index",
-      "location_status": "discovered_secondary_listing",
-      "assessment_source_id": "icare.family-snapshot.business-assessments"
+      "location_status": "discovered_secondary_listing_geocoded",
+      "assessment_source_id": "icare.family-snapshot.business-assessments",
+      "latitude": 37.945439,
+      "longitude": -87.905338,
+      "mapbox_id": "dXJuOm1ieGFkcjoxMmNlYzNmNS05OGFiLTQwNjAtYTliYy1lNWU1YjYzNTU4MjI",
+      "geocode_precision": "rooftop_address",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25"
     },
     {
       "candidate_id": "business.roadhouse-liquor.mount-vernon-in",
@@ -766,8 +808,14 @@
       "locality": "Mount Vernon, IN",
       "address": "233 W 3rd St, Mt Vernon, IN 47620",
       "discovery_source": "local business index",
-      "location_status": "discovered_secondary_listing",
-      "assessment_source_id": "icare.family-snapshot.business-assessments"
+      "location_status": "discovered_secondary_listing_geocoded",
+      "assessment_source_id": "icare.family-snapshot.business-assessments",
+      "latitude": 37.93071549,
+      "longitude": -87.89749063,
+      "mapbox_id": "dXJuOm1ieHBvaTozZjJiNzk1Zi1kNDllLTRiODYtYTc1YS1kNjdiMjZlMzJjYmY",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25"
     },
     {
       "candidate_id": "business.one-love-distribution.mount-vernon-in",
@@ -775,8 +823,14 @@
       "locality": "Mount Vernon, IN",
       "address": "529 E 4th St, Mt Vernon, IN 47620",
       "discovery_source": "local business index",
-      "location_status": "discovered_secondary_listing",
-      "assessment_source_id": "icare.family-snapshot.business-assessments"
+      "location_status": "discovered_secondary_listing_geocoded",
+      "assessment_source_id": "icare.family-snapshot.business-assessments",
+      "latitude": 37.93381998,
+      "longitude": -87.89009737,
+      "mapbox_id": "dXJuOm1ieHBvaToyYTNjNjdhMy1jOTMyLTQ1MzctODZlZi02NmZhZjFjNDEwNWM",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25"
     },
     {
       "candidate_id": "business.ruler-foods.princeton-in",
@@ -784,8 +838,14 @@
       "locality": "Princeton, IN",
       "address": "1503 W Broadway St, Princeton, IN 47670",
       "discovery_source": "local business index",
-      "location_status": "discovered_secondary_listing",
-      "assessment_source_id": "icare.family-snapshot.business-assessments"
+      "location_status": "discovered_secondary_listing_geocoded",
+      "assessment_source_id": "icare.family-snapshot.business-assessments",
+      "latitude": 38.3536250813837,
+      "longitude": -87.58490163067108,
+      "mapbox_id": "dXJuOm1ieHBvaTpiYjIwNTNlNy1kZTU3LTQwMTgtYTY0Yi01MGZmMzJkMzZjNzU",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25"
     },
     {
       "candidate_id": "business.carmis-main-street-cafe.carmi-il",
@@ -793,8 +853,14 @@
       "locality": "Carmi, IL",
       "address": "214 E Main St, Carmi, IL 62821",
       "discovery_source": "local business index",
-      "location_status": "discovered_secondary_listing",
-      "assessment_source_id": "icare.family-snapshot.business-assessments"
+      "location_status": "discovered_secondary_listing_geocoded",
+      "assessment_source_id": "icare.family-snapshot.business-assessments",
+      "latitude": 38.090214,
+      "longitude": -88.159254,
+      "mapbox_id": "dXJuOm1ieGFkcjplNjkwZTVkYy1lMWI2LTQxNGItYjAyMy1lNmYzN2UzMmI5ZTU",
+      "geocode_precision": "rooftop_address",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25"
     },
     {
       "candidate_id": "business.jl-hirsch.poseyville-in",
@@ -802,8 +868,14 @@
       "locality": "Poseyville, IN",
       "address": "8 W Main St, Poseyville, IN 47633",
       "discovery_source": "local business index",
-      "location_status": "discovered_secondary_listing",
-      "assessment_source_id": "icare.family-snapshot.business-assessments"
+      "location_status": "discovered_secondary_listing_geocoded",
+      "assessment_source_id": "icare.family-snapshot.business-assessments",
+      "latitude": 38.16943229,
+      "longitude": -87.78352348,
+      "mapbox_id": "dXJuOm1ieHBvaTo5YjE2MzRlYS0zNDQyLTRkZWQtODkzMC0zYWE0OTI4MWM4OGI",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25"
     },
     {
       "candidate_id": "business.ballys-evansville.evansville-in",
@@ -811,8 +883,14 @@
       "locality": "Evansville, IN",
       "address": "421 NW Riverside Dr, Evansville, IN 47708",
       "discovery_source": "local business index",
-      "location_status": "discovered_secondary_listing",
-      "assessment_source_id": "icare.family-snapshot.business-assessments"
+      "location_status": "discovered_secondary_listing_geocoded",
+      "assessment_source_id": "icare.family-snapshot.business-assessments",
+      "latitude": 37.9728988,
+      "longitude": -87.5787336,
+      "mapbox_id": "dXJuOm1ieHBvaTo1YTBhZWI3Zi01M2RiLTQzMWQtOWZjZi02NzU5NmJkYmY0NTc",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25"
     },
     {
       "candidate_id": "business.advance-america.evansville-in",
@@ -820,8 +898,14 @@
       "locality": "Evansville, IN",
       "address": "1355 Covert Ave, Evansville, IN 47714",
       "discovery_source": "local business index",
-      "location_status": "discovered_secondary_listing",
-      "assessment_source_id": "icare.family-snapshot.business-assessments"
+      "location_status": "discovered_secondary_listing_geocoded",
+      "assessment_source_id": "icare.family-snapshot.business-assessments",
+      "latitude": 37.954887,
+      "longitude": -87.539697,
+      "mapbox_id": "dXJuOm1ieGFkcjoyZTgyZmU0NC04OGQyLTRkNzItYjQ5ZS0xZTVlODEwNWViMWQ",
+      "geocode_precision": "rooftop_address",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25"
     },
     {
       "candidate_id": "business.beverage-barn.henderson-ky",
@@ -829,8 +913,14 @@
       "locality": "Henderson, KY",
       "address": "810 N Green St, Henderson, KY 42420",
       "discovery_source": "local business index",
-      "location_status": "discovered_secondary_listing",
-      "assessment_source_id": "icare.family-snapshot.business-assessments"
+      "location_status": "discovered_secondary_listing_geocoded",
+      "assessment_source_id": "icare.family-snapshot.business-assessments",
+      "latitude": 37.84729327,
+      "longitude": -87.58314519,
+      "mapbox_id": "dXJuOm1ieHBvaTpjYjc5MWNkNS01ODM3LTRlYWEtYmNkNy0wYWQ4NzUzMTU5N2U",
+      "geocode_precision": "poi",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25"
     },
     {
       "candidate_id": "business.tnt-vape-shop.henderson-ky",
@@ -838,8 +928,14 @@
       "locality": "Henderson, KY",
       "address": "513 Barret Blvd, Henderson, KY 42420",
       "discovery_source": "local business index",
-      "location_status": "discovered_secondary_listing",
-      "assessment_source_id": "icare.family-snapshot.business-assessments"
+      "location_status": "discovered_secondary_listing_geocoded",
+      "assessment_source_id": "icare.family-snapshot.business-assessments",
+      "latitude": 37.863245,
+      "longitude": -87.571255,
+      "mapbox_id": "dXJuOm1ieGFkcjphYTM1NDJiZi1hOWZlLTRhZGEtODJmZi1hYWU2YzhiNzU3MDA",
+      "geocode_precision": "rooftop_address",
+      "geocoding_source_id": "discovery.mapbox.searchbox",
+      "geocoded_on": "2026-12-25"
     }
   ],
   "state_coverage": [
