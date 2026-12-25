@@ -306,6 +306,7 @@ def create_tenant_credential(
         token_hash=_hash_token(token),
     )
     db.add(row)
+    db.flush()
     _audit(
         db,
         tenant_id,
