@@ -53,10 +53,15 @@ static Pages site above. It does **not** change the Pages site: the root
 `index.html` stays exactly as shared, and GitHub Pages keeps serving it.
 
 - Backend: `backend/` (FastAPI + SQLAlchemy, SQLite by default, Postgres via `DATABASE_URL`)
-- Frontend served by the backend: `frontend/` (the family page, extended with Directory + Live sections wired to `/api`)
+- Frontend served by the backend: `frontend/` (the family page, extended with Directory + Live sections wired to `/api`, plus the national `usa.html` public data portal)
 - Seed data: `data/seed/` — 61 beacons, 22 towns, 12 businesses, 17 grants, 9 counties, 6 cases, 7 proposals, 216 directory rows (202 verified / 14 unverified, flagged as such)
 - Runbook: `docs/FULL-APP-README.md` (full setup, migrations, seed, tests, Docker, verify-live checklist) and `BUILD_REPORT.md` for the build, tests, and verification
-- Run it: `docker compose up` or `alembic upgrade head && python scripts/seed.py && uvicorn backend.app.main:app` — see `docs/` for the full steps, health checks, and backup procedure
+- National APIs: `/api/usa/states`, `/api/usa/counties?state_fips=18`, `/api/usa/funding/search`, `/api/usa/sources`, and `/api/usa/state/IN/package`
+- State packages: `data/states/` — Indiana is the first package (92 Census GEOIDs, official county/state source catalog); additional states are added through state-specific branches and merged to `main`
+- Auto-refresh: `.github/workflows/usa-source-refresh.yml` validates live Census TIGERweb and Grants.gov APIs daily and refreshes published state county snapshots from official Census pages
+- Run it: `docker compose up` or `alembic upgrade head && python scripts/seed.py && uvicorn backend.app.main:app` — open `/usa.html` on the backend host; see `docs/` for full setup, health checks, and backup procedure
 
 The backend cannot run on GitHub Pages (static-only); it runs locally
-or on a Docker host.
+or on a Docker host. The `/usa.html` portal requires that backend host and
+is not available from the static GitHub Pages deployment until a backend
+hosting origin is provisioned and configured.
