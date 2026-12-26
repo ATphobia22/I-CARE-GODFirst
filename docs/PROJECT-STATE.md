@@ -1,5 +1,7 @@
 # iCARE GodFirst USA — durable project save state
 
+> **CORRECTED BASELINE 2026-12-25 (Anthony audit):** Research-ledger rows are NOT published state packages. In this source repo, `data/states/` held 20 state directories each with four files: **11 complete** (DE, HI, IA, IL, IN, KY, MI, MN, OH, RI, WI), **9 partial/stub** (AK, AZ, CT, MA, ME, NH, NV, VT, WY), and **30 states + DC + PR missing**. The "8 state packages" and 50-state-matrix claims below are historical snapshots, not current completion. All 52 jurisdictions now have complete four-file packages in the national platform repo `ATphobia22/i-CARE-GODFirst-USA` (`data/states/<XX>/`, dashboard State Package routing, commits 312ff60/6032fd7/148d6d3), live at https://tri-state-grant-matrix.pages.dev/dashboard. The recorded main SHA below is a historical checkpoint, not current head — verify head from git history before relying on it.
+
 **Updated:** 2026-12-25  
 **Repository:** https://github.com/ATphobia22/I-CARE-GODFirst  
 **Latest recorded main SHA:** `a409d403c0d3ad26df676bff064ce53128650d97`
